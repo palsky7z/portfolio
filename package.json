@@ -1,0 +1,21 @@
+{
+  "name": "portofolio-ofal",
+  "version": "2.0.0",
+  "description": "Portofolio Profesional & Interactive Cinematic Dashboard - Naufal Giovedi Ronswid, S.AP",
+  "scripts": {
+    "format": "npx prettier --write .",
+    "format:check": "npx prettier --check .",
+    "lint:html": "npx htmlhint \"*.html\"",
+    "validate": "npm run format:check"
+  },
+  "keywords": [
+    "portfolio",
+    "dashboard",
+    "motion",
+    "cinematic",
+    "clean-code",
+    "tailwind"
+  ],
+  "author": "Naufal Giovedi Ronswid, S.AP",
+  "license": "MIT"
+}
