@@ -187,8 +187,8 @@
             window.innerHeight || document.documentElement.clientHeight || 1080);
           let particles = [];
           const isMobile = width < 768;
-          const particleCount = isMobile ? 65 : 110;
-          let mouse = { x: -1000, y: -1000, radius: 150 };
+          const particleCount = isMobile ? 40 : 65;
+          let mouse = { x: -1000, y: -1000, radius: 140 };
 
           function resize() {
             width = canvas.width =
@@ -232,25 +232,25 @@
           for (let i = 0; i < particleCount; i++) {
             const rand = Math.random();
             let radius;
-            if (rand < 0.6) {
-              radius = Math.random() * 1.5 + 1.2; // 1.2px - 2.7px
-            } else if (rand < 0.9) {
-              radius = Math.random() * 1.8 + 2.7; // 2.7px - 4.5px
+            if (rand < 0.65) {
+              radius = Math.random() * 1.1 + 0.9; // 0.9px - 2.0px
+            } else if (rand < 0.92) {
+              radius = Math.random() * 1.0 + 2.0; // 2.0px - 3.0px
             } else {
-              radius = Math.random() * 2.0 + 4.5; // 4.5px - 6.5px (Hero Orbs)
+              radius = Math.random() * 0.8 + 3.0; // 3.0px - 3.8px
             }
 
             particles.push({
               x: Math.random() * width,
               y: Math.random() * height,
               radius: radius,
-              vx: (Math.random() - 0.5) * 0.4,
-              vy: -Math.random() * 0.5 - 0.15, // Upward floating drift
+              vx: (Math.random() - 0.5) * 0.3,
+              vy: -Math.random() * 0.35 - 0.1, // Gentle upward drift
               color: colors[Math.floor(Math.random() * colors.length)],
-              alpha: Math.random() * 0.5 + 0.4,
-              alphaSpeed: (Math.random() * 0.015 + 0.006) * (Math.random() < 0.5 ? 1 : -1),
+              alpha: Math.random() * 0.25 + 0.14,
+              alphaSpeed: (Math.random() * 0.008 + 0.003) * (Math.random() < 0.5 ? 1 : -1),
               swayAngle: Math.random() * Math.PI * 2,
-              swaySpeed: Math.random() * 0.025 + 0.008,
+              swaySpeed: Math.random() * 0.018 + 0.006,
               glow: radius > 2.2,
             });
           }
@@ -271,13 +271,13 @@
               p.x += p.vx + Math.sin(p.swayAngle) * 0.3;
               p.y += p.vy;
 
-              // Breathing / pulsing alpha
+              // Breathing / pulsing alpha (soft ambient range)
               p.alpha += p.alphaSpeed;
-              if (p.alpha >= 0.95) {
-                p.alpha = 0.95;
+              if (p.alpha >= 0.44) {
+                p.alpha = 0.44;
                 p.alphaSpeed = -Math.abs(p.alphaSpeed);
-              } else if (p.alpha <= 0.28) {
-                p.alpha = 0.28;
+              } else if (p.alpha <= 0.12) {
+                p.alpha = 0.12;
                 p.alphaSpeed = Math.abs(p.alphaSpeed);
               }
 
@@ -310,15 +310,15 @@
               ctx.fillStyle = p.color;
               ctx.globalAlpha = p.alpha;
               ctx.shadowColor = p.color;
-              ctx.shadowBlur = p.glow ? 14 : 7;
+              ctx.shadowBlur = p.glow ? 6 : 3;
               ctx.fill();
 
-              // Radiant halo for prominent orbs
-              if (p.radius > 3.5) {
+              // Soft ambient halo for larger orbs
+              if (p.radius > 2.8) {
                 ctx.beginPath();
-                ctx.arc(p.x, p.y, p.radius * 2.2, 0, Math.PI * 2);
+                ctx.arc(p.x, p.y, p.radius * 1.9, 0, Math.PI * 2);
                 ctx.fillStyle = p.color;
-                ctx.globalAlpha = p.alpha * 0.2;
+                ctx.globalAlpha = p.alpha * 0.08;
                 ctx.fill();
               }
               ctx.restore();
