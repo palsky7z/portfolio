@@ -433,7 +433,7 @@
               class="flex items-center gap-2 px-3 py-2 rounded-xl bg-slate-900/90 border border-slate-800 hover:border-emerald-500/50 text-slate-400 hover:text-slate-100 transition-all text-xs whitespace-nowrap"
             >
               <i data-lucide="search" class="w-3.5 h-3.5 text-emerald-400 shrink-0"></i>
-              <span>Cari</span>
+              <span data-i18n="nav_search">Cari</span>
               <kbd
                 class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-300 font-mono text-[10px] border border-slate-700/80"
               >
@@ -450,7 +450,7 @@
                 data-lucide="activity"
                 class="w-3.5 h-3.5 text-emerald-400 animate-pulse shrink-0"
               ></i>
-              <span>Command Center</span>
+              <span data-i18n="nav_cmd">Pusat Kendali</span>
             </button>
 
             <a
@@ -499,17 +499,20 @@
         <a
           href="#tentang"
           class="mobile-nav-link block px-3 py-2.5 rounded-xl text-slate-300 hover:bg-slate-800 hover:text-emerald-400 text-sm font-medium"
+          data-i18n="nav_profile"
         >
-          Profil & Nilai
+          Profil
         </a>
         <a
           href="#pengalaman"
+          data-i18n="nav_experience"
           class="mobile-nav-link block px-3 py-2.5 rounded-xl text-slate-300 hover:bg-slate-800 hover:text-emerald-400 text-sm font-medium"
         >
           Pengalaman
         </a>
         <a
           href="#keahlian"
+          data-i18n="nav_skills"
           class="mobile-nav-link block px-3 py-2.5 rounded-xl text-slate-300 hover:bg-slate-800 hover:text-emerald-400 text-sm font-medium"
         >
           Keahlian
@@ -517,8 +520,9 @@
         <a
           href="#portofolio"
           class="mobile-nav-link block px-3 py-2.5 rounded-xl text-slate-300 hover:bg-slate-800 hover:text-emerald-400 text-sm font-medium"
+          data-i18n="nav_portfolio"
         >
-          Portofolio & Prestasi
+          Portofolio
         </a>
         <button
           onclick="
@@ -528,10 +532,11 @@
           class="w-full text-left px-3 py-2.5 rounded-xl bg-emerald-500/10 text-emerald-300 hover:bg-emerald-500/20 text-sm font-medium flex items-center gap-2"
         >
           <i data-lucide="activity" class="w-4 h-4 text-emerald-400"></i>
-          <span>Buka Live Command Center</span>
+          <span data-i18n="mob_cmd">Buka Pusat Kendali</span>
         </button>
         <a
           href="#kontak"
+          data-i18n="nav_contact"
           class="mobile-nav-link block px-3 py-2.5 rounded-xl bg-emerald-500 text-slate-950 font-semibold text-sm text-center mt-2"
         >
           Hubungi Saya
@@ -708,8 +713,11 @@
                     <h3 class="text-base sm:text-lg font-bold text-white tracking-wide">
                       Naufal Giovedi Ronswid
                     </h3>
-                    <p class="text-xs font-semibold text-emerald-400 tracking-wider">
-                      Administration &bull; Business &bull; Technology
+                    <p
+                      data-i18n="photo_roles"
+                      class="text-xs font-semibold text-emerald-400 tracking-wider"
+                    >
+                      Administrasi &bull; Bisnis &bull; Teknologi
                     </p>
 
                     <!-- Social Media Links: 100% Crisp Visible Vector SVGs -->
@@ -852,22 +860,23 @@
               >
                 <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
                   <span
+                    data-i18n="exp1_badge"
                     class="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-semibold"
                   >
                     Magang Korporat
                   </span>
                   <span class="text-xs text-slate-400 font-medium">PT Agro Muko (SIPEF Group)</span>
                 </div>
-                <h3 class="text-lg font-bold text-white">
-                  Staff Tata Usaha / Office Administration
+                <h3 data-i18n="exp1_role" class="text-lg font-bold text-white">
+                  Staf Tata Usaha / Administrasi Perkantoran
                 </h3>
-                <p class="text-xs text-emerald-300/90 font-medium mt-0.5">
+                <p data-i18n="exp1_loc" class="text-xs text-emerald-300/90 font-medium mt-0.5">
                   Tanah Rekah Estate — Divisi Administrasi Perkebunan
                 </p>
                 <ul class="mt-3.5 space-y-2 text-xs sm:text-sm text-slate-300">
                   <li class="flex items-start gap-2">
                     <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                    <span>
+                    <span data-i18n-html="exp1_b1">
                       Mengelola pengarsipan fisik dan digital lebih dari
                       <strong>200+ dokumen operasional bulanan</strong>
                       (absensi karyawan, laporan panen, dan logistik kebun) dengan akurasi tinggi.
@@ -875,7 +884,7 @@
                   </li>
                   <li class="flex items-start gap-2">
                     <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                    <span>
+                    <span data-i18n-html="exp1_b2">
                       Mempercepat rekapitulasi laporan harian menggunakan formula terstruktur di
                       Microsoft Excel, memangkas waktu pengecekan data hingga
                       <strong>30%</strong>
@@ -900,32 +909,35 @@
               >
                 <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
                   <span
+                    data-i18n="exp2_badge"
                     class="px-3 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-semibold"
                   >
                     Pengabdian Masyarakat (2025)
                   </span>
                   <span class="text-xs text-slate-400 font-medium">Universitas Andalas</span>
                 </div>
-                <h3 class="text-lg font-bold text-white">Sekretaris KKN Nagari Batu Banyak</h3>
+                <h3 data-i18n="exp2_role" class="text-lg font-bold text-white">
+                  Sekretaris KKN Nagari Batu Banyak
+                </h3>
                 <p class="text-xs text-emerald-300/90 font-medium mt-0.5">
                   Kabupaten Solok, Sumatera Barat
                 </p>
                 <ul class="mt-3.5 space-y-2 text-xs sm:text-sm text-slate-300">
                   <li class="flex items-start gap-2">
                     <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                    <span>
+                    <span data-i18n-html="exp2_b1">
                       Menyusun
                       <strong>
                         45+ surat resmi, proposal program kerja, notulensi rapat, dan Laporan
                         Pertanggungjawaban (LPJ)
                       </strong>
-                      untuk 25+ anggota tim & pemerintah nagari.
+                      untuk 25+ anggota tim &amp; pemerintah nagari.
                     </span>
                   </li>
                   <li class="flex items-start gap-2">
                     <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                    <span>
-                      Membangun sistem pelacakan jadwal & dokumentasi berbasis Google Workspace
+                    <span data-i18n-html="exp2_b2">
+                      Membangun sistem pelacakan jadwal &amp; dokumentasi berbasis Google Workspace
                       sehingga seluruh program kerja selesai
                       <strong>100% tepat waktu</strong>
                       .
@@ -949,13 +961,14 @@
               >
                 <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
                   <span
+                    data-i18n="exp3_badge"
                     class="px-3 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-semibold"
                   >
-                    Kepemimpinan Event (2024)
+                    Kepemimpinan Acara (2024)
                   </span>
                   <span class="text-xs text-slate-400 font-medium">BEM KM FISIP Unand</span>
                 </div>
-                <h3 class="text-lg font-bold text-white">
+                <h3 data-i18n="exp3_role" class="text-lg font-bold text-white">
                   Ketua Pelaksana Pekan Olahraga Mahasiswa (POM)
                 </h3>
                 <p class="text-xs text-emerald-300/90 font-medium mt-0.5">
@@ -964,7 +977,7 @@
                 <ul class="mt-3.5 space-y-2 text-xs sm:text-sm text-slate-300">
                   <li class="flex items-start gap-2">
                     <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                    <span>
+                    <span data-i18n-html="exp3_b1">
                       Memimpin
                       <strong>60+ panitia pelaksana</strong>
                       dalam menyelenggarakan turnamen antar-jurusan yang diikuti oleh lebih dari
@@ -974,7 +987,7 @@
                   </li>
                   <li class="flex items-start gap-2">
                     <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                    <span>
+                    <span data-i18n="exp3_b2">
                       Mengelola alokasi anggaran, perizinan venue, dan mitigasi risiko jadwal
                       pertandingan tanpa kendala operasional.
                     </span>
@@ -997,30 +1010,31 @@
               >
                 <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
                   <span
+                    data-i18n="exp4_badge"
                     class="px-3 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-semibold"
                   >
-                    Konferensi & Organisasi (2023)
+                    Konferensi &amp; Organisasi (2023)
                   </span>
                   <span class="text-xs text-slate-400 font-medium">IAPA & AIESEC in Unand</span>
                 </div>
-                <h3 class="text-lg font-bold text-white">
-                  Logistic Assistant (IAPA) & Local Project Youthfest (AIESEC)
+                <h3 data-i18n="exp4_role" class="text-lg font-bold text-white">
+                  Asisten Logistik (IAPA) &amp; Proyek Lokal Youthfest (AIESEC)
                 </h3>
-                <p class="text-xs text-emerald-300/90 font-medium mt-0.5">
-                  Kolaborasi Nasional & Pemberdayaan UMKM
+                <p data-i18n="exp4_loc" class="text-xs text-emerald-300/90 font-medium mt-0.5">
+                  Kolaborasi Nasional &amp; Pemberdayaan UMKM
                 </p>
                 <ul class="mt-3.5 space-y-2 text-xs sm:text-sm text-slate-300">
                   <li class="flex items-start gap-2">
                     <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                    <span>
+                    <span data-i18n-html="exp4_b1">
                       Mengelola inventaris perlengkapan dan kesiapan teknis konferensi akademik
                       <strong>Indonesian Association for Public Administration (IAPA)</strong>
-                      bagi ratusan akademisi & praktisi.
+                      bagi ratusan akademisi &amp; praktisi.
                     </span>
                   </li>
                   <li class="flex items-start gap-2">
                     <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                    <span>
+                    <span data-i18n-html="exp4_b2">
                       Berkontribusi aktif dalam eksekusi proyek lokal
                       <strong>Youthfest AIESEC in Unand</strong>
                       yang berfokus pada implementasi
@@ -1314,7 +1328,7 @@
                 >
                   Ronswid Shop
                 </h3>
-                <p class="text-slate-400 text-sm leading-relaxed mt-2.5">
+                <p data-i18n="proj1_desc" class="text-slate-400 text-sm leading-relaxed mt-2.5">
                   Sistem operasional toko ritel daring terpadu yang mengintegrasikan kurasi katalog
                   produk pilihan, otomatisasi alur pesanan, serta strategi optimasi konversi
                   pelanggan.
@@ -1325,8 +1339,10 @@
                 >
                   <i data-lucide="bar-chart-3" class="w-5 h-5 text-emerald-400 shrink-0"></i>
                   <div class="text-xs">
-                    <span class="text-slate-200 font-semibold">100% Zero-Inventory Risk</span>
-                    <span class="block text-slate-400">
+                    <span data-i18n="proj1_metric_title" class="text-slate-200 font-semibold">
+                      100% Bebas Risiko Stok Mati
+                    </span>
+                    <span data-i18n="proj1_metric_sub" class="block text-slate-400">
                       Sinkronisasi katalog &amp; pelacakan resi otomatis
                     </span>
                   </div>
@@ -1351,7 +1367,7 @@
                     class="w-full py-3 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold text-xs flex items-center justify-center gap-1.5 transition-all"
                   >
                     <i data-lucide="layers" class="w-3.5 h-3.5"></i>
-                    <span>Studi Kasus</span>
+                    <span data-i18n="btn_case_study">Studi Kasus</span>
                   </button>
                   <a
                     href="https://www.tokopedia.com/ronswid-shop"
@@ -1487,8 +1503,10 @@
                     <i data-lucide="shield-check" class="w-5 h-5"></i>
                   </div>
                   <div>
-                    <h3 class="text-lg font-bold text-white">Sertifikat Kompetensi</h3>
-                    <p class="text-xs text-slate-400">
+                    <h3 data-i18n="cert_col1_title" class="text-lg font-bold text-white">
+                      Sertifikat Kompetensi
+                    </h3>
+                    <p data-i18n="cert_col1_sub" class="text-xs text-slate-400">
                       Uji kemahiran terstandar &amp; ekosistem kerja
                     </p>
                   </div>
@@ -1514,7 +1532,7 @@
                         rel="noopener noreferrer"
                         class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-slate-700 hover:border-emerald-400 text-xs font-medium text-slate-200 hover:text-emerald-400 transition-colors"
                       >
-                        <span>Tampilkan Kredensial</span>
+                        <span data-i18n="cert_view_btn">Tampilkan Kredensial</span>
                         <i data-lucide="external-link" class="w-3 h-3"></i>
                       </a>
                       <button
@@ -1547,7 +1565,7 @@
                         rel="noopener noreferrer"
                         class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-slate-700 hover:border-emerald-400 text-xs font-medium text-slate-200 hover:text-emerald-400 transition-colors"
                       >
-                        <span>Tampilkan Kredensial</span>
+                        <span data-i18n="cert_view_btn">Tampilkan Kredensial</span>
                         <i data-lucide="external-link" class="w-3 h-3"></i>
                       </a>
                       <button
@@ -1572,9 +1590,11 @@
                     <i data-lucide="book-open-check" class="w-5 h-5"></i>
                   </div>
                   <div>
-                    <h3 class="text-lg font-bold text-white">Sertifikat Pelatihan</h3>
-                    <p class="text-xs text-slate-400">
-                      Pengembangan karir &amp; akselerasi alur kerja digital
+                    <h3 data-i18n="cert_col2_title" class="text-lg font-bold text-white">
+                      Sertifikat Pelatihan
+                    </h3>
+                    <p data-i18n="cert_col2_sub" class="text-xs text-slate-400">
+                      Pengembangan karier &amp; akselerasi alur kerja digital
                     </p>
                   </div>
                 </div>
@@ -1599,7 +1619,7 @@
                         rel="noopener noreferrer"
                         class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-slate-700 hover:border-cyan-400 text-xs font-medium text-slate-200 hover:text-cyan-400 transition-colors"
                       >
-                        <span>Tampilkan Kredensial</span>
+                        <span data-i18n="cert_view_btn">Tampilkan Kredensial</span>
                         <i data-lucide="external-link" class="w-3 h-3"></i>
                       </a>
                       <button
@@ -1632,7 +1652,7 @@
                         rel="noopener noreferrer"
                         class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-slate-700 hover:border-cyan-400 text-xs font-medium text-slate-200 hover:text-cyan-400 transition-colors"
                       >
-                        <span>Tampilkan Kredensial</span>
+                        <span data-i18n="cert_view_btn">Tampilkan Kredensial</span>
                         <i data-lucide="external-link" class="w-3 h-3"></i>
                       </a>
                       <button
@@ -1664,7 +1684,7 @@
                         rel="noopener noreferrer"
                         class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-slate-700 hover:border-cyan-400 text-xs font-medium text-slate-200 hover:text-cyan-400 transition-colors"
                       >
-                        <span>Tampilkan Kredensial</span>
+                        <span data-i18n="cert_view_btn">Tampilkan Kredensial</span>
                         <i data-lucide="external-link" class="w-3 h-3"></i>
                       </a>
                       <button
@@ -1697,16 +1717,17 @@
                       <i data-lucide="trophy" class="w-6 h-6"></i>
                     </div>
                     <span
+                      data-i18n="ach1_badge"
                       class="px-3 py-1 rounded-full bg-amber-500/10 text-amber-300 text-xs font-semibold"
                     >
                       Juara 2 • Juli 2026
                     </span>
                   </div>
-                  <h3 class="text-lg font-bold text-white">
+                  <h3 data-i18n="ach1_title" class="text-lg font-bold text-white">
                     Kompetisi Mengetik Cepat (Kategori Mahasiswa)
                   </h3>
                   <p class="text-xs text-emerald-400 font-medium mt-1">Universitas Andalas</p>
-                  <p class="text-slate-400 text-sm leading-relaxed mt-3">
+                  <p data-i18n-html="ach1_desc" class="text-slate-400 text-sm leading-relaxed mt-3">
                     Meraih peringkat ke-2 tingkat universitas dengan kecepatan mengetik
                     tersertifikasi sebesar
                     <strong class="text-slate-200">117 KPM (Kata Per Menit)</strong>
@@ -1734,11 +1755,13 @@
                       Cum Laude • IPK 3.78
                     </span>
                   </div>
-                  <h3 class="text-lg font-bold text-white">Sarjana Administrasi Publik (S.AP)</h3>
+                  <h3 data-i18n="ach2_title" class="text-lg font-bold text-white">
+                    Sarjana Administrasi Publik (S.AP)
+                  </h3>
                   <p class="text-xs text-emerald-400 font-medium mt-1">
                     FISIP Universitas Andalas (Juli 2026)
                   </p>
-                  <p class="text-slate-400 text-sm leading-relaxed mt-3">
+                  <p data-i18n-html="ach2_desc" class="text-slate-400 text-sm leading-relaxed mt-3">
                     Menyelesaikan studi dengan predikat pujian (
                     <strong class="text-slate-200">IPK 3.78/4.00</strong>
                     ) serta meraih
@@ -1841,7 +1864,9 @@
                     ></i>
                   </div>
                   <div>
-                    <div class="text-xs text-slate-400">Respons Cepat (WhatsApp)</div>
+                    <div data-i18n="contact_wa_sub" class="text-xs text-slate-400">
+                      Respons Cepat (WhatsApp)
+                    </div>
                     <div
                       class="text-sm sm:text-base font-bold text-white group-hover:text-emerald-400 transition-colors mt-0.5"
                     >
@@ -1967,14 +1992,15 @@
           &copy;
           <span id="current-year">2026</span>
           <strong class="text-slate-300">Naufal Giovedi Ronswid, S.AP</strong>
-          — ofaldigital.tech. Hak Cipta Dilindungi.
+          — ofaldigital.tech.
+          <span data-i18n="footer_rights">Hak Cipta Dilindungi.</span>
         </div>
         <div class="flex items-center gap-3">
           <span
             class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-400 font-mono text-[11px] border border-emerald-500/20"
           >
             <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-            System 100% Operational
+            <span data-i18n="footer_status">Sistem 100% Beroperasi</span>
           </span>
         </div>
       </div>
@@ -2783,13 +2809,13 @@
 
       // 12. Dynamic Typewriter Effect for Hero Subtitle (Kinetic Motion Stream)
       const phrases = [
-        'Public Administration',
-        'Business & Digital Operations',
-        'AI & Workflow Automation',
-        'Administrative Management',
-        'Web Development',
-        'Microsoft 365 Productivity',
-        'Digital Transformation',
+        'Administrasi Publik',
+        'Operasional Bisnis & Digital',
+        'Otomatisasi Alur Kerja & AI',
+        'Manajemen Administrasi',
+        'Pengembangan Web',
+        'Produktivitas Microsoft 365',
+        'Transformasi Digital',
       ];
       let phraseIdx = 0;
       let charIdx = 0;
@@ -2947,18 +2973,19 @@
         if (window.lucide) lucide.createIcons();
       }
 
-      // 16. Bilingual Switcher Engine (ID / EN) - Full Page Translation
+      // 16. Bilingual Switcher Engine (ID / EN) - Complete Consistency
       const i18nDict = {
         id: {
           nav_profile: 'Profil',
           nav_experience: 'Pengalaman',
           nav_skills: 'Keahlian',
           nav_portfolio: 'Portofolio',
+          nav_search: 'Cari',
+          nav_cmd: 'Pusat Kendali',
+          mob_cmd: 'Buka Pusat Kendali',
           nav_contact: 'Hubungi Saya',
           hero_badge: 'Terbuka untuk Peluang Karier & Kolaborasi Profesional',
-          hero_headline:
-            'Menjembatani Tata Kelola <span class="text-emerald-400">Administrasi Publik</span> dengan Efisiensi <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-300 animate-gradient-flow">Operasional Digital.</span>',
-          hero_hello: 'Halo, saya',
+          hero_hello: 'Halo, Saya',
           hero_desc:
             'Lulusan Ilmu Administrasi Publik Universitas Andalas dengan pengalaman tata usaha di <strong class="text-white">PT Agro Muko</strong> dan sertifikasi resmi <strong class="text-white">Microsoft 365</strong>. Mengintegrasikan ketelitian tata kelola kearsipan dan SOP kelembagaan dengan efisiensi alur kerja otomatis berbasis AI untuk menciptakan sistem kerja yang cepat, akurat, dan terukur.',
           cta_wa: 'Diskusi via WhatsApp',
@@ -2967,10 +2994,37 @@
           metric_gpa_sub: 'S1 Adm. Publik Unand',
           metric_acc: 'Akurasi 98%',
           metric_acc_sub: 'Input & Olah Dokumen',
+          photo_roles: 'Administrasi • Bisnis • Teknologi',
           exp_eyebrow: 'Rekam Jejak Profesional & Organisasi',
           exp_title: 'Pengalaman Administrasi & Kepemimpinan',
           exp_sub:
             'Setiap peran dilengkapi capaian terukur dalam pengelolaan dokumen korporat, koordinasi lintas divisi, dan pelaksanaan program skala regional maupun nasional.',
+          exp1_badge: 'Magang Korporat',
+          exp1_role: 'Staf Tata Usaha / Administrasi Perkantoran',
+          exp1_loc: 'Tanah Rekah Estate — Divisi Administrasi Perkebunan',
+          exp1_b1:
+            'Mengelola pengarsipan fisik dan digital lebih dari <strong>200+ dokumen operasional bulanan</strong> (absensi karyawan, laporan panen, dan logistik kebun) dengan akurasi tinggi.',
+          exp1_b2:
+            'Mempercepat rekapitulasi laporan harian menggunakan formula terstruktur di Microsoft Excel, memangkas waktu pengecekan data hingga <strong>30%</strong>.',
+          exp2_badge: 'Pengabdian Masyarakat (2025)',
+          exp2_role: 'Sekretaris KKN Nagari Batu Banyak',
+          exp2_b1:
+            'Menyusun <strong>45+ surat resmi, proposal program kerja, notulensi rapat, dan Laporan Pertanggungjawaban (LPJ)</strong> untuk 25+ anggota tim &amp; pemerintah nagari.',
+          exp2_b2:
+            'Membangun sistem pelacakan jadwal &amp; dokumentasi berbasis Google Workspace sehingga seluruh program kerja selesai <strong>100% tepat waktu</strong>.',
+          exp3_badge: 'Kepemimpinan Acara (2024)',
+          exp3_role: 'Ketua Pelaksana Pekan Olahraga Mahasiswa (POM)',
+          exp3_b1:
+            'Memimpin <strong>60+ panitia pelaksana</strong> dalam menyelenggarakan turnamen antar-jurusan yang diikuti oleh lebih dari <strong>300+ mahasiswa/atlet</strong>.',
+          exp3_b2:
+            'Mengelola alokasi anggaran, perizinan venue, dan mitigasi risiko jadwal pertandingan tanpa kendala operasional.',
+          exp4_badge: 'Konferensi & Organisasi (2023)',
+          exp4_role: 'Asisten Logistik (IAPA) & Proyek Lokal Youthfest (AIESEC)',
+          exp4_loc: 'Kolaborasi Nasional & Pemberdayaan UMKM',
+          exp4_b1:
+            'Mengelola inventaris perlengkapan dan kesiapan teknis konferensi akademik <strong>Indonesian Association for Public Administration (IAPA)</strong> bagi ratusan akademisi &amp; praktisi.',
+          exp4_b2:
+            'Berkontribusi aktif dalam eksekusi proyek lokal <strong>Youthfest AIESEC in Unand</strong> yang berfokus pada implementasi <strong>SDGs No. 8 (Decent Work and Economic Growth)</strong> melalui edukasi UMKM lokal.',
           skills_eyebrow: 'Perangkat Kerja & Teknologi',
           skills_title: '12 Ekosistem Produktivitas & Digital',
           skills_sub:
@@ -2982,7 +3036,24 @@
           tab_projects: 'Proyek',
           tab_certificates: 'Sertifikat',
           tab_achievements: 'Pencapaian',
+          proj1_desc:
+            'Sistem operasional toko ritel daring terpadu yang mengintegrasikan kurasi katalog produk pilihan, otomatisasi alur pesanan, serta strategi optimasi konversi pelanggan.',
+          proj1_metric_title: '100% Bebas Risiko Stok Mati',
+          proj1_metric_sub: 'Sinkronisasi katalog & pelacakan resi otomatis',
+          btn_case_study: 'Studi Kasus',
+          cert_col1_title: 'Sertifikat Kompetensi',
+          cert_col1_sub: 'Uji kemahiran terstandar & ekosistem kerja',
+          cert_col2_title: 'Sertifikat Pelatihan',
+          cert_col2_sub: 'Pengembangan karier & akselerasi alur kerja digital',
+          cert_view_btn: 'Tampilkan Kredensial',
           cert_preview_btn: 'Pratinjau',
+          ach1_badge: 'Juara 2 • Juli 2026',
+          ach1_title: 'Kompetisi Mengetik Cepat (Kategori Mahasiswa)',
+          ach1_desc:
+            'Meraih peringkat ke-2 tingkat universitas dengan kecepatan mengetik tersertifikasi sebesar <strong class="text-slate-200">117 KPM (Kata Per Menit)</strong> dan tingkat <strong class="text-slate-200">akurasi 98%</strong>, mendukung kecepatan entri data dan penyusunan dokumen administratif.',
+          ach2_title: 'Sarjana Administrasi Publik (S.AP)',
+          ach2_desc:
+            'Menyelesaikan studi dengan predikat pujian (<strong class="text-slate-200">IPK 3.78/4.00</strong>) serta meraih <strong class="text-slate-200">Nilai A</strong> pada tugas akhir skripsi mengenai evaluasi kualitas pelayanan publik dan kepuasan masyarakat.',
           cv_download_pdf: 'Unduh CV PDF (ATS)',
           cv_print_pdf: 'Cetak Halaman',
           contact_badge: 'Siap Berkontribusi & Bertumbuh Bersama',
@@ -2990,16 +3061,20 @@
           contact_desc:
             'Apakah tim atau perusahaan Anda membutuhkan tenaga profesional di bidang <strong class="text-white">Administrasi Publik, Tata Usaha Korporat, Operasional Digital, maupun Pengembangan Sistem Otomatisasi</strong>? Jangan ragu untuk menghubungi saya melalui kanal langsung di samping.',
           contact_copy: 'Salin Email',
+          contact_wa_sub: 'Respons Cepat (WhatsApp)',
+          footer_rights: 'Hak Cipta Dilindungi.',
+          footer_status: 'Sistem 100% Beroperasi',
         },
         en: {
           nav_profile: 'Profile',
           nav_experience: 'Experience',
           nav_skills: 'Skills',
           nav_portfolio: 'Portfolio',
+          nav_search: 'Search',
+          nav_cmd: 'Command Center',
+          mob_cmd: 'Open Command Center',
           nav_contact: 'Contact Me',
           hero_badge: 'Open to Career Opportunities & Professional Collaboration',
-          hero_headline:
-            'Bridging <span class="text-emerald-400">Public Administration</span> Governance with <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-300 animate-gradient-flow">Digital Operations.</span>',
           hero_hello: "Hello, I'm",
           hero_desc:
             'Cum Laude Public Administration graduate from Universitas Andalas with corporate office administration experience at <strong class="text-white">PT Agro Muko</strong> and official <strong class="text-white">Microsoft 365</strong> certification. Combining institutional SOP rigor with AI-powered workflow automation to deliver fast, accurate, and measurable operations.',
@@ -3009,10 +3084,37 @@
           metric_gpa_sub: 'B.A. Public Admin, Unand',
           metric_acc: '98% Accuracy',
           metric_acc_sub: 'Document & Data Entry',
+          photo_roles: 'Administration • Business • Technology',
           exp_eyebrow: 'Professional & Leadership Track Record',
           exp_title: 'Administration & Leadership Experience',
           exp_sub:
             'Every role highlights measurable impact across corporate records management, cross-division coordination, and regional to national program execution.',
+          exp1_badge: 'Corporate Internship',
+          exp1_role: 'Administration & Office Operations Staff',
+          exp1_loc: 'Tanah Rekah Estate — Plantation Administration Division',
+          exp1_b1:
+            'Managed physical and digital archiving of <strong>200+ monthly operational documents</strong> (attendance records, harvest reports, and estate logistics) with high precision.',
+          exp1_b2:
+            'Accelerated daily report consolidation using structured Microsoft Excel formulas, cutting data verification time by <strong>30%</strong>.',
+          exp2_badge: 'Community Service (2025)',
+          exp2_role: 'Secretary of KKN Nagari Batu Banyak',
+          exp2_b1:
+            'Drafted <strong>45+ official letters, program proposals, meeting minutes, and Accountability Reports (LPJ)</strong> for 25+ team members and local government.',
+          exp2_b2:
+            'Built a Google Workspace schedule and documentation tracking workflow, ensuring <strong>100% on-time program delivery</strong>.',
+          exp3_badge: 'Event Leadership (2024)',
+          exp3_role: 'Chief Organizer of Student Sports Week (POM)',
+          exp3_b1:
+            'Led <strong>60+ committee members</strong> in executing an inter-departmental tournament attended by over <strong>300+ student athletes</strong>.',
+          exp3_b2:
+            'Managed budget allocation, venue permits, and schedule risk mitigation with zero operational bottlenecks.',
+          exp4_badge: 'Conference & Organization (2023)',
+          exp4_role: 'Logistics Assistant (IAPA) & Youthfest Local Project (AIESEC)',
+          exp4_loc: 'National Collaboration & MSME Empowerment',
+          exp4_b1:
+            'Managed equipment inventory and technical readiness for the <strong>Indonesian Association for Public Administration (IAPA)</strong> academic conference for hundreds of scholars &amp; practitioners.',
+          exp4_b2:
+            'Actively contributed to <strong>Youthfest AIESEC in Unand</strong>, advancing <strong>UN SDGs No. 8 (Decent Work and Economic Growth)</strong> through local MSME education.',
           skills_eyebrow: 'Work Ecosystem & Technology',
           skills_title: '12 Productivity & Digital Tools',
           skills_sub:
@@ -3024,7 +3126,24 @@
           tab_projects: 'Projects',
           tab_certificates: 'Certificates',
           tab_achievements: 'Achievements',
+          proj1_desc:
+            'An integrated online retail operating system combining curated product catalogs, automated order fulfillment workflows, and customer conversion optimization.',
+          proj1_metric_title: '100% Zero-Inventory Risk',
+          proj1_metric_sub: 'Automated catalog sync & shipment tracking',
+          btn_case_study: 'Case Study',
+          cert_col1_title: 'Competency Certificates',
+          cert_col1_sub: 'Standardized proficiency & workplace ecosystem',
+          cert_col2_title: 'Training Certificates',
+          cert_col2_sub: 'Career readiness & digital workflow acceleration',
+          cert_view_btn: 'View Credential',
           cert_preview_btn: 'Preview',
+          ach1_badge: '2nd Place • July 2026',
+          ach1_title: 'Speed Typing Competition (University Category)',
+          ach1_desc:
+            'Earned 2nd place university-wide with a certified typing speed of <strong class="text-slate-200">117 WPM</strong> and <strong class="text-slate-200">98% accuracy</strong>, driving high-speed data entry and administrative documentation.',
+          ach2_title: 'Bachelor of Public Administration (S.AP)',
+          ach2_desc:
+            'Graduated with Cum Laude honors (<strong class="text-slate-200">GPA 3.78/4.00</strong>) and achieved an <strong class="text-slate-200">A grade</strong> on the final thesis evaluating public service quality and citizen satisfaction.',
           cv_download_pdf: 'Download ATS CV (PDF)',
           cv_print_pdf: 'Print Page',
           contact_badge: 'Ready to Contribute & Grow Together',
@@ -3032,18 +3151,21 @@
           contact_desc:
             'Is your team or organization looking for a dedicated professional in <strong class="text-white">Public Administration, Corporate Office Operations, Digital Workflows, or Automation Systems</strong>? Feel free to reach out through any direct channel on the right.',
           contact_copy: 'Copy Email',
+          contact_wa_sub: 'Fast Response (WhatsApp)',
+          footer_rights: 'All Rights Reserved.',
+          footer_status: 'System 100% Operational',
         },
       };
 
       const typewriterPhrasesByLang = {
         id: [
-          'Public Administration',
-          'Business & Digital Operations',
-          'AI & Workflow Automation',
-          'Administrative Management',
-          'Web Development',
-          'Microsoft 365 Productivity',
-          'Digital Transformation',
+          'Administrasi Publik',
+          'Operasional Bisnis & Digital',
+          'Otomatisasi Alur Kerja & AI',
+          'Manajemen Administrasi',
+          'Pengembangan Web',
+          'Produktivitas Microsoft 365',
+          'Transformasi Digital',
         ],
         en: [
           'Public Administration',
@@ -3078,6 +3200,10 @@
 
         if (typeof phrases !== 'undefined' && typewriterPhrasesByLang[lang]) {
           phrases.splice(0, phrases.length, ...typewriterPhrasesByLang[lang]);
+          phraseIdx = 0;
+          charIdx = 0;
+          isDeleting = false;
+          if (typewriterEl) typewriterEl.textContent = '';
         }
 
         const idBtn = document.getElementById('lang-btn-id');
