@@ -351,65 +351,90 @@
     ></div>
 
     <!-- Navigation Bar -->
-    <header class="sticky top-0 z-40 bg-slate-950/85 backdrop-blur-md border-b border-slate-800/80">
+    <header class="sticky top-0 z-40 bg-slate-950/80 backdrop-blur-xl border-b border-slate-800/70">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex items-center justify-between h-16 sm:h-20">
+        <div class="flex items-center justify-between gap-4 h-16 sm:h-[72px]">
           <!-- Brand Logo -->
-          <a href="#" class="flex items-center gap-2.5 group">
+          <a href="#" class="flex items-center gap-3 shrink-0 group">
             <div
-              class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-slate-950 font-extrabold text-base shadow-lg shadow-emerald-500/20 group-hover:scale-105 transition-transform"
+              class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-400 to-teal-600 flex items-center justify-center text-slate-950 font-extrabold text-sm shadow-lg shadow-emerald-500/20 group-hover:scale-105 transition-transform shrink-0"
             >
               NG
             </div>
-            <div class="flex flex-col">
-              <span class="font-bold text-slate-100 tracking-tight text-sm sm:text-base">
+            <div class="flex flex-col leading-tight">
+              <span
+                class="font-bold text-slate-100 tracking-tight text-sm sm:text-base whitespace-nowrap"
+              >
                 ofaldigital
                 <span class="text-emerald-400">.tech</span>
               </span>
-              <span class="text-[11px] text-slate-400 hidden sm:block">
+              <span class="text-[11px] text-slate-400 hidden xl:block whitespace-nowrap">
                 Naufal Giovedi Ronswid, S.AP
               </span>
             </div>
           </a>
 
           <!-- Desktop Menu -->
-          <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
-            <a href="#tentang" class="hover:text-emerald-400 transition-colors">Profil & Nilai</a>
-            <a href="#pengalaman" class="hover:text-emerald-400 transition-colors">Pengalaman</a>
-            <a href="#keahlian" class="hover:text-emerald-400 transition-colors">Keahlian</a>
-            <a href="#portofolio" class="hover:text-emerald-400 transition-colors">
-              Portofolio & Prestasi
+          <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-300">
+            <a href="#tentang" class="hover:text-emerald-400 transition-colors whitespace-nowrap">
+              Profil
             </a>
+            <a
+              href="#pengalaman"
+              class="hover:text-emerald-400 transition-colors whitespace-nowrap"
+            >
+              Pengalaman
+            </a>
+            <a href="#keahlian" class="hover:text-emerald-400 transition-colors whitespace-nowrap">
+              Keahlian
+            </a>
+            <a
+              href="#portofolio"
+              class="hover:text-emerald-400 transition-colors whitespace-nowrap"
+            >
+              Portofolio
+            </a>
+          </nav>
 
+          <!-- Desktop Action Controls -->
+          <div class="hidden lg:flex items-center gap-2.5 shrink-0">
             <!-- Spotlight / Command Palette Button -->
             <button
               onclick="toggleCommandPalette(true)"
               aria-label="Buka Command Palette"
-              class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-emerald-500/50 text-slate-400 hover:text-slate-100 transition-all text-xs font-mono"
+              class="flex items-center gap-2 px-3 py-2 rounded-xl bg-slate-900/90 border border-slate-800 hover:border-emerald-500/50 text-slate-400 hover:text-slate-100 transition-all text-xs whitespace-nowrap"
             >
-              <i data-lucide="search" class="w-3.5 h-3.5 text-emerald-400"></i>
-              <span>Cari (Ctrl+K)</span>
+              <i data-lucide="search" class="w-3.5 h-3.5 text-emerald-400 shrink-0"></i>
+              <span>Cari</span>
+              <kbd
+                class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-300 font-mono text-[10px] border border-slate-700/80"
+              >
+                Ctrl+K
+              </kbd>
             </button>
 
             <!-- Interactive Dashboard Quick Trigger -->
             <button
               onclick="openDashboardModal()"
-              class="px-3.5 py-2 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 font-semibold text-xs flex items-center gap-1.5 transition-all"
+              class="px-3.5 py-2 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 font-semibold text-xs flex items-center gap-1.5 transition-all whitespace-nowrap"
             >
-              <i data-lucide="activity" class="w-3.5 h-3.5 text-emerald-400 animate-pulse"></i>
+              <i
+                data-lucide="activity"
+                class="w-3.5 h-3.5 text-emerald-400 animate-pulse shrink-0"
+              ></i>
               <span>Command Center</span>
             </button>
 
             <a
               href="#kontak"
-              class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold transition-all shadow-lg shadow-emerald-500/20 active:scale-95"
+              class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs sm:text-sm transition-all shadow-lg shadow-emerald-500/20 hover:shadow-emerald-500/35 active:scale-95 whitespace-nowrap"
             >
               Hubungi Saya
             </a>
-          </nav>
+          </div>
 
           <!-- Mobile Action Buttons -->
-          <div class="flex items-center gap-2 md:hidden">
+          <div class="flex items-center gap-2 lg:hidden">
             <button
               onclick="toggleCommandPalette(true)"
               aria-label="Buka Command Palette Mobile"
@@ -431,7 +456,7 @@
       <!-- Mobile Dropdown Menu -->
       <div
         id="mobile-menu"
-        class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-4 pt-2 pb-5 space-y-2"
+        class="hidden lg:hidden bg-slate-900 border-b border-slate-800 px-4 pt-2 pb-5 space-y-2"
       >
         <a
           href="#tentang"
