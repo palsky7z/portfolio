@@ -152,7 +152,82 @@
       .animate-cursor {
         animation: cursorBlink 1s infinite;
       }
+      html {
+        overflow-x: hidden;
+      }
+      @media print {
+        body {
+          background: #ffffff !important;
+          color: #0f172a !important;
+        }
+        #bg-canvas,
+        #toast-stack,
+        header,
+        main,
+        footer,
+        #case-study-modal,
+        #command-palette-modal,
+        #dashboard-modal {
+          display: none !important;
+        }
+        #resume-modal {
+          position: static !important;
+          display: block !important;
+          background: #ffffff !important;
+          padding: 0 !important;
+        }
+        #resume-modal > div {
+          background: #ffffff !important;
+          color: #0f172a !important;
+          border: none !important;
+          box-shadow: none !important;
+          max-height: none !important;
+          overflow: visible !important;
+          padding: 0 !important;
+        }
+        #resume-modal h3,
+        #resume-modal h4,
+        #resume-modal p,
+        #resume-modal strong {
+          color: #0f172a !important;
+        }
+        #resume-modal .bg-slate-950 {
+          background: #f8fafc !important;
+          border-color: #cbd5e1 !important;
+        }
+        #resume-modal button,
+        #resume-modal a {
+          display: none !important;
+        }
+      }
     </style>
+    <meta name="robots" content="index, follow" />
+    <!-- Structured Data (Schema.org Person) for Google Search -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Naufal Giovedi Ronswid, S.AP",
+        "url": "https://ofaldigital.tech",
+        "image": "https://ofaldigital.tech/asset/og-preview.png",
+        "jobTitle": "Public Administration & Digital Operations Specialist",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Universitas Andalas"
+        },
+        "email": "mailto:giovediofal@gmail.com",
+        "telephone": "+6281374441960",
+        "sameAs": ["https://linkedin.com/in/naufalgiovedi", "https://github.com/palsky7z"],
+        "knowsAbout": [
+          "Public Administration",
+          "Office & Data Administration",
+          "SOP Management",
+          "Microsoft 365",
+          "AI Workflow Automation",
+          "Digital Operations"
+        ]
+      }
+    </script>
   </head>
   <body
     class="bg-slate-950 text-slate-200 font-sans antialiased selection:bg-emerald-500/30 selection:text-emerald-200 min-h-screen relative overflow-x-hidden"
@@ -583,7 +658,7 @@
                   Halo, Saya
                 </span>
                 <h1
-                  class="text-3xl sm:text-5xl lg:text-[50px] font-extrabold text-white tracking-tight leading-[1.15]"
+                  class="text-[28px] sm:text-5xl lg:text-[50px] font-extrabold text-white tracking-tight leading-[1.15] break-words"
                 >
                   Naufal Giovedi Ronswid
                   <span
@@ -706,8 +781,10 @@
                     <!-- Photo Display -->
                     <img
                       id="profile-display-img"
-                      src="asset/foto_ofal.png"
-                      onerror="this.src = 'asset/naufal_portrait.jpg'"
+                      src="asset/foto_ofal.webp"
+                      onerror="this.src = 'asset/foto_ofal.png'"
+                      fetchpriority="high"
+                      decoding="async"
                       alt="Naufal Giovedi Ronswid, S.AP"
                       class="w-full h-full object-cover object-top rounded-2xl"
                     />
@@ -1276,12 +1353,12 @@
 
             <!-- 3 Segmented Tab Buttons -->
             <div
-              class="inline-flex items-center p-1.5 mt-8 rounded-full bg-slate-900 border border-slate-800 shadow-lg"
+              class="inline-flex flex-wrap justify-center items-center p-1.5 mt-8 rounded-2xl sm:rounded-full bg-slate-900 border border-slate-800 shadow-lg gap-1"
             >
               <button
                 onclick="switchPortfolioTab('projects')"
                 id="tab-btn-projects"
-                class="portfolio-tab-btn px-5 py-2.5 rounded-full text-sm font-semibold flex items-center gap-2 transition-all bg-emerald-500 text-slate-950 shadow active:scale-95"
+                class="portfolio-tab-btn px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-xl sm:rounded-full text-xs sm:text-sm font-semibold flex items-center gap-2 transition-all bg-emerald-500 text-slate-950 shadow active:scale-95"
               >
                 <i data-lucide="briefcase" class="w-4 h-4"></i>
                 <span data-i18n="tab_projects">Proyek</span>
@@ -1289,7 +1366,7 @@
               <button
                 onclick="switchPortfolioTab('certificates')"
                 id="tab-btn-certificates"
-                class="portfolio-tab-btn px-5 py-2.5 rounded-full text-sm font-semibold flex items-center gap-2 transition-all text-slate-400 hover:text-white active:scale-95"
+                class="portfolio-tab-btn px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-xl sm:rounded-full text-xs sm:text-sm font-semibold flex items-center gap-2 transition-all text-slate-400 hover:text-white active:scale-95"
               >
                 <i data-lucide="award" class="w-4 h-4"></i>
                 <span data-i18n="tab_certificates">Sertifikat</span>
@@ -1297,7 +1374,7 @@
               <button
                 onclick="switchPortfolioTab('achievements')"
                 id="tab-btn-achievements"
-                class="portfolio-tab-btn px-5 py-2.5 rounded-full text-sm font-semibold flex items-center gap-2 transition-all text-slate-400 hover:text-white active:scale-95"
+                class="portfolio-tab-btn px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-xl sm:rounded-full text-xs sm:text-sm font-semibold flex items-center gap-2 transition-all text-slate-400 hover:text-white active:scale-95"
               >
                 <i data-lucide="trophy" class="w-4 h-4"></i>
                 <span data-i18n="tab_achievements">Pencapaian</span>
@@ -1452,7 +1529,7 @@
                     <span>Detail</span>
                   </button>
                   <a
-                    href="http://giovedistore.com/"
+                    href="https://giovedistore.com/"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="py-2.5 px-2 rounded-xl bg-slate-800 hover:bg-emerald-500 text-slate-100 hover:text-slate-950 font-semibold text-xs flex items-center justify-center gap-1 transition-all"
@@ -2442,8 +2519,53 @@
         },
       };
 
+      const caseStudiesEn = {
+        ronswid: {
+          badge: 'E-Commerce & Dropshipping Operations',
+          title: 'Ronswid Shop: Zero-Inventory Online Retail System',
+          previewImg: 'asset/preview-ronswid.png',
+          problem:
+            'Launching an online retail store typically requires heavy inventory capital and risks unsold stock, while manual order entry often delays shipment tracking updates.',
+          process:
+            'Designed a dropshipping workflow integrated with verified suppliers, structured high-converting product catalogs, and built automated order-tracking spreadsheets from checkout to delivery.',
+          outcome:
+            'Operated the store with 0% dead-stock risk, cut order processing time to under 15 minutes per transaction, and maintained high customer satisfaction.',
+          metrics: ['0% Dead-Stock Risk', '< 15 Min Order Processing', '100% Digital Tracking'],
+          tools: [
+            'Marketplace Management',
+            'Google Sheets Automation',
+            'Canva Visual Assets',
+            'Customer CRM',
+          ],
+        },
+        giovedi: {
+          badge: 'Digital Services & Visual Branding',
+          title: 'Giovedi Store: Micro-Transactions & Visual Identity Design',
+          previewImg: 'asset/preview-giovedi.png',
+          problem:
+            'Gaming communities and digital creators need instant digital product fulfillment alongside affordable, fast-turnaround logo and visual identity design.',
+          process:
+            'Combined digital fulfillment (top-ups & vouchers) with custom graphic design using Adobe Photoshop and CorelDraw modular templates to accelerate revisions.',
+          outcome:
+            'Completed 150+ digital transactions and visual identity projects (clan logos, banners, social assets) with a strong repeat-order rate.',
+          metrics: [
+            '150+ Transactions & Assets',
+            'Instant Delivery < 5 Min',
+            'High Repeat Client Rate',
+          ],
+          tools: [
+            'Adobe Photoshop',
+            'CorelDraw',
+            'WhatsApp Business Catalog',
+            'Digital Payment Gateway',
+          ],
+        },
+      };
+
       function openCaseStudy(key) {
-        const data = caseStudies[key];
+        const source =
+          typeof currentLang !== 'undefined' && currentLang === 'en' ? caseStudiesEn : caseStudies;
+        const data = source[key];
         if (!data) return;
 
         const html = `
@@ -3093,6 +3215,36 @@
           setLanguage('en');
         }
       } catch (e) {}
+
+      // 17. Clean URL Smooth Scroll (Eliminates # / #tentang / #keahlian from URL bar)
+      (function () {
+        if (window.location.hash) {
+          const targetId = window.location.hash.slice(1);
+          const targetEl = targetId ? document.getElementById(targetId) : null;
+          if (targetEl) {
+            setTimeout(() => targetEl.scrollIntoView({ behavior: 'smooth' }), 60);
+          }
+          history.replaceState(null, '', window.location.pathname + window.location.search);
+        }
+
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+          link.addEventListener('click', function (e) {
+            const href = this.getAttribute('href');
+            e.preventDefault();
+            if (href === '#' || href === '') {
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            } else {
+              const target = document.getElementById(href.slice(1));
+              if (target) {
+                target.scrollIntoView({ behavior: 'smooth' });
+              }
+            }
+            if (window.location.hash) {
+              history.replaceState(null, '', window.location.pathname + window.location.search);
+            }
+          });
+        });
+      })();
     </script>
   </body>
 </html>
