@@ -114,7 +114,17 @@
     "contact_copy": "Copy Email",
     "contact_wa_sub": "Fast Response (WhatsApp)",
     "footer_rights": "All Rights Reserved.",
-    "footer_status": "System 100% Operational"
+    "footer_status": "System 100% Operational",
+    "skip_to_content": "Skip to main content",
+    "recruiter_badge": "Recruiter Mode Active — Executive Snapshot",
+    "recruiter_summary": "Layout prioritized for fast recruiter review: Work Experience, Education (GPA 3.78/4.00 Cum Laude), Verified Competencies, and Featured Projects.",
+    "recruiter_back_creative": "Creative Mode",
+    "cc_ux_title": "View Mode, Theme & Accessibility",
+    "cc_mode_label": "Experience Mode",
+    "cc_theme_label": "Color Theme",
+    "cc_motion_label": "Motion & Animation",
+    "cc_qr_title": "Portfolio QR",
+    "cc_qr_copy": "Copy Link"
   },
   "typewriterPhrases": [
     "Public Administration & Digital Operations",

@@ -1,0 +1,203 @@
+/* Theme (Dark / Light), Experience Mode (Creative / Recruiter), Reduced Motion & A11y Focus */
+
+:focus-visible {
+  outline: 2px solid #10b981;
+  outline-offset: 2px;
+}
+
+/* Reduced Motion Override (JS preference or OS preference) */
+html[data-reduced-motion='true'] *,
+html[data-reduced-motion='true'] *::before,
+html[data-reduced-motion='true'] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+html[data-reduced-motion='true'] #bg-canvas {
+  opacity: 0.25;
+}
+
+/* Recruiter Mode Layout Prioritization & Clean Presentation */
+#recruiter-summary-bar {
+  display: none;
+}
+
+html[data-mode='recruiter'] #recruiter-summary-bar {
+  display: block;
+}
+
+html[data-mode='recruiter'] #bg-canvas {
+  display: none !important;
+}
+
+html[data-mode='recruiter'] main {
+  display: flex;
+  flex-direction: column;
+}
+
+html[data-mode='recruiter'] #hero {
+  order: 1;
+  padding-top: 2rem;
+  padding-bottom: 2.5rem;
+}
+
+html[data-mode='recruiter'] #recruiter-summary-bar {
+  order: 2;
+}
+
+html[data-mode='recruiter'] #pengalaman {
+  order: 3;
+}
+
+html[data-mode='recruiter'] #pendidikan {
+  order: 4;
+}
+
+html[data-mode='recruiter'] #keahlian {
+  order: 5;
+}
+
+html[data-mode='recruiter'] #portofolio {
+  order: 6;
+}
+
+html[data-mode='recruiter'] #tentang {
+  order: 7;
+}
+
+html[data-mode='recruiter'] #kontak {
+  order: 8;
+}
+
+/* Light Theme & Recruiter Light Surface Tokens */
+html[data-theme='light'] body {
+  background-color: #f8fafc !important;
+  color: #1e293b !important;
+}
+
+html[data-theme='light'] #bg-canvas {
+  opacity: 0.12;
+}
+
+html[data-theme='light'] header {
+  background-color: rgba(255, 255, 255, 0.92) !important;
+  border-color: #e2e8f0 !important;
+}
+
+html[data-theme='light'] footer {
+  background-color: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+  color: #475569 !important;
+}
+
+html[data-theme='light'] .bg-slate-950,
+html[data-theme='light'] .bg-slate-950\/90,
+html[data-theme='light'] .bg-slate-950\/80 {
+  background-color: #f8fafc !important;
+}
+
+html[data-theme='light'] .bg-slate-900,
+html[data-theme='light'] .bg-slate-900\/90,
+html[data-theme='light'] .bg-slate-900\/85,
+html[data-theme='light'] .bg-slate-900\/80,
+html[data-theme='light'] .bg-slate-900\/70 {
+  background-color: #ffffff !important;
+}
+
+html[data-theme='light'] .bg-slate-800,
+html[data-theme='light'] .bg-slate-800\/90 {
+  background-color: #e2e8f0 !important;
+  color: #0f172a !important;
+}
+
+html[data-theme='light'] .bg-gradient-to-br.from-slate-900 {
+  background-image: linear-gradient(to bottom right, #ffffff, #f1f5f9) !important;
+}
+
+html[data-theme='light'] .border-slate-900,
+html[data-theme='light'] .border-slate-800,
+html[data-theme='light'] .border-slate-800\/90,
+html[data-theme='light'] .border-slate-800\/80,
+html[data-theme='light'] .border-slate-800\/70,
+html[data-theme='light'] .border-slate-800\/60,
+html[data-theme='light'] .border-slate-700,
+html[data-theme='light'] .border-slate-700\/80 {
+  border-color: #cbd5e1 !important;
+}
+
+html[data-theme='light'] .text-white,
+html[data-theme='light'] .text-slate-100,
+html[data-theme='light'] .text-slate-200 {
+  color: #0f172a !important;
+}
+
+html[data-theme='light'] .text-slate-300 {
+  color: #334155 !important;
+}
+
+html[data-theme='light'] .text-slate-400,
+html[data-theme='light'] .text-slate-500 {
+  color: #475569 !important;
+}
+
+html[data-theme='light'] .text-emerald-400,
+html[data-theme='light'] .text-emerald-300,
+html[data-theme='light'] .text-emerald-300\/90,
+html[data-theme='light'] .text-teal-300 {
+  color: #047857 !important;
+}
+
+html[data-theme='light'] .bg-emerald-500.text-slate-950,
+html[data-theme='light'] .bg-emerald-500 .text-slate-950 {
+  background-color: #059669 !important;
+  color: #ffffff !important;
+}
+
+html[data-theme='light'] .bg-emerald-500.text-slate-950:hover {
+  background-color: #047857 !important;
+}
+
+html[data-theme='light'] .bg-clip-text.text-transparent {
+  -webkit-text-fill-color: #047857;
+  color: #047857 !important;
+}
+
+html[data-theme='light'] .text-amber-300,
+html[data-theme='light'] .text-amber-400 {
+  color: #b45309 !important;
+}
+
+html[data-theme='light'] .text-cyan-400 {
+  color: #0e7490 !important;
+}
+
+html[data-theme='light'] .text-rose-400 {
+  color: #be123c !important;
+}
+
+html[data-theme='light'] .text-indigo-300,
+html[data-theme='light'] .text-indigo-400 {
+  color: #4338ca !important;
+}
+
+html[data-theme='light'] .blur-\[120px\],
+html[data-theme='light'] .blur-\[130px\],
+html[data-theme='light'] .blur-\[140px\] {
+  opacity: 0.25 !important;
+}
+
+html[data-theme='light'] .shadow-xl,
+html[data-theme='light'] .shadow-2xl {
+  box-shadow:
+    0 10px 25px -5px rgba(15, 23, 42, 0.08),
+    0 4px 10px -6px rgba(15, 23, 42, 0.05) !important;
+}
+
+html[data-theme='light'] #case-study-modal,
+html[data-theme='light'] #resume-modal,
+html[data-theme='light'] #command-palette-modal,
+html[data-theme='light'] #dashboard-modal {
+  background-color: rgba(15, 23, 42, 0.55) !important;
+}

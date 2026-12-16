@@ -33,6 +33,7 @@ html {
     border: none !important;
     box-shadow: none !important;
     max-height: none !important;
+    max-width: 100% !important;
     overflow: visible !important;
     padding: 0 !important;
   }
@@ -40,7 +41,8 @@ html {
   #resume-modal h3,
   #resume-modal h4,
   #resume-modal p,
-  #resume-modal strong {
+  #resume-modal strong,
+  #resume-modal span {
     color: #0f172a !important;
   }
 
@@ -52,5 +54,9 @@ html {
   #resume-modal button,
   #resume-modal a {
     display: none !important;
+  }
+
+  #resume-modal .print-qr-box {
+    display: flex !important;
   }
 }

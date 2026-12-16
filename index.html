@@ -97,6 +97,14 @@
   <body
     class="bg-slate-950 text-slate-200 font-sans antialiased selection:bg-emerald-500/30 selection:text-emerald-200 min-h-screen relative overflow-x-hidden"
   >
+    <a
+      href="#main-content"
+      data-i18n="skip_to_content"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:px-4 focus:py-2 focus:rounded-xl focus:bg-emerald-500 focus:text-slate-950 focus:font-bold focus:text-xs"
+    >
+      Lewati ke konten utama
+    </a>
+
     <!-- Interactive 2D Floating Glowing Emerald Orbs Canvas ("Bulat-Bulat Bergerak") -->
     <canvas id="bg-canvas" class="fixed inset-0 pointer-events-none z-0"></canvas>
 
@@ -255,6 +263,8 @@
             <button
               id="mobile-menu-btn"
               aria-label="Buka Menu"
+              aria-expanded="false"
+              aria-controls="mobile-menu"
               class="p-2 sm:p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 hover:text-emerald-400"
             >
               <i data-lucide="menu" class="w-4 h-4 sm:w-5 sm:h-5"></i>
@@ -321,7 +331,61 @@
       </div>
     </header>
 
-    <main class="relative z-10">
+    <main id="main-content" class="relative z-10">
+      <!-- RECRUITER MODE EXECUTIVE SNAPSHOT (Visible only when Recruiter Mode is active) -->
+      <section
+        id="recruiter-summary-bar"
+        aria-label="Recruiter Mode Summary"
+        class="border-b border-emerald-500/30 bg-emerald-500/5 py-5"
+      >
+        <div
+          class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4"
+        >
+          <div class="space-y-1">
+            <div
+              class="inline-flex items-center gap-2 text-xs font-bold text-emerald-400 uppercase tracking-wider"
+            >
+              <i data-lucide="user-check" class="w-4 h-4"></i>
+              <span data-i18n="recruiter_badge">Recruiter Mode Aktif — Ringkasan Eksekutif</span>
+            </div>
+            <p
+              data-i18n="recruiter_summary"
+              class="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-3xl"
+            >
+              Urutan tampilan diprioritaskan untuk tinjauan cepat perekrut: Pengalaman Kerja,
+              Pendidikan (IPK 3.78/4.00 Cum Laude), Kompetensi Teruji, dan Proyek Unggulan.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <a
+              href="asset/documents/CV_Naufal_Giovedi_Ronswid.pdf"
+              download="CV_Naufal_Giovedi_Ronswid_SAP.pdf"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-500 text-slate-950 font-bold text-xs shadow transition-colors"
+            >
+              <i data-lucide="download" class="w-3.5 h-3.5"></i>
+              <span data-i18n="cta_cv">Unduh CV</span>
+            </a>
+            <button
+              type="button"
+              data-action="print-resume"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-900 border border-slate-700 text-slate-100 font-semibold text-xs transition-colors"
+            >
+              <i data-lucide="printer" class="w-3.5 h-3.5 text-emerald-400"></i>
+              <span data-i18n="cv_print_pdf">Cetak Halaman</span>
+            </button>
+            <button
+              type="button"
+              data-action="set-mode"
+              data-target="creative"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-900 border border-slate-700 text-slate-300 font-semibold text-xs transition-colors"
+            >
+              <i data-lucide="sparkles" class="w-3.5 h-3.5 text-emerald-400"></i>
+              <span data-i18n="recruiter_back_creative">Creative Mode</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
       <!-- 1. HERO SECTION: Unified Executive & Strategic Operations Showcase -->
       <section
         id="hero"
@@ -2325,6 +2389,9 @@
     <!-- ===================================================================== -->
     <div
       id="case-study-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Detail Studi Kasus Proyek"
       class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4 bg-slate-950/80 backdrop-blur-md"
     >
       <div
@@ -2348,6 +2415,9 @@
     <!-- ===================================================================== -->
     <div
       id="resume-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="resume-modal-title"
       class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4 bg-slate-950/80 backdrop-blur-md"
     >
       <div
@@ -2363,14 +2433,34 @@
         </button>
 
         <div class="space-y-5">
-          <div class="border-b border-slate-800 pb-4 pr-8">
-            <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">
-              Executive Curriculum Vitae
-            </span>
-            <h3 class="text-2xl font-extrabold text-white mt-1">Naufal Giovedi Ronswid, S.AP</h3>
-            <p class="text-xs sm:text-sm text-slate-400 mt-1">
-              giovediofal@gmail.com &bull; +62 813-7444-1960 &bull; ofaldigital.tech
-            </p>
+          <div class="border-b border-slate-800 pb-4 pr-10 flex items-start justify-between gap-4">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">
+                Executive Curriculum Vitae
+              </span>
+              <h3 id="resume-modal-title" class="text-2xl font-extrabold text-white mt-1">
+                Naufal Giovedi Ronswid, S.AP
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-400 mt-1">
+                giovediofal@gmail.com &bull; +62 813-7444-1960 &bull; ofaldigital.tech
+              </p>
+            </div>
+            <div
+              class="print-qr-box hidden sm:flex flex-col items-center p-1.5 rounded-xl bg-white border border-slate-700/40 shrink-0"
+            >
+              <img
+                src="asset/profile/portfolio-qr.svg"
+                alt="QR Code menuju ofaldigital.tech"
+                width="68"
+                height="68"
+                loading="lazy"
+                decoding="async"
+                class="w-[68px] h-[68px]"
+              />
+              <span class="text-[9px] font-mono text-slate-900 font-semibold mt-0.5">
+                ofaldigital.tech
+              </span>
+            </div>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm">
@@ -2452,6 +2542,9 @@
     <!-- ===================================================================== -->
     <div
       id="command-palette-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Spotlight Command Palette"
       class="fixed inset-0 z-50 hidden items-start justify-center pt-20 px-4 bg-slate-950/80 backdrop-blur-md"
     >
       <div
@@ -2463,7 +2556,8 @@
           <input
             id="command-input"
             type="text"
-            placeholder="Ketik perintah atau cari (contoh: cv, proyek, sertifikat, wa, trace)..."
+            aria-label="Cari perintah cepat"
+            placeholder="Ketik perintah atau cari (contoh: recruiter, light, cv, proyek, qr)..."
             class="w-full bg-transparent px-3 py-4 text-sm text-slate-100 placeholder-slate-500 focus:outline-none font-sans"
           />
           <span
@@ -2474,7 +2568,12 @@
         </div>
 
         <!-- Command List Items -->
-        <div id="command-list" class="max-h-80 overflow-y-auto p-2 space-y-1 text-xs">
+        <div
+          id="command-list"
+          role="listbox"
+          aria-label="Daftar Perintah Cepat"
+          class="max-h-80 overflow-y-auto p-2 space-y-1 text-xs"
+        >
           <!-- Rendered dynamically -->
         </div>
       </div>
@@ -2485,6 +2584,9 @@
     <!-- ===================================================================== -->
     <div
       id="dashboard-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="dashboard-modal-title"
       class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4 bg-slate-950/85 backdrop-blur-md"
     >
       <div
@@ -2509,15 +2611,18 @@
               <span
                 class="text-xs font-mono font-semibold uppercase tracking-wider text-emerald-400"
               >
-                Interactive Telemetry & Alur Otomasi
+                Interactive Telemetry &amp; Experience Controls
               </span>
             </div>
-            <h3 class="text-xl sm:text-2xl font-extrabold text-white mt-1">
+            <h3
+              id="dashboard-modal-title"
+              class="text-xl sm:text-2xl font-extrabold text-white mt-1"
+            >
               Digital Operations Command Center
             </h3>
             <p class="text-xs text-slate-400 mt-0.5">
-              Monitoring arsitektur sistem, efisiensi alur kerja publik, dan simulasi otomasi
-              realtime.
+              Pengaturan Mode Perekrut, Tema, Aksesibilitas Gerakan, QR Portofolio, dan Simulasi
+              Otomasi.
             </p>
           </div>
 
@@ -2534,6 +2639,161 @@
               Ping:
               <strong id="telemetry-ping" class="text-emerald-400">18ms</strong>
             </span>
+          </div>
+        </div>
+
+        <!-- Experience Mode, Theme, Motion Controls & QR Code -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 my-6">
+          <div
+            class="lg:col-span-8 p-4 sm:p-5 rounded-2xl bg-slate-950 border border-slate-800 space-y-4"
+          >
+            <div
+              class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-400"
+            >
+              <i data-lucide="sliders-horizontal" class="w-4 h-4"></i>
+              <span data-i18n="cc_ux_title">Mode Tampilan, Tema &amp; Aksesibilitas</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+              <!-- Experience Mode -->
+              <div class="space-y-2">
+                <div data-i18n="cc_mode_label" class="font-semibold text-slate-300">
+                  Mode Tampilan
+                </div>
+                <div class="flex flex-wrap gap-1.5">
+                  <button
+                    type="button"
+                    id="pref-mode-creative"
+                    data-action="set-mode"
+                    data-target="creative"
+                    aria-pressed="true"
+                    class="px-3 py-1.5 rounded-xl text-xs font-bold bg-emerald-500 text-slate-950 shadow transition-all"
+                  >
+                    Creative
+                  </button>
+                  <button
+                    type="button"
+                    id="pref-mode-recruiter"
+                    data-action="set-mode"
+                    data-target="recruiter"
+                    aria-pressed="false"
+                    class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 border border-slate-800 text-slate-300 hover:border-emerald-500/40 transition-all"
+                  >
+                    Recruiter
+                  </button>
+                </div>
+              </div>
+
+              <!-- Theme -->
+              <div class="space-y-2">
+                <div data-i18n="cc_theme_label" class="font-semibold text-slate-300">
+                  Tema Warna
+                </div>
+                <div class="flex flex-wrap gap-1.5">
+                  <button
+                    type="button"
+                    id="pref-theme-dark"
+                    data-action="set-theme"
+                    data-target="dark"
+                    aria-pressed="true"
+                    class="px-3 py-1.5 rounded-xl text-xs font-bold bg-emerald-500 text-slate-950 shadow transition-all"
+                  >
+                    Dark
+                  </button>
+                  <button
+                    type="button"
+                    id="pref-theme-light"
+                    data-action="set-theme"
+                    data-target="light"
+                    aria-pressed="false"
+                    class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 border border-slate-800 text-slate-300 hover:border-emerald-500/40 transition-all"
+                  >
+                    Light
+                  </button>
+                  <button
+                    type="button"
+                    id="pref-theme-system"
+                    data-action="set-theme"
+                    data-target="system"
+                    aria-pressed="false"
+                    class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 border border-slate-800 text-slate-300 hover:border-emerald-500/40 transition-all"
+                  >
+                    System
+                  </button>
+                </div>
+              </div>
+
+              <!-- Motion -->
+              <div class="space-y-2">
+                <div data-i18n="cc_motion_label" class="font-semibold text-slate-300">
+                  Animasi &amp; Gerakan
+                </div>
+                <div class="flex flex-wrap gap-1.5">
+                  <button
+                    type="button"
+                    id="pref-motion-auto"
+                    data-action="set-motion"
+                    data-target="auto"
+                    aria-pressed="true"
+                    class="px-3 py-1.5 rounded-xl text-xs font-bold bg-emerald-500 text-slate-950 shadow transition-all"
+                  >
+                    Auto
+                  </button>
+                  <button
+                    type="button"
+                    id="pref-motion-on"
+                    data-action="set-motion"
+                    data-target="on"
+                    aria-pressed="false"
+                    class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 border border-slate-800 text-slate-300 hover:border-emerald-500/40 transition-all"
+                  >
+                    Reduced
+                  </button>
+                  <button
+                    type="button"
+                    id="pref-motion-off"
+                    data-action="set-motion"
+                    data-target="off"
+                    aria-pressed="false"
+                    class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 border border-slate-800 text-slate-300 hover:border-emerald-500/40 transition-all"
+                  >
+                    Full
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- QR Code Card -->
+          <div
+            class="lg:col-span-4 p-4 sm:p-5 rounded-2xl bg-slate-950 border border-slate-800 flex items-center gap-4"
+          >
+            <div class="p-2 rounded-xl bg-white shrink-0 border border-slate-700/40">
+              <img
+                src="asset/profile/portfolio-qr.svg"
+                alt="QR Code Portofolio ofaldigital.tech"
+                width="84"
+                height="84"
+                loading="lazy"
+                decoding="async"
+                class="w-[84px] h-[84px]"
+              />
+            </div>
+            <div class="min-w-0 space-y-2">
+              <div class="flex items-center gap-1.5 text-xs font-bold text-emerald-400">
+                <i data-lucide="qr-code" class="w-3.5 h-3.5"></i>
+                <span data-i18n="cc_qr_title">QR Portofolio</span>
+              </div>
+              <p class="text-[11px] text-slate-400 font-mono truncate">https://ofaldigital.tech/</p>
+              <button
+                type="button"
+                data-action="copy-portfolio-url"
+                class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-emerald-500 text-slate-200 hover:text-slate-950 text-[11px] font-semibold transition-colors"
+              >
+                <i data-lucide="copy" class="w-3 h-3"></i>
+                <span data-i18n="cc_qr_copy">Salin Link</span>
+              </button>
+            </div>
           </div>
         </div>
 

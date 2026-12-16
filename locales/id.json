@@ -114,7 +114,17 @@
     "contact_copy": "Salin Email",
     "contact_wa_sub": "Respons Cepat (WhatsApp)",
     "footer_rights": "Hak Cipta Dilindungi.",
-    "footer_status": "Sistem 100% Beroperasi"
+    "footer_status": "Sistem 100% Beroperasi",
+    "skip_to_content": "Lewati ke konten utama",
+    "recruiter_badge": "Recruiter Mode Aktif — Ringkasan Eksekutif",
+    "recruiter_summary": "Urutan tampilan diprioritaskan untuk tinjauan cepat perekrut: Pengalaman Kerja, Pendidikan (IPK 3.78/4.00 Cum Laude), Kompetensi Teruji, dan Proyek Unggulan.",
+    "recruiter_back_creative": "Creative Mode",
+    "cc_ux_title": "Mode Tampilan, Tema & Aksesibilitas",
+    "cc_mode_label": "Mode Tampilan",
+    "cc_theme_label": "Tema Warna",
+    "cc_motion_label": "Animasi & Gerakan",
+    "cc_qr_title": "QR Portofolio",
+    "cc_qr_copy": "Salin Link"
   },
   "typewriterPhrases": [
     "Public Administration & Digital Operations",

@@ -146,6 +146,14 @@ export function initParticles() {
     ctx.globalAlpha = 1;
   }
 
+  function isMotionReduced() {
+    return (
+      reducedMotionQuery.matches ||
+      document.documentElement.getAttribute('data-reduced-motion') === 'true' ||
+      document.documentElement.getAttribute('data-mode') === 'recruiter'
+    );
+  }
+
   function stopLoop() {
     if (rafId !== null) {
       cancelAnimationFrame(rafId);
@@ -154,7 +162,7 @@ export function initParticles() {
   }
 
   function tick(now) {
-    if (document.hidden || reducedMotionQuery.matches) {
+    if (document.hidden || isMotionReduced()) {
       rafId = null;
       return;
     }
@@ -168,7 +176,7 @@ export function initParticles() {
 
   function startLoop() {
     stopLoop();
-    if (reducedMotionQuery.matches) {
+    if (isMotionReduced()) {
       drawFrame(false);
       return;
     }
@@ -231,6 +239,10 @@ export function initParticles() {
   });
 
   reducedMotionQuery.addEventListener('change', () => {
+    startLoop();
+  });
+
+  document.addEventListener('ofal:preferenceschange', () => {
     startLoop();
   });
 

@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.5.0] - 2026-12-16 (Phase 5 — Advanced User Experience)
+
+### Added
+
+- Mengintegrasikan **Recruiter Mode** dan **Creative Mode** ke dalam Pusat Kendali (`#dashboard-modal`) serta Command Palette, lengkap dengan bilah ringkasan eksekutif perekrut dan prioritas urutan bagian (Pengalaman → Pendidikan → Keahlian → Proyek).
+- Menambahkan **Light Mode**, **Dark Mode**, dan **System Theme** (`css/themes.css`) serta **Reduced Motion Mode** (`Auto`, `Reduced`, `Full`) dengan persistensi `localStorage` (`js/preferences.js`).
+- Menambahkan **QR Code SVG** (`asset/profile/portfolio-qr.svg`) menuju `https://ofaldigital.tech/` pada Pusat Kendali dan Modal Resume (ikut tercetak pada mode print).
+- Menambahkan focus trap modal, pemulihan fokus penutupan modal, skip-to-content link, serta navigasi keyboard panah atas/bawah + Enter pada Command Palette (`js/navigation.js`).
+
+### Changed
+
+- Menyesuaikan `js/particles.js` dan `js/animations.js` agar merespons perubahan preferensi mode & gerakan secara realtime.
+- Memperbarui `css/responsive.css` untuk cetakan resume & menyempurnakan `locales/id.json`, `locales/en.json`, dan versi paket `2.5.0`.
+
 ## [2.4.0] - 2026-12-16 (Phase 4 — Professional Project Showcase)
 
 ### Added

@@ -81,6 +81,14 @@ export async function setLanguage(lang, options = {}) {
         : 'Cari proyek, kategori, atau perangkat...';
   }
 
+  const commandInputEl = document.getElementById('command-input');
+  if (commandInputEl) {
+    commandInputEl.placeholder =
+      lang === 'en'
+        ? 'Type a command or search (e.g., recruiter, light, cv, projects, qr)...'
+        : 'Ketik perintah atau cari (contoh: recruiter, light, cv, proyek, qr)...';
+  }
+
   try {
     localStorage.setItem('ofal_lang', lang);
   } catch (e) {}

@@ -1,5 +1,5 @@
 /**
- * Main Application Entry Point — Portofolio Ofal (V2.2.0)
+ * Main Application Entry Point — Portofolio Ofal (V2.5.0)
  */
 import { renderLucideIcons } from './lucide-icons.js';
 import { initParticles } from './particles.js';
@@ -12,9 +12,11 @@ import {
 import { getCurrentLang, initTranslation, setLanguage } from './translation.js';
 import { initPortfolio, openCaseStudy, switchPortfolioTab } from './portfolio.js';
 import { initSkills } from './skills.js';
+import { initPreferences, setExperienceMode, setMotionMode, setThemeMode } from './preferences.js';
 import {
   closeModal,
   copyEmail,
+  copyPortfolioUrl,
   initCommandPalette,
   initMobileMenu,
   initModalBindings,
@@ -40,6 +42,15 @@ function bindUIActions() {
       case 'toggle-language':
         setLanguage(getCurrentLang() === 'id' ? 'en' : 'id');
         break;
+      case 'set-mode':
+        setExperienceMode(target, true);
+        break;
+      case 'set-theme':
+        setThemeMode(target, true);
+        break;
+      case 'set-motion':
+        setMotionMode(target, true);
+        break;
       case 'open-command-palette':
         toggleCommandPalette(true);
         break;
@@ -64,6 +75,9 @@ function bindUIActions() {
       case 'copy-email':
         copyEmail();
         break;
+      case 'copy-portfolio-url':
+        copyPortfolioUrl();
+        break;
       case 'run-trace':
         runAlgorithmTrace();
         break;
@@ -82,6 +96,7 @@ function bindUIActions() {
 }
 
 async function initApp() {
+  initPreferences();
   renderLucideIcons();
 
   const yearEl = document.getElementById('current-year');
@@ -94,6 +109,7 @@ async function initApp() {
   } else {
     setTimeout(() => initParticles(), 300);
   }
+
   initMobileMenu();
   initModalBindings();
   initCommandPalette();
@@ -111,6 +127,9 @@ async function initApp() {
 // Expose global helpers for backward compatibility
 Object.assign(window, {
   setLanguage,
+  setExperienceMode,
+  setThemeMode,
+  setMotionMode,
   toggleCommandPalette,
   openDashboardModal,
   openResumeModal,
@@ -118,6 +137,7 @@ Object.assign(window, {
   openCaseStudy,
   closeModal,
   copyEmail,
+  copyPortfolioUrl,
   runAlgorithmTrace,
   updateCalculator,
 });

@@ -103,6 +103,14 @@ export function initCounterObserver() {
   counterObserver.observe(keyMetricsSection);
 }
 
+function isReducedMotionActive() {
+  return (
+    Boolean(reducedMotionQuery.matches) ||
+    document.documentElement.getAttribute('data-reduced-motion') === 'true' ||
+    document.documentElement.getAttribute('data-mode') === 'recruiter'
+  );
+}
+
 export function setTypewriterPhrases(newPhrases) {
   if (!Array.isArray(newPhrases) || newPhrases.length === 0) return;
   phrases = [...newPhrases];
@@ -110,7 +118,7 @@ export function setTypewriterPhrases(newPhrases) {
   charIdx = 0;
   isDeleting = false;
   if (typewriterEl) {
-    typewriterEl.textContent = reducedMotionQuery.matches ? phrases[0] : '';
+    typewriterEl.textContent = isReducedMotionActive() ? phrases[0] : '';
   }
 }
 
@@ -118,13 +126,20 @@ export function initTypewriter() {
   typewriterEl = document.getElementById('typewriter-text');
   if (!typewriterEl) return;
 
-  if (reducedMotionQuery.matches) {
-    typewriterEl.textContent = phrases[0] || '';
-    return;
+  function scheduleTypewriter() {
+    clearTimeout(typewriterTimer);
+    if (isReducedMotionActive()) {
+      typewriterEl.textContent = phrases[0] || '';
+      return;
+    }
+    typeLoop();
   }
 
   function typeLoop() {
-    if (!typewriterEl) return;
+    if (!typewriterEl || isReducedMotionActive()) {
+      if (typewriterEl) typewriterEl.textContent = phrases[0] || '';
+      return;
+    }
     if (document.hidden) {
       typewriterTimer = setTimeout(typeLoop, 500);
       return;
@@ -151,8 +166,8 @@ export function initTypewriter() {
     typewriterTimer = setTimeout(typeLoop, speed);
   }
 
-  clearTimeout(typewriterTimer);
-  typeLoop();
+  document.addEventListener('ofal:preferenceschange', scheduleTypewriter);
+  scheduleTypewriter();
 }
 
 export function initRippleEffect() {
