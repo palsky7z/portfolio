@@ -2,6 +2,7 @@
  * Portfolio Gallery, Category Filters, Project Search, Tabs & 11-Field Case Study Modal
  * Backed by /data/projects.json
  */
+import { ANALYTICS_EVENTS, trackEvent } from './analytics.js';
 import { getCurrentLang } from './translation.js';
 import { openModal } from './navigation.js';
 
@@ -363,6 +364,8 @@ export async function openCaseStudy(key) {
   const lang = getCurrentLang() === 'en' ? 'en' : 'id';
   const data = project.locales?.[lang] || project.locales?.id;
   if (!data) return;
+
+  trackEvent(ANALYTICS_EVENTS.PROJECT_VIEW, { projectId: key });
 
   const contentEl = document.getElementById('case-study-content');
   if (!contentEl) return;

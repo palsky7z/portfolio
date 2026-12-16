@@ -1,6 +1,7 @@
 /**
- * Main Application Entry Point — Portofolio Ofal (V2.5.0)
+ * Main Application Entry Point — Portofolio Ofal (V2.6.0)
  */
+import { ANALYTICS_EVENTS, getAnalyticsSummary, initAnalytics, trackEvent } from './analytics.js';
 import { renderLucideIcons } from './lucide-icons.js';
 import { initParticles } from './particles.js';
 import {
@@ -61,10 +62,16 @@ function bindUIActions() {
         }
         break;
       case 'open-resume':
+        trackEvent(ANALYTICS_EVENTS.CV_DOWNLOAD, { method: 'modal_open' });
         openResumeModal();
         break;
       case 'switch-tab':
-        if (target) switchPortfolioTab(target);
+        if (target) {
+          if (target === 'certificates') {
+            trackEvent(ANALYTICS_EVENTS.CERTIFICATE_VIEW, { method: 'tab_switch' });
+          }
+          switchPortfolioTab(target);
+        }
         break;
       case 'open-case-study':
         if (target) openCaseStudy(target);
@@ -73,6 +80,7 @@ function bindUIActions() {
         if (target) closeModal(target);
         break;
       case 'copy-email':
+        trackEvent(ANALYTICS_EVENTS.EMAIL_CLICK, { method: 'clipboard' });
         copyEmail();
         break;
       case 'copy-portfolio-url':
@@ -82,6 +90,7 @@ function bindUIActions() {
         runAlgorithmTrace();
         break;
       case 'print-resume':
+        trackEvent(ANALYTICS_EVENTS.CV_DOWNLOAD, { method: 'print_pdf' });
         window.print();
         break;
       default:
@@ -97,6 +106,7 @@ function bindUIActions() {
 
 async function initApp() {
   initPreferences();
+  initAnalytics();
   renderLucideIcons();
 
   const yearEl = document.getElementById('current-year');
@@ -140,6 +150,7 @@ Object.assign(window, {
   copyPortfolioUrl,
   runAlgorithmTrace,
   updateCalculator,
+  getAnalyticsSummary,
 });
 
 if (document.readyState === 'loading') {

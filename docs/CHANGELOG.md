@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.6.0] - 2026-12-16 (Phase 6 — SEO, Analytics & Accessibility)
+
+### Added
+
+- Mengimplementasikan adaptor analitik sadar-privasi (`js/analytics.js`) tanpa cookie, tanpa PII, dan tanpa transmisi eksternal default (`externalEnabled: false`) yang mencatat ringkasan kunjungan, unduhan CV, klik WhatsApp/Email/LinkedIn, tampilan proyek, tampilan sertifikat, dan preferensi bahasa di `localStorage` (`ofal_analytics_summary`).
+- Memperkaya metadata Open Graph (`og:site_name`, `og:locale`, `og:locale:alternate`, `og:image:width`, `og:image:height`, `og:image:alt`), `twitter:image:alt`, `theme-color`, serta skema JSON-LD `Person` (`givenName`, `familyName`, `honorificSuffix`, `worksFor`, `hasCredential`, `award`) pada `index.html`.
+
+### Changed
+
+- Menghubungkan pencatatan event lokal ke `js/main.js`, `js/portfolio.js`, dan `js/translation.js`, serta memaparkan `window.getAnalyticsSummary` untuk inspeksi internal.
+- Memperbarui `<lastmod>` pada `sitemap.xml` menjadi `2026-12-16` dan versi paket menjadi `2.6.0`.
+
 ## [2.5.0] - 2026-12-16 (Phase 5 — Advanced User Experience)
 
 ### Added

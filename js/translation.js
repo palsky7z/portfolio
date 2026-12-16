@@ -1,6 +1,7 @@
 /**
  * Bilingual Translation Engine (Indonesian / English) backed by /locales/*.json
  */
+import { ANALYTICS_EVENTS, trackEvent } from './analytics.js';
 import { setTypewriterPhrases, showToast } from './animations.js';
 
 const localeCache = {};
@@ -96,6 +97,7 @@ export async function setLanguage(lang, options = {}) {
   document.dispatchEvent(new CustomEvent('ofal:languagechange', { detail: { lang } }));
 
   if (!silent) {
+    trackEvent(ANALYTICS_EVENTS.LANGUAGE_PREFERENCE, { lang });
     showToast(
       lang === 'en' ? 'Language switched to English' : 'Bahasa diubah ke Indonesia',
       'info'
