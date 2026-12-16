@@ -2,6 +2,11 @@
  * UI Animation Utilities: Toasts, Ripple Buttons, Counters, Typewriter & Trace Simulator
  */
 
+const reducedMotionQuery =
+  typeof window !== 'undefined' && window.matchMedia
+    ? window.matchMedia('(prefers-reduced-motion: reduce)')
+    : { matches: false };
+
 let phrases = [
   'Administrasi Publik',
   'Operasional Bisnis & Digital',
@@ -15,6 +20,7 @@ let phraseIdx = 0;
 let charIdx = 0;
 let isDeleting = false;
 let typewriterEl = null;
+let typewriterTimer = null;
 let traceRunning = false;
 
 export function showToast(message, type = 'success') {
@@ -47,14 +53,25 @@ export function showToast(message, type = 'success') {
 
 export function initCounterObserver() {
   const keyMetricsSection = document.querySelector('#tentang');
-  if (!keyMetricsSection || typeof IntersectionObserver === 'undefined') return;
+  if (!keyMetricsSection) return;
+
+  const counters = keyMetricsSection.querySelectorAll('.counter-val');
+  if (counters.length === 0) return;
+
+  if (reducedMotionQuery.matches || typeof IntersectionObserver === 'undefined') {
+    counters.forEach(counter => {
+      const target = parseFloat(counter.getAttribute('data-target'));
+      const decimals = parseInt(counter.getAttribute('data-decimals') || '0', 10);
+      counter.textContent = target.toFixed(decimals);
+    });
+    return;
+  }
 
   const counterObserver = new IntersectionObserver(
     entries => {
       entries.forEach(entry => {
         if (!entry.isIntersecting) return;
-        const counters = entry.target.querySelectorAll('.counter-val');
-        counters.forEach(counter => {
+        entry.target.querySelectorAll('.counter-val').forEach(counter => {
           const target = parseFloat(counter.getAttribute('data-target'));
           const decimals = parseInt(counter.getAttribute('data-decimals') || '0', 10);
           const duration = 1200;
@@ -64,8 +81,7 @@ export function initCounterObserver() {
             const elapsed = now - start;
             const progress = Math.min(elapsed / duration, 1);
             const eased = 1 - Math.pow(1 - progress, 3);
-            const val = target * eased;
-            counter.textContent = val.toFixed(decimals);
+            counter.textContent = (target * eased).toFixed(decimals);
 
             if (progress < 1) {
               requestAnimationFrame(updateCounter);
@@ -91,7 +107,7 @@ export function setTypewriterPhrases(newPhrases) {
   charIdx = 0;
   isDeleting = false;
   if (typewriterEl) {
-    typewriterEl.textContent = '';
+    typewriterEl.textContent = reducedMotionQuery.matches ? phrases[0] : '';
   }
 }
 
@@ -99,8 +115,18 @@ export function initTypewriter() {
   typewriterEl = document.getElementById('typewriter-text');
   if (!typewriterEl) return;
 
+  if (reducedMotionQuery.matches) {
+    typewriterEl.textContent = phrases[0] || '';
+    return;
+  }
+
   function typeLoop() {
     if (!typewriterEl) return;
+    if (document.hidden) {
+      typewriterTimer = setTimeout(typeLoop, 500);
+      return;
+    }
+
     const current = phrases[phraseIdx] || '';
     if (isDeleting) {
       charIdx = Math.max(0, charIdx - 1);
@@ -119,13 +145,16 @@ export function initTypewriter() {
       phraseIdx = (phraseIdx + 1) % phrases.length;
       speed = 400;
     }
-    setTimeout(typeLoop, speed);
+    typewriterTimer = setTimeout(typeLoop, speed);
   }
 
+  clearTimeout(typewriterTimer);
   typeLoop();
 }
 
 export function initRippleEffect() {
+  if (reducedMotionQuery.matches) return;
+
   document.querySelectorAll('.ripple-btn').forEach(btn => {
     btn.addEventListener('click', function (e) {
       const rect = this.getBoundingClientRect();
@@ -179,18 +208,20 @@ export function runAlgorithmTrace() {
     }
   });
 
+  const stepDelay = reducedMotionQuery.matches ? 150 : 700;
   let current = 0;
+
   function nextStep() {
     if (current < steps.length) {
       const step = steps[current];
       const el = document.getElementById(step.id);
       if (el) {
         el.className =
-          'p-3 rounded-xl border border-emerald-500 bg-emerald-500/10 text-emerald-300 shadow-lg shadow-emerald-500/20 scale-105 transition-all duration-300';
+          'p-3 rounded-xl border border-emerald-500 bg-emerald-500/10 text-emerald-300 shadow-lg shadow-emerald-500/20 transition-all duration-300';
       }
       if (log) log.textContent = step.text;
       current++;
-      setTimeout(nextStep, 700);
+      setTimeout(nextStep, stepDelay);
     } else {
       if (log) {
         log.textContent =

@@ -47,3 +47,17 @@
 .animate-cursor {
   animation: cursorBlink 1s infinite;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-gradient-flow,
+  .animate-cursor,
+  .animate-ping,
+  .animate-pulse,
+  .ripple-wave {
+    animation: none !important;
+  }
+
+  * {
+    scroll-behavior: auto !important;
+  }
+}

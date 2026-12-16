@@ -1,8 +1,11 @@
 {
   "name": "portofolio-ofal",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "Portofolio Profesional & Interactive Cinematic Dashboard - Naufal Giovedi Ronswid, S.AP",
   "scripts": {
+    "build:css": "tailwindcss -i ./src/tailwind.css -o ./css/tailwind.css --minify && esbuild ./src/bundle.css --bundle --minify --outfile=./css/app.min.css",
+    "build:icons": "esbuild ./src/icons.js --bundle --minify --format=esm --outfile=./js/lucide-icons.js",
+    "build": "npm run build:css && npm run build:icons",
     "format": "npx prettier --write .",
     "format:check": "npx prettier --check .",
     "lint:html": "npx htmlhint \"*.html\"",
@@ -17,5 +20,11 @@
     "tailwind"
   ],
   "author": "Naufal Giovedi Ronswid, S.AP",
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "esbuild": "0.24.2",
+    "lucide": "0.468.0",
+    "sharp": "0.33.5",
+    "tailwindcss": "3.4.17"
+  }
 }

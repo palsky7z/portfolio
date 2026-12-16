@@ -79,9 +79,21 @@ export async function openCaseStudy(key) {
         <h3 class="text-xl sm:text-2xl font-extrabold text-white mt-2.5">${data.title}</h3>
       </div>
 
-      <img src="${project.previewImg}" alt="${data.title}" class="w-full h-44 sm:h-52 object-cover rounded-2xl border border-slate-800" />
+      <picture>
+        ${project.previewAvif ? `<source srcset="${project.previewAvif}" type="image/avif" />` : ''}
+        ${project.previewWebp ? `<source srcset="${project.previewWebp}" type="image/webp" />` : ''}
+        <img
+          src="${project.previewImg}"
+          alt="${data.title}"
+          width="800"
+          height="360"
+          loading="lazy"
+          decoding="async"
+          class="w-full h-44 sm:h-52 object-cover rounded-2xl border border-slate-800"
+        />
+      </picture>
 
-      <div class="grid grid-cols-3 gap-2.5">
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
         ${data.metrics
           .map(
             m => `

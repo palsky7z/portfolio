@@ -1,6 +1,7 @@
 /**
- * Main Application Entry Point — Portofolio Ofal (V2.1.0)
+ * Main Application Entry Point — Portofolio Ofal (V2.2.0)
  */
+import { renderLucideIcons } from './lucide-icons.js';
 import { initParticles } from './particles.js';
 import {
   initCounterObserver,
@@ -80,16 +81,18 @@ function bindUIActions() {
 }
 
 async function initApp() {
-  if (window.lucide) {
-    window.lucide.createIcons();
-  }
+  renderLucideIcons();
 
   const yearEl = document.getElementById('current-year');
   if (yearEl) {
     yearEl.textContent = String(new Date().getFullYear());
   }
 
-  initParticles();
+  if (typeof window.requestIdleCallback === 'function') {
+    window.requestIdleCallback(() => initParticles(), { timeout: 1200 });
+  } else {
+    setTimeout(() => initParticles(), 300);
+  }
   initMobileMenu();
   initModalBindings();
   initCommandPalette();

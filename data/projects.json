@@ -3,6 +3,8 @@
     "id": "ronswid",
     "name": "Ronswid Shop",
     "category": "E-Commerce",
+    "previewAvif": "asset/projects/preview-ronswid.avif",
+    "previewWebp": "asset/projects/preview-ronswid.webp",
     "previewImg": "asset/projects/preview-ronswid.png",
     "links": {
       "tokopedia": "https://www.tokopedia.com/ronswid-shop"
@@ -46,6 +48,8 @@
     "id": "giovedi",
     "name": "Giovedi Store",
     "category": "Digital Services & Branding",
+    "previewAvif": "asset/projects/preview-giovedi.avif",
+    "previewWebp": "asset/projects/preview-giovedi.webp",
     "previewImg": "asset/projects/preview-giovedi.png",
     "links": {
       "web": "https://giovedistore.com/",

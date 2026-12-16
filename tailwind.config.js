@@ -1,6 +1,6 @@
-/* Tailwind CSS CDN Runtime Configuration (migrated to build pipeline in Phase 2) */
-window.tailwind = window.tailwind || {};
-window.tailwind.config = {
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: ['./index.html', './js/**/*.js', './locales/**/*.json'],
   theme: {
     extend: {
       fontFamily: {
@@ -24,4 +24,5 @@ window.tailwind.config = {
       },
     },
   },
+  plugins: [],
 };

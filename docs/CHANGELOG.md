@@ -1,5 +1,20 @@
 # Changelog
 
+## [2.2.0] - 2026-12-16 (Phase 2 — Performance & Responsive Optimization)
+
+### Added
+
+- Menambahkan build Tailwind CSS produksi (`tailwind.config.js`, `src/tailwind.css`, `src/bundle.css`, `css/app.min.css`) dengan versi dependency terpin di `package.json`.
+- Menambahkan bundle ikon Lucide tree-shaken lokal (`src/icons.js` → `js/lucide-icons.js`, ~22.4 KB) untuk menggantikan CDN `unpkg.com`.
+- Menambahkan varian gambar AVIF dan WebP responsif (`foto_ofal-sm.avif`, `foto_ofal.avif`, `preview-ronswid.avif`, `preview-giovedi.avif`) menggunakan tag `<picture>`.
+
+### Changed
+
+- Mengoptimalkan `js/particles.js` dengan sprite offscreen pre-rendered, jumlah partikel dinamis berdasarkan viewport & CPU, jeda total loop `requestAnimationFrame` saat tab tidak aktif, pembatasan frame mobile, serta dukungan `prefers-reduced-motion`.
+- Menghapus animasi penghitung angka pada IPK sehingga `3.78/4.00` tampil langsung sejak render awal.
+- Mengoptimalkan pemuatan Google Fonts secara non-blocking dan menambahkan atribut `width`/`height` eksplisit pada gambar.
+- Memperbaiki layout responsif pada viewport `320px` (header mobile, tombol aksi Giovedi Store, toast container, dan padding modal).
+
 ## [2.1.0] - 2026-12-16 (Phase 1 — Code Refactoring & Architecture)
 
 ### Added
