@@ -1,0 +1,94 @@
+{
+  "ronswid": {
+    "id": "ronswid",
+    "name": "Ronswid Shop",
+    "category": "E-Commerce",
+    "previewImg": "asset/projects/preview-ronswid.png",
+    "links": {
+      "tokopedia": "https://www.tokopedia.com/ronswid-shop"
+    },
+    "locales": {
+      "id": {
+        "badge": "E-Commerce & Dropshipping Operations",
+        "title": "Ronswid Shop: Sistem Ritel Daring Tanpa Stok Fisik",
+        "problem": "Memulai bisnis ritel daring membutuhkan modal inventaris besar dan risiko penumpukan barang tidak terjual, sementara pencatatan pesanan manual rawan menyebabkan keterlambatan input resi pengiriman.",
+        "process": "Merancang alur kerja dropshipping terintegrasi dengan pemasok terverifikasi, menyusun katalog produk berkonversi tinggi, dan membangun spreadsheet pelacakan pesanan otomatis dari pembayaran hingga pengiriman.",
+        "outcome": "Berhasil menjalankan operasional toko dengan 0% risiko inventaris mati, memangkas waktu pemrosesan pesanan menjadi di bawah 15 menit per transaksi, dan menjaga tingkat kepuasan pembeli tetap optimal.",
+        "metrics": [
+          "0% Risiko Stok Mati",
+          "< 15 Menit Proses Order",
+          "100% Pelacakan Terdigitalisasi"
+        ],
+        "tools": [
+          "Marketplace Management",
+          "Google Sheets Automation",
+          "Canva Visual Assets",
+          "Customer CRM"
+        ]
+      },
+      "en": {
+        "badge": "E-Commerce & Dropshipping Operations",
+        "title": "Ronswid Shop: Zero-Inventory Online Retail System",
+        "problem": "Launching an online retail store typically requires heavy inventory capital and risks unsold stock, while manual order entry often delays shipment tracking updates.",
+        "process": "Designed a dropshipping workflow integrated with verified suppliers, structured high-converting product catalogs, and built automated order-tracking spreadsheets from checkout to delivery.",
+        "outcome": "Operated the store with 0% dead-stock risk, cut order processing time to under 15 minutes per transaction, and maintained high customer satisfaction.",
+        "metrics": ["0% Dead-Stock Risk", "< 15 Min Order Processing", "100% Digital Tracking"],
+        "tools": [
+          "Marketplace Management",
+          "Google Sheets Automation",
+          "Canva Visual Assets",
+          "Customer CRM"
+        ]
+      }
+    }
+  },
+  "giovedi": {
+    "id": "giovedi",
+    "name": "Giovedi Store",
+    "category": "Digital Services & Branding",
+    "previewImg": "asset/projects/preview-giovedi.png",
+    "links": {
+      "web": "https://giovedistore.com/",
+      "instagram": "https://www.instagram.com/giovedistore_",
+      "tiktok": "https://www.tiktok.com/@giovedi.store"
+    },
+    "locales": {
+      "id": {
+        "badge": "Digital Services & Visual Branding",
+        "title": "Giovedi Store: Layanan Mikrotransaksi & Desain Identitas",
+        "problem": "Komunitas gim dan kreator digital membutuhkan layanan transaksi produk digital yang instan sekaligus desain logo/identitas visual yang profesional dengan harga terjangkau dan pengerjaan cepat.",
+        "process": "Menggabungkan sistem pemenuhan produk digital (top-up & voucher) dengan layanan desain grafis kustom menggunakan Adobe Photoshop dan CorelDraw berbasis template modular untuk mempercepat revisi.",
+        "outcome": "Menyelesaikan lebih dari 150+ transaksi produk digital dan proyek identitas visual (clan logo, banner, dan aset sosial media) dengan tingkat repeat order tinggi dari pelanggan komunitas.",
+        "metrics": [
+          "150+ Transaksi & Aset",
+          "Pengiriman Instan < 5 Menit",
+          "High Repeat Client Rate"
+        ],
+        "tools": [
+          "Adobe Photoshop",
+          "CorelDraw",
+          "WhatsApp Business Catalog",
+          "Digital Payment Gateway"
+        ]
+      },
+      "en": {
+        "badge": "Digital Services & Visual Branding",
+        "title": "Giovedi Store: Micro-Transactions & Visual Identity Design",
+        "problem": "Gaming communities and digital creators need instant digital product fulfillment alongside affordable, fast-turnaround logo and visual identity design.",
+        "process": "Combined digital fulfillment (top-ups & vouchers) with custom graphic design using Adobe Photoshop and CorelDraw modular templates to accelerate revisions.",
+        "outcome": "Completed 150+ digital transactions and visual identity projects (clan logos, banners, social assets) with a strong repeat-order rate.",
+        "metrics": [
+          "150+ Transactions & Assets",
+          "Instant Delivery < 5 Min",
+          "High Repeat Client Rate"
+        ],
+        "tools": [
+          "Adobe Photoshop",
+          "CorelDraw",
+          "WhatsApp Business Catalog",
+          "Digital Payment Gateway"
+        ]
+      }
+    }
+  }
+}

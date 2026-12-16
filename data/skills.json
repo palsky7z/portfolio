@@ -1,0 +1,86 @@
+[
+  {
+    "id": "ms-office",
+    "name": "MS Office",
+    "subtitle": "Word, Excel, PPT",
+    "icon": "file-spreadsheet",
+    "category": "office"
+  },
+  {
+    "id": "google-workspace",
+    "name": "Google Workspace",
+    "subtitle": "Docs, Sheets, Drive",
+    "icon": "cloud",
+    "category": "office"
+  },
+  {
+    "id": "google-gemini",
+    "name": "Google Gemini",
+    "subtitle": "AI Research & Analysis",
+    "icon": "sparkles",
+    "category": "ai"
+  },
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "subtitle": "Prompt & Workflow",
+    "icon": "message-square-code",
+    "category": "ai"
+  },
+  {
+    "id": "canva",
+    "name": "Canva",
+    "subtitle": "Visual & Presentation",
+    "icon": "layout-template",
+    "category": "design"
+  },
+  {
+    "id": "photoshop",
+    "name": "Photoshop",
+    "subtitle": "Photo & Retouching",
+    "icon": "image",
+    "category": "design"
+  },
+  {
+    "id": "coreldraw",
+    "name": "CorelDraw",
+    "subtitle": "Vector & Logo Design",
+    "icon": "pen-tool",
+    "category": "design"
+  },
+  {
+    "id": "zotero",
+    "name": "Zotero",
+    "subtitle": "Academic Citation",
+    "icon": "book-marked",
+    "category": "research"
+  },
+  {
+    "id": "nodejs",
+    "name": "Node.js",
+    "subtitle": "Bot & Scripting",
+    "icon": "terminal",
+    "category": "development"
+  },
+  {
+    "id": "cloudflare",
+    "name": "Cloudflare",
+    "subtitle": "DNS, Pages & Routing",
+    "icon": "shield-check",
+    "category": "infrastructure"
+  },
+  {
+    "id": "vscode",
+    "name": "VS Code",
+    "subtitle": "Code Editor",
+    "icon": "code-2",
+    "category": "development"
+  },
+  {
+    "id": "ai-automation",
+    "name": "Artificial Intelligence",
+    "subtitle": "Workflow & Automation",
+    "icon": "bot",
+    "category": "ai"
+  }
+]

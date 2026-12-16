@@ -1,0 +1,56 @@
+/* Responsive viewport safeguards and print stylesheet */
+html {
+  overflow-x: hidden;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  #bg-canvas,
+  #toast-stack,
+  header,
+  main,
+  footer,
+  #case-study-modal,
+  #command-palette-modal,
+  #dashboard-modal {
+    display: none !important;
+  }
+
+  #resume-modal {
+    position: static !important;
+    display: block !important;
+    background: #ffffff !important;
+    padding: 0 !important;
+  }
+
+  #resume-modal > div {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border: none !important;
+    box-shadow: none !important;
+    max-height: none !important;
+    overflow: visible !important;
+    padding: 0 !important;
+  }
+
+  #resume-modal h3,
+  #resume-modal h4,
+  #resume-modal p,
+  #resume-modal strong {
+    color: #0f172a !important;
+  }
+
+  #resume-modal .bg-slate-950 {
+    background: #f8fafc !important;
+    border-color: #cbd5e1 !important;
+  }
+
+  #resume-modal button,
+  #resume-modal a {
+    display: none !important;
+  }
+}

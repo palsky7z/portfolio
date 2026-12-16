@@ -1,6 +1,6 @@
 {
   "name": "portofolio-ofal",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Portofolio Profesional & Interactive Cinematic Dashboard - Naufal Giovedi Ronswid, S.AP",
   "scripts": {
     "format": "npx prettier --write .",

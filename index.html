@@ -23,7 +23,7 @@
       property="og:description"
       content="Lulusan Cum Laude Administrasi Publik (IPK 3.78) dengan keahlian tata kelola administrasi korporat, efisiensi alur kerja berbasis AI, dan operasional sistem digital."
     />
-    <meta property="og:image" content="https://ofaldigital.tech/asset/og-preview.png" />
+    <meta property="og:image" content="https://ofaldigital.tech/asset/profile/og-preview.png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -32,7 +32,7 @@
       name="twitter:description"
       content="Menjembatani tata kelola Administrasi Publik dengan efisiensi Operasional Digital & Otomatisasi AI."
     />
-    <meta name="twitter:image" content="https://ofaldigital.tech/asset/og-preview.png" />
+    <meta name="twitter:image" content="https://ofaldigital.tech/asset/profile/og-preview.png" />
 
     <!-- Favicon SVG Inline -->
     <link
@@ -49,158 +49,17 @@
       rel="stylesheet"
     />
 
-    <!-- Tailwind CSS CDN -->
+    <!-- Tailwind CSS CDN & Runtime Config -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            fontFamily: {
-              sans: ['Inter', 'sans-serif'],
-              mono: ['JetBrains Mono', 'monospace'],
-            },
-            colors: {
-              slate: {
-                950: '#090d16',
-              },
-            },
-            animation: {
-              'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-              shimmer: 'shimmer 2.5s linear infinite',
-            },
-            keyframes: {
-              shimmer: {
-                '0%': { backgroundPosition: '-200% 0' },
-                '100%': { backgroundPosition: '200% 0' },
-              },
-            },
-          },
-        },
-      };
-    </script>
+    <script src="js/tailwind-config.js"></script>
 
     <!-- Lucide Icons CDN -->
     <script src="https://unpkg.com/lucide@latest"></script>
 
-    <style>
-      /* Custom Smooth Scroll & Easing Standards */
-      :root {
-        --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
-      }
-      .ease-spring {
-        transition-timing-function: var(--ease-spring);
-      }
-      /* Ripple Effect Animation */
-      .ripple-wave {
-        position: absolute;
-        border-radius: 50%;
-        background: rgba(16, 185, 129, 0.35);
-        transform: scale(0);
-        animation: ripple 600ms linear;
-        pointer-events: none;
-      }
-      @keyframes ripple {
-        to {
-          transform: scale(4);
-          opacity: 0;
-        }
-      }
-      /* Subtle Glowing Border Beam */
-      .border-glow-beam {
-        position: relative;
-      }
-      .border-glow-beam::after {
-        content: '';
-        position: absolute;
-        inset: -1px;
-        border-radius: inherit;
-        padding: 1px;
-        background: linear-gradient(90deg, transparent, rgba(16, 185, 129, 0.6), transparent);
-        -webkit-mask:
-          linear-gradient(#fff 0 0) content-box,
-          linear-gradient(#fff 0 0);
-        -webkit-mask-composite: xor;
-        mask-composite: exclude;
-        pointer-events: none;
-      }
-      /* Flowing Gradient Animation for Highlighted Text */
-      @keyframes gradientFlow {
-        0% {
-          background-position: 0% 50%;
-        }
-        50% {
-          background-position: 100% 50%;
-        }
-        100% {
-          background-position: 0% 50%;
-        }
-      }
-      .animate-gradient-flow {
-        background-size: 200% auto;
-        animation: gradientFlow 5s ease infinite;
-      }
-      /* Soft Cursor Blink */
-      @keyframes cursorBlink {
-        0%,
-        100% {
-          opacity: 1;
-        }
-        50% {
-          opacity: 0;
-        }
-      }
-      .animate-cursor {
-        animation: cursorBlink 1s infinite;
-      }
-      html {
-        overflow-x: hidden;
-      }
-      @media print {
-        body {
-          background: #ffffff !important;
-          color: #0f172a !important;
-        }
-        #bg-canvas,
-        #toast-stack,
-        header,
-        main,
-        footer,
-        #case-study-modal,
-        #command-palette-modal,
-        #dashboard-modal {
-          display: none !important;
-        }
-        #resume-modal {
-          position: static !important;
-          display: block !important;
-          background: #ffffff !important;
-          padding: 0 !important;
-        }
-        #resume-modal > div {
-          background: #ffffff !important;
-          color: #0f172a !important;
-          border: none !important;
-          box-shadow: none !important;
-          max-height: none !important;
-          overflow: visible !important;
-          padding: 0 !important;
-        }
-        #resume-modal h3,
-        #resume-modal h4,
-        #resume-modal p,
-        #resume-modal strong {
-          color: #0f172a !important;
-        }
-        #resume-modal .bg-slate-950 {
-          background: #f8fafc !important;
-          border-color: #cbd5e1 !important;
-        }
-        #resume-modal button,
-        #resume-modal a {
-          display: none !important;
-        }
-      }
-    </style>
+    <!-- Modular Stylesheets -->
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
     <meta name="robots" content="index, follow" />
     <!-- Structured Data (Schema.org Person) for Google Search -->
     <script type="application/ld+json">
@@ -209,7 +68,7 @@
         "@type": "Person",
         "name": "Naufal Giovedi Ronswid, S.AP",
         "url": "https://ofaldigital.tech",
-        "image": "https://ofaldigital.tech/asset/og-preview.png",
+        "image": "https://ofaldigital.tech/asset/profile/og-preview.png",
         "jobTitle": "Public Administration & Digital Operations Specialist",
         "alumniOf": {
           "@type": "CollegeOrUniversity",
@@ -235,185 +94,7 @@
     class="bg-slate-950 text-slate-200 font-sans antialiased selection:bg-emerald-500/30 selection:text-emerald-200 min-h-screen relative overflow-x-hidden"
   >
     <!-- Interactive 2D Floating Glowing Emerald Orbs Canvas ("Bulat-Bulat Bergerak") -->
-    <canvas
-      id="bg-canvas"
-      class="fixed inset-0 pointer-events-none z-0"
-      style="
-        position: fixed;
-        top: 0;
-        left: 0;
-        width: 100vw;
-        height: 100vh;
-        pointer-events: none;
-        z-index: 0;
-        display: block;
-      "
-    ></canvas>
-    <script>
-      (function () {
-        // Dedicated Floating Glowing Emerald Orbs Engine ("Bulat-Bulat Bergerak")
-        function startGlowingOrbs() {
-          const canvas = document.getElementById('bg-canvas');
-          if (!canvas) return;
-          const ctx = canvas.getContext('2d');
-          if (!ctx) return;
-
-          let width = (canvas.width =
-            window.innerWidth || document.documentElement.clientWidth || 1920);
-          let height = (canvas.height =
-            window.innerHeight || document.documentElement.clientHeight || 1080);
-          let particles = [];
-          const isMobile = width < 768;
-          const particleCount = isMobile ? 40 : 65;
-          let mouse = { x: -1000, y: -1000, radius: 140 };
-
-          function resize() {
-            width = canvas.width =
-              window.innerWidth || document.documentElement.clientWidth || 1920;
-            height = canvas.height =
-              window.innerHeight || document.documentElement.clientHeight || 1080;
-          }
-          window.addEventListener('resize', resize);
-          window.addEventListener('orientationchange', resize);
-
-          window.addEventListener('mousemove', function (e) {
-            mouse.x = e.clientX;
-            mouse.y = e.clientY;
-          });
-          window.addEventListener(
-            'touchmove',
-            function (e) {
-              if (e.touches && e.touches.length > 0) {
-                mouse.x = e.touches[0].clientX;
-                mouse.y = e.touches[0].clientY;
-              }
-            },
-            { passive: true }
-          );
-          window.addEventListener('mouseleave', function () {
-            mouse.x = -1000;
-            mouse.y = -1000;
-          });
-
-          // Vibrant emerald, mint & teal luminous palette
-          const colors = [
-            '#10b981', // Emerald 500 (Primary)
-            '#34d399', // Emerald 400 (Bright Neon)
-            '#059669', // Emerald 600 (Deep Ambient)
-            '#6ee7b7', // Mint 300 (Sparkling Star)
-            '#14b8a6', // Teal 500 (Cyan Contrast)
-            '#047857', // Emerald 700 (Background Depth)
-          ];
-
-          // Initialize Glowing Orbs ("Bulat-Bulat Bergerak")
-          for (let i = 0; i < particleCount; i++) {
-            const rand = Math.random();
-            let radius;
-            if (rand < 0.65) {
-              radius = Math.random() * 1.1 + 0.9; // 0.9px - 2.0px
-            } else if (rand < 0.92) {
-              radius = Math.random() * 1.0 + 2.0; // 2.0px - 3.0px
-            } else {
-              radius = Math.random() * 0.8 + 3.0; // 3.0px - 3.8px
-            }
-
-            particles.push({
-              x: Math.random() * width,
-              y: Math.random() * height,
-              radius: radius,
-              vx: (Math.random() - 0.5) * 0.3,
-              vy: -Math.random() * 0.35 - 0.1, // Gentle upward drift
-              color: colors[Math.floor(Math.random() * colors.length)],
-              alpha: Math.random() * 0.25 + 0.14,
-              alphaSpeed: (Math.random() * 0.008 + 0.003) * (Math.random() < 0.5 ? 1 : -1),
-              swayAngle: Math.random() * Math.PI * 2,
-              swaySpeed: Math.random() * 0.018 + 0.006,
-              glow: radius > 2.2,
-            });
-          }
-
-          function render() {
-            if (document.hidden) {
-              requestAnimationFrame(render);
-              return;
-            }
-
-            ctx.clearRect(0, 0, width, height);
-
-            for (let i = 0; i < particles.length; i++) {
-              const p = particles[i];
-
-              // Organic sway & drift
-              p.swayAngle += p.swaySpeed;
-              p.x += p.vx + Math.sin(p.swayAngle) * 0.3;
-              p.y += p.vy;
-
-              // Breathing / pulsing alpha (soft ambient range)
-              p.alpha += p.alphaSpeed;
-              if (p.alpha >= 0.44) {
-                p.alpha = 0.44;
-                p.alphaSpeed = -Math.abs(p.alphaSpeed);
-              } else if (p.alpha <= 0.12) {
-                p.alpha = 0.12;
-                p.alphaSpeed = Math.abs(p.alphaSpeed);
-              }
-
-              // Mouse repulsion interaction
-              const dx = p.x - mouse.x;
-              const dy = p.y - mouse.y;
-              const dist = Math.sqrt(dx * dx + dy * dy);
-              if (dist < mouse.radius && dist > 0) {
-                const force = (mouse.radius - dist) / mouse.radius;
-                const angle = Math.atan2(dy, dx);
-                p.x += Math.cos(angle) * force * 2.2;
-                p.y += Math.sin(angle) * force * 2.2;
-              }
-
-              // Screen boundary wrap
-              if (p.y < -15) {
-                p.y = height + 15;
-                p.x = Math.random() * width;
-              } else if (p.y > height + 15) {
-                p.y = -15;
-                p.x = Math.random() * width;
-              }
-              if (p.x < -15) p.x = width + 15;
-              if (p.x > width + 15) p.x = -15;
-
-              // Render core glowing circle ("bulat")
-              ctx.save();
-              ctx.beginPath();
-              ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
-              ctx.fillStyle = p.color;
-              ctx.globalAlpha = p.alpha;
-              ctx.shadowColor = p.color;
-              ctx.shadowBlur = p.glow ? 6 : 3;
-              ctx.fill();
-
-              // Soft ambient halo for larger orbs
-              if (p.radius > 2.8) {
-                ctx.beginPath();
-                ctx.arc(p.x, p.y, p.radius * 1.9, 0, Math.PI * 2);
-                ctx.fillStyle = p.color;
-                ctx.globalAlpha = p.alpha * 0.08;
-                ctx.fill();
-              }
-              ctx.restore();
-            }
-
-            requestAnimationFrame(render);
-          }
-
-          render();
-        }
-
-        if (document.readyState === 'loading') {
-          document.addEventListener('DOMContentLoaded', startGlowingOrbs);
-        } else {
-          startGlowingOrbs();
-        }
-      })();
-    </script>
+    <canvas id="bg-canvas" class="fixed inset-0 pointer-events-none z-0"></canvas>
 
     <!-- Toast Notification Stack Container (Replaces alert() with multi-toast queue) -->
     <div
@@ -487,7 +168,8 @@
             >
               <button
                 type="button"
-                onclick="setLanguage('id')"
+                data-action="set-language"
+                data-target="id"
                 id="lang-btn-id"
                 class="px-2 py-1.5 rounded-lg bg-emerald-500 text-slate-950 transition-colors"
               >
@@ -495,7 +177,8 @@
               </button>
               <button
                 type="button"
-                onclick="setLanguage('en')"
+                data-action="set-language"
+                data-target="en"
                 id="lang-btn-en"
                 class="px-2 py-1.5 rounded-lg text-slate-400 hover:text-white transition-colors"
               >
@@ -505,7 +188,7 @@
 
             <!-- Spotlight / Command Palette Button -->
             <button
-              onclick="toggleCommandPalette(true)"
+              data-action="open-command-palette"
               aria-label="Buka Command Palette"
               class="flex items-center gap-2 px-3 py-2 rounded-xl bg-slate-900/90 border border-slate-800 hover:border-emerald-500/50 text-slate-400 hover:text-slate-100 transition-all text-xs whitespace-nowrap"
             >
@@ -520,7 +203,7 @@
 
             <!-- Interactive Dashboard Quick Trigger -->
             <button
-              onclick="openDashboardModal()"
+              data-action="open-dashboard"
               class="px-3.5 py-2 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 font-semibold text-xs flex items-center gap-1.5 transition-all whitespace-nowrap"
             >
               <i
@@ -543,7 +226,7 @@
           <div class="flex items-center gap-2 lg:hidden">
             <button
               type="button"
-              onclick="setLanguage(currentLang === 'id' ? 'en' : 'id')"
+              data-action="toggle-language"
               id="lang-btn-mobile"
               aria-label="Ganti Bahasa"
               class="px-2.5 py-2 rounded-xl bg-slate-900 border border-slate-800 text-emerald-400 font-bold text-xs"
@@ -551,7 +234,7 @@
               ID/EN
             </button>
             <button
-              onclick="toggleCommandPalette(true)"
+              data-action="open-command-palette"
               aria-label="Buka Command Palette Mobile"
               class="p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 hover:text-emerald-400"
             >
@@ -602,10 +285,8 @@
           Portofolio
         </a>
         <button
-          onclick="
-            openDashboardModal();
-            document.getElementById('mobile-menu').classList.add('hidden');
-          "
+          data-action="open-dashboard"
+          data-close-mobile-menu="true"
           class="w-full text-left px-3 py-2.5 rounded-xl bg-emerald-500/10 text-emerald-300 hover:bg-emerald-500/20 text-sm font-medium flex items-center gap-2"
         >
           <i data-lucide="activity" class="w-4 h-4 text-emerald-400"></i>
@@ -696,7 +377,7 @@
                 </a>
 
                 <button
-                  onclick="openResumeModal()"
+                  data-action="open-resume"
                   class="ripple-btn relative overflow-hidden inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-slate-600 text-slate-100 font-semibold text-sm transition-all hover:-translate-y-0.5 active:scale-95"
                 >
                   <i data-lucide="file-text" class="w-4 h-4 text-emerald-400"></i>
@@ -765,8 +446,8 @@
                     <!-- Photo Display -->
                     <img
                       id="profile-display-img"
-                      src="asset/foto_ofal.webp"
-                      onerror="this.src = 'asset/foto_ofal.png'"
+                      src="asset/profile/foto_ofal.webp"
+                      onerror="this.src = 'asset/profile/foto_ofal.png'"
                       fetchpriority="high"
                       decoding="async"
                       alt="Naufal Giovedi Ronswid, S.AP"
@@ -940,7 +621,7 @@
                     class="w-11 h-11 rounded-xl bg-white/95 p-1.5 border border-emerald-500/40 shadow-md shrink-0 flex items-center justify-center"
                   >
                     <img
-                      src="asset/logo-mkri-sm.webp"
+                      src="asset/logos/logo-mkri-sm.webp"
                       alt="Logo Mahkamah Konstitusi RI"
                       class="w-full h-full object-contain"
                       loading="lazy"
@@ -1003,7 +684,7 @@
                     class="w-11 h-11 rounded-xl bg-white/95 p-1.5 border border-slate-700/60 shadow-md shrink-0 flex items-center justify-center"
                   >
                     <img
-                      src="asset/logo-agromuko-sm.webp"
+                      src="asset/logos/logo-agromuko-sm.webp"
                       alt="Logo PT Agro Muko"
                       class="w-full h-full object-contain"
                       loading="lazy"
@@ -1065,7 +746,7 @@
                     class="w-11 h-11 rounded-xl bg-white/95 p-1.5 border border-slate-700/60 shadow-md shrink-0 flex items-center justify-center"
                   >
                     <img
-                      src="asset/logo-unand-sm.webp"
+                      src="asset/logos/logo-unand-sm.webp"
                       alt="Logo Universitas Andalas"
                       class="w-full h-full object-contain"
                       loading="lazy"
@@ -1130,7 +811,7 @@
                     class="w-11 h-11 rounded-xl bg-white/95 p-1.5 border border-slate-700/60 shadow-md shrink-0 flex items-center justify-center"
                   >
                     <img
-                      src="asset/logo-unand-sm.webp"
+                      src="asset/logos/logo-unand-sm.webp"
                       alt="Logo Universitas Andalas"
                       class="w-full h-full object-contain"
                       loading="lazy"
@@ -1192,7 +873,7 @@
                     class="w-11 h-11 rounded-xl bg-white/95 p-1.5 border border-slate-700/60 shadow-md shrink-0 flex items-center justify-center"
                   >
                     <img
-                      src="asset/logo-aiesec-sm.webp"
+                      src="asset/logos/logo-aiesec-sm.webp"
                       alt="Logo AIESEC"
                       class="w-full h-full object-contain rounded-lg"
                       loading="lazy"
@@ -1458,7 +1139,8 @@
               class="inline-flex flex-wrap justify-center items-center p-1.5 mt-8 rounded-2xl sm:rounded-full bg-slate-900 border border-slate-800 shadow-lg gap-1"
             >
               <button
-                onclick="switchPortfolioTab('projects')"
+                data-action="switch-tab"
+                data-target="projects"
                 id="tab-btn-projects"
                 class="portfolio-tab-btn px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-xl sm:rounded-full text-xs sm:text-sm font-semibold flex items-center gap-2 transition-all bg-emerald-500 text-slate-950 shadow active:scale-95"
               >
@@ -1466,7 +1148,8 @@
                 <span data-i18n="tab_projects">Proyek</span>
               </button>
               <button
-                onclick="switchPortfolioTab('certificates')"
+                data-action="switch-tab"
+                data-target="certificates"
                 id="tab-btn-certificates"
                 class="portfolio-tab-btn px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-xl sm:rounded-full text-xs sm:text-sm font-semibold flex items-center gap-2 transition-all text-slate-400 hover:text-white active:scale-95"
               >
@@ -1474,7 +1157,8 @@
                 <span data-i18n="tab_certificates">Sertifikat</span>
               </button>
               <button
-                onclick="switchPortfolioTab('achievements')"
+                data-action="switch-tab"
+                data-target="achievements"
                 id="tab-btn-achievements"
                 class="portfolio-tab-btn px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-xl sm:rounded-full text-xs sm:text-sm font-semibold flex items-center gap-2 transition-all text-slate-400 hover:text-white active:scale-95"
               >
@@ -1544,7 +1228,8 @@
                 </div>
                 <div class="grid grid-cols-2 gap-2">
                   <button
-                    onclick="openCaseStudy('ronswid')"
+                    data-action="open-case-study"
+                    data-target="ronswid"
                     class="w-full py-3 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold text-xs flex items-center justify-center gap-1.5 transition-all"
                   >
                     <i data-lucide="layers" class="w-3.5 h-3.5"></i>
@@ -1621,7 +1306,8 @@
                 </div>
                 <div class="grid grid-cols-4 gap-2">
                   <button
-                    onclick="openCaseStudy('giovedi')"
+                    data-action="open-case-study"
+                    data-target="giovedi"
                     class="py-2.5 px-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold text-xs flex items-center justify-center gap-1 transition-all"
                   >
                     <i data-lucide="layers" class="w-3.5 h-3.5"></i>
@@ -1955,7 +1641,7 @@
                       giovediofal@gmail.com
                     </span>
                     <button
-                      onclick="copyEmail()"
+                      data-action="copy-email"
                       class="ripple-btn relative overflow-hidden px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-emerald-500 text-slate-200 hover:text-slate-950 text-xs font-semibold flex items-center gap-1.5 transition-colors active:scale-95"
                     >
                       <i data-lucide="copy" class="w-3.5 h-3.5"></i>
@@ -2148,7 +1834,8 @@
         class="bg-slate-900 border border-slate-700/80 rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl p-6 sm:p-8 relative"
       >
         <button
-          onclick="closeModal('case-study-modal')"
+          data-action="close-modal"
+          data-target="case-study-modal"
           aria-label="Tutup Modal"
           class="absolute top-5 right-5 p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300"
         >
@@ -2170,7 +1857,8 @@
         class="bg-slate-900 border border-slate-700/80 rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl p-6 sm:p-8 relative"
       >
         <button
-          onclick="closeModal('resume-modal')"
+          data-action="close-modal"
+          data-target="resume-modal"
           aria-label="Tutup Modal"
           class="absolute top-5 right-5 p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300"
         >
@@ -2234,7 +1922,7 @@
 
           <div class="flex flex-col sm:flex-row gap-3 pt-2">
             <a
-              href="asset/CV_Naufal_Giovedi_Ronswid.pdf"
+              href="asset/documents/CV_Naufal_Giovedi_Ronswid.pdf"
               download="CV_Naufal_Giovedi_Ronswid_SAP.pdf"
               class="flex-1 py-3 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm flex items-center justify-center gap-2 transition-colors shadow-lg shadow-emerald-500/20"
             >
@@ -2242,7 +1930,7 @@
               <span data-i18n="cv_download_pdf">Unduh CV PDF (ATS)</span>
             </a>
             <button
-              onclick="window.print()"
+              data-action="print-resume"
               class="flex-1 py-3 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-semibold text-sm flex items-center justify-center gap-2 transition-colors"
             >
               <i data-lucide="printer" class="w-4 h-4 text-emerald-400"></i>
@@ -2306,7 +1994,8 @@
         class="bg-slate-900 border border-slate-700/80 rounded-3xl max-w-4xl w-full max-h-[92vh] overflow-y-auto shadow-2xl p-6 sm:p-8 relative"
       >
         <button
-          onclick="closeModal('dashboard-modal')"
+          data-action="close-modal"
+          data-target="dashboard-modal"
           aria-label="Tutup Dashboard"
           class="absolute top-5 right-5 p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300"
         >
@@ -2386,7 +2075,7 @@
               </h4>
             </div>
             <button
-              onclick="runAlgorithmTrace()"
+              data-action="run-trace"
               id="btn-run-trace"
               class="px-3 py-1.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs font-bold flex items-center gap-1.5 transition-all active:scale-95"
             >
@@ -2457,7 +2146,6 @@
                 max="1000"
                 value="250"
                 class="w-full accent-emerald-500"
-                oninput="updateCalculator()"
               />
               <div class="text-right text-emerald-400 font-mono font-bold">
                 <span id="calc-volume-display">250</span>
@@ -2479,895 +2167,6 @@
     </div>
 
     <!-- JavaScript Application Architecture -->
-    <script>
-      // 1. Inisialisasi Ikon Lucide
-      lucide.createIcons();
-
-      // 2. Set Tahun Otomatis di Footer
-      document.getElementById('current-year').textContent = new Date().getFullYear();
-
-      // 3. Mobile Navigation Toggle
-      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-      const mobileMenu = document.getElementById('mobile-menu');
-      mobileMenuBtn.addEventListener('click', () => {
-        mobileMenu.classList.toggle('hidden');
-      });
-      document.querySelectorAll('.mobile-nav-link').forEach(link => {
-        link.addEventListener('click', () => {
-          mobileMenu.classList.add('hidden');
-        });
-      });
-
-      // 4. Toast Notification Stack Manager (Replaces alert())
-      function showToast(message, type = 'success') {
-        const container = document.getElementById('toast-stack');
-        const toast = document.createElement('div');
-        toast.className =
-          'pointer-events-auto flex items-center gap-3 bg-slate-900 border border-emerald-500/40 text-slate-100 px-4 py-3 rounded-2xl shadow-2xl transition-all duration-300 transform translate-y-3 opacity-0';
-
-        const icon = type === 'success' ? 'check-circle-2' : 'info';
-        toast.innerHTML = `
-        <i data-lucide="${icon}" class="w-5 h-5 text-emerald-400 shrink-0"></i>
-        <span class="text-xs sm:text-sm font-medium leading-tight">${message}</span>
-      `;
-        container.appendChild(toast);
-        lucide.createIcons({ root: toast });
-
-        requestAnimationFrame(() => {
-          toast.classList.remove('translate-y-3', 'opacity-0');
-        });
-
-        setTimeout(() => {
-          toast.classList.add('translate-y-3', 'opacity-0');
-          setTimeout(() => toast.remove(), 300);
-        }, 3500);
-      }
-
-      // 5. Salin Email ke Clipboard
-      function copyEmail() {
-        const email = 'giovediofal@gmail.com';
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(email).then(() => {
-            showToast('Email giovediofal@gmail.com berhasil disalin!');
-          });
-        } else {
-          const temp = document.createElement('textarea');
-          temp.value = email;
-          document.body.appendChild(temp);
-          temp.select();
-          document.execCommand('copy');
-          document.body.removeChild(temp);
-          showToast('Email giovediofal@gmail.com berhasil disalin!');
-        }
-      }
-
-      // 6. Segmented Tabs Manager (Proyek, Sertifikat, Pencapaian)
-      function switchPortfolioTab(tabName) {
-        document.querySelectorAll('.portfolio-tab-panel').forEach(panel => {
-          panel.classList.add('hidden');
-        });
-        document.querySelectorAll('.portfolio-tab-btn').forEach(btn => {
-          btn.classList.remove('bg-emerald-500', 'text-slate-950', 'shadow');
-          btn.classList.add('text-slate-400', 'hover:text-white');
-        });
-
-        const activePanel = document.getElementById('tab-panel-' + tabName);
-        if (activePanel) activePanel.classList.remove('hidden');
-
-        const activeBtn = document.getElementById('tab-btn-' + tabName);
-        if (activeBtn) {
-          activeBtn.classList.remove('text-slate-400', 'hover:text-white');
-          activeBtn.classList.add('bg-emerald-500', 'text-slate-950', 'shadow');
-        }
-
-        // State persistence
-        try {
-          localStorage.setItem('ofal_active_tab', tabName);
-        } catch (e) {}
-
-        lucide.createIcons();
-      }
-
-      // Restore Tab from LocalStorage if exists
-      try {
-        const savedTab = localStorage.getItem('ofal_active_tab');
-        if (savedTab && ['projects', 'certificates', 'achievements'].includes(savedTab)) {
-          switchPortfolioTab(savedTab);
-        }
-      } catch (e) {}
-
-      // 7. Case Study Data & Modal
-      const caseStudies = {
-        ronswid: {
-          badge: 'E-Commerce & Dropshipping Operations',
-          title: 'Ronswid Shop: Sistem Ritel Daring Tanpa Stok Fisik',
-          previewImg: 'asset/preview-ronswid.png',
-          problem:
-            'Memulai bisnis ritel daring membutuhkan modal inventaris besar dan risiko penumpukan barang tidak terjual, sementara pencatatan pesanan manual rawan menyebabkan keterlambatan input resi pengiriman.',
-          process:
-            'Merancang alur kerja dropshipping terintegrasi dengan pemasok terverifikasi, menyusun katalog produk berkonversi tinggi, dan membangun spreadsheet pelacakan pesanan otomatis dari pembayaran hingga pengiriman.',
-          outcome:
-            'Berhasil menjalankan operasional toko dengan 0% risiko inventaris mati, memangkas waktu pemrosesan pesanan menjadi di bawah 15 menit per transaksi, dan menjaga tingkat kepuasan pembeli tetap optimal.',
-          metrics: [
-            '0% Risiko Stok Mati',
-            '< 15 Menit Proses Order',
-            '100% Pelacakan Terdigitalisasi',
-          ],
-          tools: [
-            'Marketplace Management',
-            'Google Sheets Automation',
-            'Canva Visual Assets',
-            'Customer CRM',
-          ],
-        },
-        giovedi: {
-          badge: 'Digital Services & Visual Branding',
-          title: 'Giovedi Store: Layanan Mikrotransaksi & Desain Identitas',
-          previewImg: 'asset/preview-giovedi.png',
-          problem:
-            'Komunitas gim dan kreator digital membutuhkan layanan transaksi produk digital yang instan sekaligus desain logo/identitas visual yang profesional dengan harga terjangkau dan pengerjaan cepat.',
-          process:
-            'Menggabungkan sistem pemenuhan produk digital (top-up & voucher) dengan layanan desain grafis kustom menggunakan Adobe Photoshop dan CorelDraw berbasis template modular untuk mempercepat revisi.',
-          outcome:
-            'Menyelesaikan lebih dari 150+ transaksi produk digital dan proyek identitas visual (clan logo, banner, dan aset sosial media) dengan tingkat repeat order tinggi dari pelanggan komunitas.',
-          metrics: [
-            '150+ Transaksi & Aset',
-            'Pengiriman Instan < 5 Menit',
-            'High Repeat Client Rate',
-          ],
-          tools: [
-            'Adobe Photoshop',
-            'CorelDraw',
-            'WhatsApp Business Catalog',
-            'Digital Payment Gateway',
-          ],
-        },
-      };
-
-      const caseStudiesEn = {
-        ronswid: {
-          badge: 'E-Commerce & Dropshipping Operations',
-          title: 'Ronswid Shop: Zero-Inventory Online Retail System',
-          previewImg: 'asset/preview-ronswid.png',
-          problem:
-            'Launching an online retail store typically requires heavy inventory capital and risks unsold stock, while manual order entry often delays shipment tracking updates.',
-          process:
-            'Designed a dropshipping workflow integrated with verified suppliers, structured high-converting product catalogs, and built automated order-tracking spreadsheets from checkout to delivery.',
-          outcome:
-            'Operated the store with 0% dead-stock risk, cut order processing time to under 15 minutes per transaction, and maintained high customer satisfaction.',
-          metrics: ['0% Dead-Stock Risk', '< 15 Min Order Processing', '100% Digital Tracking'],
-          tools: [
-            'Marketplace Management',
-            'Google Sheets Automation',
-            'Canva Visual Assets',
-            'Customer CRM',
-          ],
-        },
-        giovedi: {
-          badge: 'Digital Services & Visual Branding',
-          title: 'Giovedi Store: Micro-Transactions & Visual Identity Design',
-          previewImg: 'asset/preview-giovedi.png',
-          problem:
-            'Gaming communities and digital creators need instant digital product fulfillment alongside affordable, fast-turnaround logo and visual identity design.',
-          process:
-            'Combined digital fulfillment (top-ups & vouchers) with custom graphic design using Adobe Photoshop and CorelDraw modular templates to accelerate revisions.',
-          outcome:
-            'Completed 150+ digital transactions and visual identity projects (clan logos, banners, social assets) with a strong repeat-order rate.',
-          metrics: [
-            '150+ Transactions & Assets',
-            'Instant Delivery < 5 Min',
-            'High Repeat Client Rate',
-          ],
-          tools: [
-            'Adobe Photoshop',
-            'CorelDraw',
-            'WhatsApp Business Catalog',
-            'Digital Payment Gateway',
-          ],
-        },
-      };
-
-      function openCaseStudy(key) {
-        const source =
-          typeof currentLang !== 'undefined' && currentLang === 'en' ? caseStudiesEn : caseStudies;
-        const data = source[key];
-        if (!data) return;
-
-        const html = `
-        <div class="space-y-5">
-          <div class="pr-8">
-            <span class="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-semibold">${data.badge}</span>
-            <h3 class="text-xl sm:text-2xl font-extrabold text-white mt-2.5">${data.title}</h3>
-          </div>
-
-          <img src="${data.previewImg}" alt="${data.title}" class="w-full h-44 sm:h-52 object-cover rounded-2xl border border-slate-800" />
-
-          <div class="grid grid-cols-3 gap-2.5">
-            ${data.metrics
-              .map(
-                m => `
-              <div class="p-3 rounded-xl bg-slate-950 border border-slate-800 text-center">
-                <span class="text-xs sm:text-sm font-bold text-emerald-400 font-mono">${m}</span>
-              </div>
-            `
-              )
-              .join('')}
-          </div>
-
-          <div class="space-y-4 text-xs sm:text-sm">
-            <div class="p-4 rounded-2xl bg-slate-950/70 border border-slate-800/90">
-              <h4 class="font-bold text-rose-400 text-xs uppercase tracking-wider mb-1">1. Tantangan (Problem)</h4>
-              <p class="text-slate-300 leading-relaxed">${data.problem}</p>
-            </div>
-            <div class="p-4 rounded-2xl bg-slate-950/70 border border-slate-800/90">
-              <h4 class="font-bold text-amber-400 text-xs uppercase tracking-wider mb-1">2. Solusi & Alur Kerja (Process)</h4>
-              <p class="text-slate-300 leading-relaxed">${data.process}</p>
-            </div>
-            <div class="p-4 rounded-2xl bg-slate-950/70 border border-emerald-500/30">
-              <h4 class="font-bold text-emerald-400 text-xs uppercase tracking-wider mb-1">3. Hasil Akhir (Outcome)</h4>
-              <p class="text-slate-200 leading-relaxed">${data.outcome}</p>
-            </div>
-          </div>
-
-          <div class="flex flex-wrap gap-2 pt-2">
-            ${data.tools.map(t => `<span class="px-3 py-1 rounded-lg bg-slate-800 text-slate-300 text-xs font-medium">${t}</span>`).join('')}
-          </div>
-        </div>
-      `;
-
-        document.getElementById('case-study-content').innerHTML = html;
-        openModal('case-study-modal');
-      }
-
-      // Modal Opening & Closing Utilities
-      function openModal(id) {
-        const el = document.getElementById(id);
-        if (!el) return;
-        el.classList.remove('hidden');
-        el.classList.add('flex');
-        lucide.createIcons({ root: el });
-      }
-
-      function closeModal(id) {
-        const el = document.getElementById(id);
-        if (!el) return;
-        el.classList.add('hidden');
-        el.classList.remove('flex');
-      }
-
-      function openResumeModal() {
-        openModal('resume-modal');
-      }
-
-      function openDashboardModal() {
-        openModal('dashboard-modal');
-        updateCalculator();
-      }
-
-      // Close Modals on click outside
-      ['case-study-modal', 'resume-modal', 'command-palette-modal', 'dashboard-modal'].forEach(
-        id => {
-          const el = document.getElementById(id);
-          if (el) {
-            el.addEventListener('click', e => {
-              if (e.target.id === id) closeModal(id);
-            });
-          }
-        }
-      );
-
-      // Close on Escape Key
-      document.addEventListener('keydown', e => {
-        if (e.key === 'Escape') {
-          ['case-study-modal', 'resume-modal', 'command-palette-modal', 'dashboard-modal'].forEach(
-            closeModal
-          );
-        }
-        // Ctrl+K or Cmd+K trigger Spotlight
-        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
-          e.preventDefault();
-          toggleCommandPalette();
-        }
-      });
-
-      // 8. Command Palette / Spotlight Search (Fuzzy Indexing)
-      const commandItems = [
-        { label: 'Ringkasan CV & Cetak PDF', category: 'Dokumen', action: () => openResumeModal() },
-        {
-          label: 'Buka Live Command Center',
-          category: 'Dashboard',
-          action: () => openDashboardModal(),
-        },
-        {
-          label: 'Diskusi via WhatsApp Resmi',
-          category: 'Kontak',
-          action: () => window.open('https://wa.me/6281374441960', '_blank'),
-        },
-        { label: 'Salin Alamat Email', category: 'Aksi', action: () => copyEmail() },
-        {
-          label: 'Proyek: Ronswid Shop (Dropshipping)',
-          category: 'Portofolio',
-          action: () => {
-            switchPortfolioTab('projects');
-            openCaseStudy('ronswid');
-          },
-        },
-        {
-          label: 'Proyek: Giovedi Store (Layanan Digital)',
-          category: 'Portofolio',
-          action: () => {
-            switchPortfolioTab('projects');
-            openCaseStudy('giovedi');
-          },
-        },
-        {
-          label: 'Sertifikat: Google Gemini Student',
-          category: 'Sertifikasi',
-          action: () => switchPortfolioTab('certificates'),
-        },
-        {
-          label: 'Sertifikat: Microsoft 365 Fundamentals',
-          category: 'Sertifikasi',
-          action: () => switchPortfolioTab('certificates'),
-        },
-        {
-          label: 'Pencapaian: Juara 2 Mengetik Cepat (117 WPM)',
-          category: 'Prestasi',
-          action: () => switchPortfolioTab('achievements'),
-        },
-        {
-          label: 'Pencapaian: Lulusan Cum Laude IPK 3.78',
-          category: 'Prestasi',
-          action: () => switchPortfolioTab('achievements'),
-        },
-        {
-          label: 'Jalankan Simulasi Algoritma Otomasi',
-          category: 'Demo',
-          action: () => {
-            openDashboardModal();
-            runAlgorithmTrace();
-          },
-        },
-      ];
-
-      function toggleCommandPalette(forceOpen = false) {
-        const modal = document.getElementById('command-palette-modal');
-        const input = document.getElementById('command-input');
-        const isHidden = modal.classList.contains('hidden');
-
-        if (forceOpen || isHidden) {
-          modal.classList.remove('hidden');
-          modal.classList.add('flex');
-          input.value = '';
-          renderCommandList(commandItems);
-          setTimeout(() => input.focus(), 50);
-        } else {
-          modal.classList.add('hidden');
-          modal.classList.remove('flex');
-        }
-      }
-
-      function renderCommandList(items) {
-        const listEl = document.getElementById('command-list');
-        if (items.length === 0) {
-          listEl.innerHTML =
-            '<div class="p-3 text-slate-500 text-center">Tidak ada perintah yang cocok.</div>';
-          return;
-        }
-
-        listEl.innerHTML = items
-          .map(
-            (item, idx) => `
-        <div onclick="executeCommand(${idx})" class="command-item flex items-center justify-between p-2.5 rounded-xl hover:bg-slate-800 text-slate-200 cursor-pointer transition-colors group">
-          <div class="flex items-center gap-2.5">
-            <i data-lucide="corner-down-right" class="w-4 h-4 text-emerald-400 shrink-0"></i>
-            <span class="font-medium group-hover:text-emerald-300">${item.label}</span>
-          </div>
-          <span class="text-[10px] uppercase font-mono px-2 py-0.5 rounded bg-slate-950 text-slate-400 border border-slate-800">${item.category}</span>
-        </div>
-      `
-          )
-          .join('');
-        lucide.createIcons({ root: listEl });
-      }
-
-      let currentFilteredCommands = commandItems;
-      document.getElementById('command-input').addEventListener('input', e => {
-        const q = e.target.value.toLowerCase().trim();
-        currentFilteredCommands = commandItems.filter(
-          item => item.label.toLowerCase().includes(q) || item.category.toLowerCase().includes(q)
-        );
-        renderCommandList(currentFilteredCommands);
-      });
-
-      function executeCommand(index) {
-        const item = currentFilteredCommands[index];
-        if (item && item.action) {
-          closeModal('command-palette-modal');
-          item.action();
-        }
-      }
-
-      // 9. Interactive Algorithm Step-by-Step Execution Trace (LeetCode/Algorithm Visualizer Pattern)
-      let traceRunning = false;
-      function runAlgorithmTrace() {
-        if (traceRunning) return;
-        traceRunning = true;
-
-        const log = document.getElementById('trace-log');
-        const steps = [
-          {
-            id: 'trace-step-1',
-            text: '1/4 [Input]: Dokumen operasional terdeteksi & diverifikasi hash integritas.',
-          },
-          {
-            id: 'trace-step-2',
-            text: '2/4 [AI Processing]: Google Gemini AI mengekstrak data tabel & ringkasan otomatis.',
-          },
-          {
-            id: 'trace-step-3',
-            text: '3/4 [Sync]: Formula Excel & Google Sheets memperbarui database transaksi.',
-          },
-          {
-            id: 'trace-step-4',
-            text: '4/4 [Webhook]: Status SUCCESS diteruskan ke Telegram Bot & dashboard.',
-          },
-        ];
-
-        // Reset all steps
-        steps.forEach(s => {
-          const el = document.getElementById(s.id);
-          el.className =
-            'p-3 rounded-xl border border-slate-800 bg-slate-900 transition-all duration-300';
-        });
-
-        let current = 0;
-        function nextStep() {
-          if (current < steps.length) {
-            const step = steps[current];
-            const el = document.getElementById(step.id);
-            el.className =
-              'p-3 rounded-xl border border-emerald-500 bg-emerald-500/10 text-emerald-300 shadow-lg shadow-emerald-500/20 scale-105 transition-all duration-300';
-            log.textContent = step.text;
-            current++;
-            setTimeout(nextStep, 700);
-          } else {
-            log.textContent =
-              'Eksekusi Sukses: Seluruh alur otomatisasi tuntas dalam 2.8s (Zero Error).';
-            showToast('Simulasi otomatisasi sistem selesai 100%!');
-            traceRunning = false;
-          }
-        }
-        nextStep();
-      }
-
-      // 10. Realtime Calculator
-      function updateCalculator() {
-        const vol = document.getElementById('calc-volume').value;
-        document.getElementById('calc-volume-display').textContent = vol;
-        // Formula: 15 menit per berkas manual vs 3 menit via otomatisasi = hemat 12 menit (0.2 jam)
-        const hoursSaved = (vol * 0.25).toFixed(1);
-        document.getElementById('calc-hours-saved').textContent = hoursSaved;
-      }
-
-      // 11. Odometer / Tweening Number Counter
-      const counterObserver = new IntersectionObserver(
-        entries => {
-          entries.forEach(entry => {
-            if (entry.isIntersecting) {
-              const counters = entry.target.querySelectorAll('.counter-val');
-              counters.forEach(counter => {
-                const target = parseFloat(counter.getAttribute('data-target'));
-                const decimals = parseInt(counter.getAttribute('data-decimals') || '0', 10);
-                let current = 0;
-                const duration = 1200;
-                const start = performance.now();
-
-                function updateCounter(now) {
-                  const elapsed = now - start;
-                  const progress = Math.min(elapsed / duration, 1);
-                  // Easing cubic out
-                  const eased = 1 - Math.pow(1 - progress, 3);
-                  const val = current + (target - current) * eased;
-                  counter.textContent = val.toFixed(decimals);
-
-                  if (progress < 1) {
-                    requestAnimationFrame(updateCounter);
-                  } else {
-                    counter.textContent = target.toFixed(decimals);
-                  }
-                }
-                requestAnimationFrame(updateCounter);
-              });
-              counterObserver.unobserve(entry.target);
-            }
-          });
-        },
-        { threshold: 0.2 }
-      );
-
-      const keyMetricsSection = document.querySelector('#tentang');
-      if (keyMetricsSection) counterObserver.observe(keyMetricsSection);
-
-      // 12. Dynamic Typewriter Effect for Hero Subtitle (Kinetic Motion Stream)
-      const phrases = [
-        'Administrasi Publik',
-        'Operasional Bisnis & Digital',
-        'Otomatisasi Alur Kerja & AI',
-        'Manajemen Administrasi',
-        'Pengembangan Web',
-        'Produktivitas Microsoft 365',
-        'Transformasi Digital',
-      ];
-      let phraseIdx = 0;
-      let charIdx = 0;
-      let isDeleting = false;
-      const typewriterEl = document.getElementById('typewriter-text');
-
-      function typeLoop() {
-        if (!typewriterEl) return;
-        const current = phrases[phraseIdx];
-        if (isDeleting) {
-          charIdx--;
-          typewriterEl.textContent = current.substring(0, charIdx);
-        } else {
-          charIdx++;
-          typewriterEl.textContent = current.substring(0, charIdx);
-        }
-
-        let speed = isDeleting ? 25 : 45;
-        if (!isDeleting && charIdx === current.length) {
-          speed = 2200; // Pause at end of phrase
-          isDeleting = true;
-        } else if (isDeleting && charIdx === 0) {
-          isDeleting = false;
-          phraseIdx = (phraseIdx + 1) % phrases.length;
-          speed = 400;
-        }
-        setTimeout(typeLoop, speed);
-      }
-      typeLoop();
-
-      // 13. Ripple Effect for Buttons
-      document.querySelectorAll('.ripple-btn').forEach(btn => {
-        btn.addEventListener('click', function (e) {
-          const rect = this.getBoundingClientRect();
-          const ripple = document.createElement('span');
-          const size = Math.max(rect.width, rect.height);
-          const x = e.clientX - rect.left - size / 2;
-          const y = e.clientY - rect.top - size / 2;
-
-          ripple.style.width = ripple.style.height = `${size}px`;
-          ripple.style.left = `${x}px`;
-          ripple.style.top = `${y}px`;
-          ripple.classList.add('ripple-wave');
-
-          const existing = this.querySelector('.ripple-wave');
-          if (existing) existing.remove();
-
-          this.appendChild(ripple);
-        });
-      });
-
-      // 14. Background Canvas is managed by dedicated top-level script
-
-      // 16. Bilingual Switcher Engine (ID / EN) - Complete Consistency
-      const i18nDict = {
-        id: {
-          nav_profile: 'Profil',
-          nav_experience: 'Pengalaman',
-          nav_skills: 'Keahlian',
-          nav_portfolio: 'Portofolio',
-          nav_search: 'Cari',
-          nav_cmd: 'Pusat Kendali',
-          mob_cmd: 'Buka Pusat Kendali',
-          nav_contact: 'Hubungi Saya',
-          hero_badge: 'Terbuka untuk Peluang Karier & Kolaborasi Profesional',
-          hero_hello: 'Halo, Saya',
-          hero_desc:
-            'Lulusan <strong class=\"text-white\">Ilmu Administrasi Publik Universitas Andalas</strong> yang saat ini berkontribusi sebagai <strong class=\"text-white\">Penatausaha Barang Milik Negara (BMN)</strong> melalui program <strong class=\"text-white\">MagangHub di Mahkamah Konstitusi RI</strong>. Berpengalaman dalam administrasi operasional di <strong class=\"text-white\">PT Agro Muko Tanah Rekah Estate</strong> serta tersertifikasi <strong class=\"text-white\">Microsoft 365</strong>. Menguasai tata kelola administrasi publik, manajemen aset negara, kearsipan, penyusunan SOP, operasional bisnis, hingga otomasi alur kerja berbasis AI untuk menciptakan sistem kerja yang presisi, adaptif, dan akuntabel.',
-          cta_wa: 'Hubungi Saya',
-          cta_cv: 'Lihat & Unduh CV',
-          metric_gpa: 'IPK Cum Laude',
-          metric_gpa_sub: 'S1 Adm. Publik Unand',
-          metric_acc: 'Akurasi 98%',
-          metric_acc_sub: 'Input & Olah Dokumen',
-          photo_roles: 'Administrasi • Bisnis • Teknologi',
-          exp_eyebrow: 'Rekam Jejak Profesional & Organisasi',
-          exp_title: 'Pengalaman Administrasi & Kepemimpinan',
-          exp_sub:
-            'Rekam jejak kontribusi dalam pengelolaan administrasi, koordinasi lintas fungsi, serta eksekusi program tingkat regional dan nasional.',
-          exp0_badge: 'Sedang Berlangsung • MagangHub Kemnaker RI',
-          exp0_org: 'Mahkamah Konstitusi RI',
-          exp0_role: 'Penatausaha Barang Milik Negara (BMN)',
-          exp0_loc:
-            'Program Pemagangan Nasional Kemnaker RI — Tata Kelola Aset & Inventaris Negara',
-          exp0_b1:
-            'Melaksanakan penatausahaan, pencatatan, dan verifikasi data <strong>Barang Milik Negara (BMN)</strong> sesuai regulasi tata kelola aset instansi pemerintahan.',
-          exp0_b2:
-            'Mendukung inventarisasi aset, pelabelan, serta penyusunan laporan mutasi dan dokumentasi administratif BMN secara <strong>tertib, akurat, dan akuntabel</strong>.',
-          exp1_badge: 'Magang Korporat',
-          exp1_role: 'Staf Tata Usaha / Administrasi Perkantoran',
-          exp1_loc: 'Tanah Rekah Estate — Divisi Administrasi Perkebunan',
-          exp1_b1:
-            'Mengelola pengarsipan fisik dan digital lebih dari <strong>200+ dokumen operasional bulanan</strong> (absensi karyawan, laporan panen, dan logistik kebun) dengan akurasi tinggi.',
-          exp1_b2:
-            'Mempercepat rekapitulasi laporan harian menggunakan formula terstruktur di Microsoft Excel, memangkas waktu pengecekan data hingga <strong>30%</strong>.',
-          exp2_badge: 'Pengabdian Masyarakat (2025)',
-          exp2_role: 'Sekretaris KKN Nagari Batu Banyak',
-          exp2_b1:
-            'Menyusun <strong>45+ surat resmi, proposal program kerja, notulensi rapat, dan Laporan Pertanggungjawaban (LPJ)</strong> untuk 25+ anggota tim &amp; pemerintah nagari.',
-          exp2_b2:
-            'Membangun sistem pelacakan jadwal &amp; dokumentasi berbasis Google Workspace sehingga seluruh program kerja selesai <strong>100% tepat waktu</strong>.',
-          exp3_badge: 'Kepemimpinan Acara (2024)',
-          exp3_role: 'Ketua Pelaksana Pekan Olahraga Mahasiswa (POM)',
-          exp3_b1:
-            'Memimpin <strong>60+ panitia pelaksana</strong> dalam menyelenggarakan turnamen antar-jurusan yang diikuti oleh lebih dari <strong>300+ mahasiswa/atlet</strong>.',
-          exp3_b2:
-            'Mengelola alokasi anggaran, perizinan venue, dan mitigasi risiko jadwal pertandingan tanpa kendala operasional.',
-          exp4_badge: 'Konferensi & Organisasi (2023)',
-          exp4_role: 'Asisten Logistik (IAPA) & Proyek Lokal Youthfest (AIESEC)',
-          exp4_loc: 'Kolaborasi Nasional & Pemberdayaan UMKM',
-          exp4_b1:
-            'Mengelola inventaris perlengkapan dan kesiapan teknis konferensi akademik <strong>Indonesian Association for Public Administration (IAPA)</strong> bagi ratusan akademisi &amp; praktisi.',
-          exp4_b2:
-            'Berkontribusi aktif dalam eksekusi proyek lokal <strong>Youthfest AIESEC in Unand</strong> yang berfokus pada implementasi <strong>SDGs No. 8 (Decent Work and Economic Growth)</strong> melalui edukasi UMKM lokal.',
-          skills_eyebrow: 'Perangkat Kerja & Teknologi',
-          skills_title: '12 Ekosistem Produktivitas & Digital',
-          skills_sub:
-            'Kombinasi perangkat lunak administrasi perkantoran, kecerdasan buatan (AI), desain grafis, hingga infrastruktur pengembangan web.',
-          port_eyebrow: 'INOVASI, KEAHLIAN & CAPAIAN',
-          port_title: 'Portofolio & Pencapaian',
-          port_sub:
-            'Eksplorasi unit bisnis digital yang saya kelola, sertifikasi kompetensi resmi, serta pencapaian akademik dan kompetisi.',
-          tab_projects: 'Proyek',
-          tab_certificates: 'Sertifikat',
-          tab_achievements: 'Pencapaian',
-          proj1_desc:
-            'Sistem operasional toko ritel daring terpadu yang mengintegrasikan kurasi katalog produk pilihan, otomatisasi alur pesanan, serta strategi optimasi konversi pelanggan.',
-          proj1_metric_title: '100% Bebas Risiko Stok Mati',
-          proj1_metric_sub: 'Sinkronisasi katalog & pelacakan resi otomatis',
-          btn_case_study: 'Studi Kasus',
-          cert_col1_title: 'Sertifikat Kompetensi',
-          cert_col1_sub: 'Uji kemahiran terstandar & ekosistem kerja',
-          cert_col2_title: 'Sertifikat Pelatihan',
-          cert_col2_sub: 'Pengembangan karier & akselerasi alur kerja digital',
-          cert_view_btn: 'Tampilkan Kredensial',
-          cert_preview_btn: 'Pratinjau',
-          ach1_badge: 'Juara 2 • Juli 2026',
-          ach1_title: 'Kompetisi Mengetik Cepat (Kategori Mahasiswa)',
-          ach1_desc:
-            'Meraih peringkat ke-2 tingkat universitas dengan kecepatan mengetik tersertifikasi sebesar <strong class="text-slate-200">117 KPM (Kata Per Menit)</strong> dan tingkat <strong class="text-slate-200">akurasi 98%</strong>, mendukung kecepatan entri data dan penyusunan dokumen administratif.',
-          ach2_title: 'Sarjana Administrasi Publik (S.AP)',
-          ach2_desc:
-            'Menyelesaikan studi dengan predikat pujian (<strong class="text-slate-200">IPK 3.78/4.00</strong>) serta meraih <strong class="text-slate-200">Nilai A</strong> pada tugas akhir skripsi mengenai evaluasi kualitas pelayanan publik dan kepuasan masyarakat.',
-          cv_download_pdf: 'Unduh CV PDF (ATS)',
-          cv_print_pdf: 'Cetak Halaman',
-          contact_badge: 'Siap Berkontribusi & Bertumbuh Bersama',
-          contact_title: 'Mari Terhubung & Berkolaborasi',
-          contact_desc:
-            'Apakah tim atau perusahaan Anda membutuhkan tenaga profesional di bidang <strong class="text-white">Administrasi Publik, Tata Usaha Korporat, Operasional Digital, maupun Pengembangan Sistem Otomatisasi</strong>? Jangan ragu untuk menghubungi saya melalui kanal langsung di samping.',
-          contact_copy: 'Salin Email',
-          contact_wa_sub: 'Respons Cepat (WhatsApp)',
-          footer_rights: 'Hak Cipta Dilindungi.',
-          footer_status: 'Sistem 100% Beroperasi',
-        },
-        en: {
-          nav_profile: 'Profile',
-          nav_experience: 'Experience',
-          nav_skills: 'Skills',
-          nav_portfolio: 'Portfolio',
-          nav_search: 'Search',
-          nav_cmd: 'Command Center',
-          mob_cmd: 'Open Command Center',
-          nav_contact: 'Contact Me',
-          hero_badge: 'Open to Career Opportunities & Professional Collaboration',
-          hero_hello: "Hello, I'm",
-          hero_desc:
-            'Public Administration graduate from <strong class=\"text-white\">Universitas Andalas</strong> currently serving as a <strong class=\"text-white\">State Asset Administrator (BMN)</strong> through the <strong class=\"text-white\">MagangHub program at the Constitutional Court of the Republic of Indonesia (Mahkamah Konstitusi RI)</strong>. Experienced in operational administration at <strong class=\"text-white\">PT Agro Muko Tanah Rekah Estate</strong> and certified in <strong class=\"text-white\">Microsoft 365</strong>. Skilled in public administration governance, state asset management, records management, SOP development, business operations, and AI-driven workflow automation to deliver precise, adaptive, and accountable systems.',
-          cta_wa: 'Contact Me',
-          cta_cv: 'View & Download CV',
-          metric_gpa: 'Cum Laude GPA',
-          metric_gpa_sub: 'B.A. Public Admin, Unand',
-          metric_acc: '98% Accuracy',
-          metric_acc_sub: 'Document & Data Entry',
-          photo_roles: 'Administration • Business • Technology',
-          exp_eyebrow: 'Professional & Leadership Track Record',
-          exp_title: 'Administration & Leadership Experience',
-          exp_sub:
-            'A track record of contribution in administrative governance, cross-functional coordination, and regional to national program execution.',
-          exp0_badge: 'Ongoing • MagangHub Kemnaker RI',
-          exp0_org: 'Constitutional Court of RI (MKRI)',
-          exp0_role: 'State Asset Administrator (BMN)',
-          exp0_loc:
-            'National Internship Program (Kemnaker RI) — State Asset & Inventory Governance',
-          exp0_b1:
-            'Executing registration, record-keeping, and data verification of <strong>State-Owned Assets (BMN)</strong> in compliance with government asset governance regulations.',
-          exp0_b2:
-            'Supporting asset inventory, tagging, mutation reporting, and administrative BMN documentation in an <strong>orderly, accurate, and accountable</strong> manner.',
-          exp1_badge: 'Corporate Internship',
-          exp1_role: 'Administration & Office Operations Staff',
-          exp1_loc: 'Tanah Rekah Estate — Plantation Administration Division',
-          exp1_b1:
-            'Managed physical and digital archiving of <strong>200+ monthly operational documents</strong> (attendance records, harvest reports, and estate logistics) with high precision.',
-          exp1_b2:
-            'Accelerated daily report consolidation using structured Microsoft Excel formulas, cutting data verification time by <strong>30%</strong>.',
-          exp2_badge: 'Community Service (2025)',
-          exp2_role: 'Secretary of KKN Nagari Batu Banyak',
-          exp2_b1:
-            'Drafted <strong>45+ official letters, program proposals, meeting minutes, and Accountability Reports (LPJ)</strong> for 25+ team members and local government.',
-          exp2_b2:
-            'Built a Google Workspace schedule and documentation tracking workflow, ensuring <strong>100% on-time program delivery</strong>.',
-          exp3_badge: 'Event Leadership (2024)',
-          exp3_role: 'Chief Organizer of Student Sports Week (POM)',
-          exp3_b1:
-            'Led <strong>60+ committee members</strong> in executing an inter-departmental tournament attended by over <strong>300+ student athletes</strong>.',
-          exp3_b2:
-            'Managed budget allocation, venue permits, and schedule risk mitigation with zero operational bottlenecks.',
-          exp4_badge: 'Conference & Organization (2023)',
-          exp4_role: 'Logistics Assistant (IAPA) & Youthfest Local Project (AIESEC)',
-          exp4_loc: 'National Collaboration & MSME Empowerment',
-          exp4_b1:
-            'Managed equipment inventory and technical readiness for the <strong>Indonesian Association for Public Administration (IAPA)</strong> academic conference for hundreds of scholars &amp; practitioners.',
-          exp4_b2:
-            'Actively contributed to <strong>Youthfest AIESEC in Unand</strong>, advancing <strong>UN SDGs No. 8 (Decent Work and Economic Growth)</strong> through local MSME education.',
-          skills_eyebrow: 'Work Ecosystem & Technology',
-          skills_title: '12 Productivity & Digital Tools',
-          skills_sub:
-            'A practical blend of office administration suites, artificial intelligence (AI), graphic design, and modern web infrastructure.',
-          port_eyebrow: 'INNOVATION, CREDENTIALS & MILESTONES',
-          port_title: 'Portfolio & Achievements',
-          port_sub:
-            'Explore the digital ventures I manage, verified competency certifications, and academic as well as competitive awards.',
-          tab_projects: 'Projects',
-          tab_certificates: 'Certificates',
-          tab_achievements: 'Achievements',
-          proj1_desc:
-            'An integrated online retail operating system combining curated product catalogs, automated order fulfillment workflows, and customer conversion optimization.',
-          proj1_metric_title: '100% Zero-Inventory Risk',
-          proj1_metric_sub: 'Automated catalog sync & shipment tracking',
-          btn_case_study: 'Case Study',
-          cert_col1_title: 'Competency Certificates',
-          cert_col1_sub: 'Standardized proficiency & workplace ecosystem',
-          cert_col2_title: 'Training Certificates',
-          cert_col2_sub: 'Career readiness & digital workflow acceleration',
-          cert_view_btn: 'View Credential',
-          cert_preview_btn: 'Preview',
-          ach1_badge: '2nd Place • July 2026',
-          ach1_title: 'Speed Typing Competition (University Category)',
-          ach1_desc:
-            'Earned 2nd place university-wide with a certified typing speed of <strong class="text-slate-200">117 WPM</strong> and <strong class="text-slate-200">98% accuracy</strong>, driving high-speed data entry and administrative documentation.',
-          ach2_title: 'Bachelor of Public Administration (S.AP)',
-          ach2_desc:
-            'Graduated with Cum Laude honors (<strong class="text-slate-200">GPA 3.78/4.00</strong>) and achieved an <strong class="text-slate-200">A grade</strong> on the final thesis evaluating public service quality and citizen satisfaction.',
-          cv_download_pdf: 'Download ATS CV (PDF)',
-          cv_print_pdf: 'Print Page',
-          contact_badge: 'Ready to Contribute & Grow Together',
-          contact_title: "Let's Connect & Collaborate",
-          contact_desc:
-            'Is your team or organization looking for a dedicated professional in <strong class="text-white">Public Administration, Corporate Office Operations, Digital Workflows, or Automation Systems</strong>? Feel free to reach out through any direct channel on the right.',
-          contact_copy: 'Copy Email',
-          contact_wa_sub: 'Fast Response (WhatsApp)',
-          footer_rights: 'All Rights Reserved.',
-          footer_status: 'System 100% Operational',
-        },
-      };
-
-      const typewriterPhrasesByLang = {
-        id: [
-          'Administrasi Publik',
-          'Operasional Bisnis & Digital',
-          'Otomatisasi Alur Kerja & AI',
-          'Manajemen Administrasi',
-          'Pengembangan Web',
-          'Produktivitas Microsoft 365',
-          'Transformasi Digital',
-        ],
-        en: [
-          'Public Administration',
-          'Business & Digital Operations',
-          'AI & Workflow Automation',
-          'Administrative Management',
-          'Web Development',
-          'Microsoft 365 Productivity',
-          'Digital Transformation',
-        ],
-      };
-
-      let currentLang = 'id';
-      function setLanguage(lang) {
-        if (!i18nDict[lang]) return;
-        currentLang = lang;
-        document.documentElement.lang = lang;
-
-        document.querySelectorAll('[data-i18n]').forEach(el => {
-          const key = el.getAttribute('data-i18n');
-          if (i18nDict[lang][key]) {
-            el.textContent = i18nDict[lang][key];
-          }
-        });
-
-        document.querySelectorAll('[data-i18n-html]').forEach(el => {
-          const key = el.getAttribute('data-i18n-html');
-          if (i18nDict[lang][key]) {
-            el.innerHTML = i18nDict[lang][key];
-          }
-        });
-
-        if (typeof phrases !== 'undefined' && typewriterPhrasesByLang[lang]) {
-          phrases.splice(0, phrases.length, ...typewriterPhrasesByLang[lang]);
-          phraseIdx = 0;
-          charIdx = 0;
-          isDeleting = false;
-          if (typewriterEl) typewriterEl.textContent = '';
-        }
-
-        const idBtn = document.getElementById('lang-btn-id');
-        const enBtn = document.getElementById('lang-btn-en');
-        const mobBtn = document.getElementById('lang-btn-mobile');
-        if (idBtn && enBtn) {
-          if (lang === 'id') {
-            idBtn.className =
-              'px-2 py-1.5 rounded-lg bg-emerald-500 text-slate-950 transition-colors';
-            enBtn.className =
-              'px-2 py-1.5 rounded-lg text-slate-400 hover:text-white transition-colors';
-          } else {
-            enBtn.className =
-              'px-2 py-1.5 rounded-lg bg-emerald-500 text-slate-950 transition-colors';
-            idBtn.className =
-              'px-2 py-1.5 rounded-lg text-slate-400 hover:text-white transition-colors';
-          }
-        }
-        if (mobBtn) {
-          mobBtn.textContent = lang.toUpperCase();
-        }
-        try {
-          localStorage.setItem('ofal_lang', lang);
-        } catch (e) {}
-        if (typeof showToast === 'function') {
-          showToast(
-            lang === 'en' ? 'Language switched to English' : 'Bahasa diubah ke Indonesia',
-            'info'
-          );
-        }
-      }
-
-      try {
-        const savedLang = localStorage.getItem('ofal_lang');
-        if (savedLang === 'en') {
-          setLanguage('en');
-        }
-      } catch (e) {}
-
-      // 17. Clean URL Smooth Scroll (Eliminates # / #tentang / #keahlian from URL bar)
-      (function () {
-        if (window.location.hash) {
-          const targetId = window.location.hash.slice(1);
-          const targetEl = targetId ? document.getElementById(targetId) : null;
-          if (targetEl) {
-            setTimeout(() => targetEl.scrollIntoView({ behavior: 'smooth' }), 60);
-          }
-          history.replaceState(null, '', window.location.pathname + window.location.search);
-        }
-
-        document.querySelectorAll('a[href^="#"]').forEach(link => {
-          link.addEventListener('click', function (e) {
-            const href = this.getAttribute('href');
-            e.preventDefault();
-            if (href === '#' || href === '') {
-              window.scrollTo({ top: 0, behavior: 'smooth' });
-            } else {
-              const target = document.getElementById(href.slice(1));
-              if (target) {
-                target.scrollIntoView({ behavior: 'smooth' });
-              }
-            }
-            if (window.location.hash) {
-              history.replaceState(null, '', window.location.pathname + window.location.search);
-            }
-          });
-        });
-      })();
-    </script>
+    <script type="module" src="js/main.js"></script>
   </body>
 </html>

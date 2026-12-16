@@ -1,0 +1,34 @@
+[
+  {
+    "id": "speed-typing-2026",
+    "badge": {
+      "id": "Juara 2 • Juli 2026",
+      "en": "2nd Place • July 2026"
+    },
+    "title": {
+      "id": "Kompetisi Mengetik Cepat (Kategori Mahasiswa)",
+      "en": "Speed Typing Competition (University Category)"
+    },
+    "institution": "Universitas Andalas",
+    "description": {
+      "id": "Meraih peringkat ke-2 tingkat universitas dengan kecepatan mengetik tersertifikasi sebesar 117 KPM (Kata Per Menit) dan tingkat akurasi 98%, mendukung kecepatan entri data dan penyusunan dokumen administratif.",
+      "en": "Earned 2nd place university-wide with a certified typing speed of 117 WPM and 98% accuracy, driving high-speed data entry and administrative documentation."
+    }
+  },
+  {
+    "id": "cum-laude-sap-2026",
+    "badge": {
+      "id": "Cum Laude • IPK 3.78",
+      "en": "Cum Laude • IPK 3.78"
+    },
+    "title": {
+      "id": "Sarjana Administrasi Publik (S.AP)",
+      "en": "Bachelor of Public Administration (S.AP)"
+    },
+    "institution": "FISIP Universitas Andalas (Juli 2026)",
+    "description": {
+      "id": "Menyelesaikan studi dengan predikat pujian (IPK 3.78/4.00) serta meraih Nilai A pada tugas akhir skripsi mengenai evaluasi kualitas pelayanan publik dan kepuasan masyarakat.",
+      "en": "Graduated with Cum Laude honors (GPA 3.78/4.00) and achieved an A grade on the final thesis evaluating public service quality and citizen satisfaction."
+    }
+  }
+]

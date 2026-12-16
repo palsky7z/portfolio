@@ -1,0 +1,167 @@
+[
+  {
+    "id": "mkri-bmn",
+    "type": "professional",
+    "status": "ongoing",
+    "organization": {
+      "id": "Mahkamah Konstitusi RI",
+      "en": "Constitutional Court of RI (MKRI)"
+    },
+    "logo": "asset/logos/logo-mkri-sm.webp",
+    "logoAlt": "Logo Mahkamah Konstitusi RI",
+    "badge": {
+      "id": "Sedang Berlangsung • MagangHub Kemnaker RI",
+      "en": "Ongoing • MagangHub Kemnaker RI"
+    },
+    "role": {
+      "id": "Penatausaha Barang Milik Negara (BMN)",
+      "en": "State Asset Administrator (BMN)"
+    },
+    "location": {
+      "id": "Program Pemagangan Nasional Kemnaker RI — Tata Kelola Aset & Inventaris Negara",
+      "en": "National Internship Program (Kemnaker RI) — State Asset & Inventory Governance"
+    },
+    "responsibilities": {
+      "id": [
+        "Melaksanakan penatausahaan, pencatatan, dan verifikasi data Barang Milik Negara (BMN) sesuai regulasi tata kelola aset instansi pemerintahan.",
+        "Mendukung inventarisasi aset, pelabelan, serta penyusunan laporan mutasi dan dokumentasi administratif BMN secara tertib, akurat, dan akuntabel."
+      ],
+      "en": [
+        "Executing registration, record-keeping, and data verification of State-Owned Assets (BMN) in compliance with government asset governance regulations.",
+        "Supporting asset inventory, tagging, mutation reporting, and administrative BMN documentation in an orderly, accurate, and accountable manner."
+      ]
+    }
+  },
+  {
+    "id": "agro-muko",
+    "type": "professional",
+    "status": "completed",
+    "organization": {
+      "id": "PT Agro Muko (SIPEF Group)",
+      "en": "PT Agro Muko (SIPEF Group)"
+    },
+    "logo": "asset/logos/logo-agromuko-sm.webp",
+    "logoAlt": "Logo PT Agro Muko",
+    "badge": {
+      "id": "Magang Korporat",
+      "en": "Corporate Internship"
+    },
+    "role": {
+      "id": "Staf Tata Usaha / Administrasi Perkantoran",
+      "en": "Administration & Office Operations Staff"
+    },
+    "location": {
+      "id": "Tanah Rekah Estate — Divisi Administrasi Perkebunan",
+      "en": "Tanah Rekah Estate — Plantation Administration Division"
+    },
+    "responsibilities": {
+      "id": [
+        "Mengelola pengarsipan fisik dan digital lebih dari 200+ dokumen operasional bulanan (absensi karyawan, laporan panen, dan logistik kebun) dengan akurasi tinggi.",
+        "Mempercepat rekapitulasi laporan harian menggunakan formula terstruktur di Microsoft Excel, memangkas waktu pengecekan data hingga 30%."
+      ],
+      "en": [
+        "Managed physical and digital archiving of 200+ monthly operational documents (attendance records, harvest reports, and estate logistics) with high precision.",
+        "Accelerated daily report consolidation using structured Microsoft Excel formulas, cutting data verification time by 30%."
+      ]
+    }
+  },
+  {
+    "id": "kkn-batu-banyak",
+    "type": "organizational",
+    "period": "2025",
+    "organization": {
+      "id": "Universitas Andalas",
+      "en": "Universitas Andalas"
+    },
+    "logo": "asset/logos/logo-unand-sm.webp",
+    "logoAlt": "Logo Universitas Andalas",
+    "badge": {
+      "id": "Pengabdian Masyarakat (2025)",
+      "en": "Community Service (2025)"
+    },
+    "role": {
+      "id": "Sekretaris KKN Nagari Batu Banyak",
+      "en": "Secretary of KKN Nagari Batu Banyak"
+    },
+    "location": {
+      "id": "Kabupaten Solok, Sumatera Barat",
+      "en": "Kabupaten Solok, Sumatera Barat"
+    },
+    "responsibilities": {
+      "id": [
+        "Menyusun 45+ surat resmi, proposal program kerja, notulensi rapat, dan Laporan Pertanggungjawaban (LPJ) untuk 25+ anggota tim & pemerintah nagari.",
+        "Membangun sistem pelacakan jadwal & dokumentasi berbasis Google Workspace sehingga seluruh program kerja selesai 100% tepat waktu."
+      ],
+      "en": [
+        "Drafted 45+ official letters, program proposals, meeting minutes, and Accountability Reports (LPJ) for 25+ team members and local government.",
+        "Built a Google Workspace schedule and documentation tracking workflow, ensuring 100% on-time program delivery."
+      ]
+    }
+  },
+  {
+    "id": "pom-fisip-unand",
+    "type": "organizational",
+    "period": "2024",
+    "organization": {
+      "id": "BEM KM FISIP Unand",
+      "en": "BEM KM FISIP Unand"
+    },
+    "logo": "asset/logos/logo-unand-sm.webp",
+    "logoAlt": "Logo Universitas Andalas",
+    "badge": {
+      "id": "Kepemimpinan Acara (2024)",
+      "en": "Event Leadership (2024)"
+    },
+    "role": {
+      "id": "Ketua Pelaksana Pekan Olahraga Mahasiswa (POM)",
+      "en": "Chief Organizer of Student Sports Week (POM)"
+    },
+    "location": {
+      "id": "Fakultas Ilmu Sosial dan Ilmu Politik, Unand",
+      "en": "Fakultas Ilmu Sosial dan Ilmu Politik, Unand"
+    },
+    "responsibilities": {
+      "id": [
+        "Memimpin 60+ panitia pelaksana dalam menyelenggarakan turnamen antar-jurusan yang diikuti oleh lebih dari 300+ mahasiswa/atlet.",
+        "Mengelola alokasi anggaran, perizinan venue, dan mitigasi risiko jadwal pertandingan tanpa kendala operasional."
+      ],
+      "en": [
+        "Led 60+ committee members in executing an inter-departmental tournament attended by over 300+ student athletes.",
+        "Managed budget allocation, venue permits, and schedule risk mitigation with zero operational bottlenecks."
+      ]
+    }
+  },
+  {
+    "id": "iapa-aiesec",
+    "type": "organizational",
+    "period": "2023",
+    "organization": {
+      "id": "IAPA & AIESEC in Unand",
+      "en": "IAPA & AIESEC in Unand"
+    },
+    "logo": "asset/logos/logo-aiesec-sm.webp",
+    "logoAlt": "Logo AIESEC",
+    "badge": {
+      "id": "Konferensi & Organisasi (2023)",
+      "en": "Conference & Organization (2023)"
+    },
+    "role": {
+      "id": "Asisten Logistik (IAPA) & Proyek Lokal Youthfest (AIESEC)",
+      "en": "Logistics Assistant (IAPA) & Youthfest Local Project (AIESEC)"
+    },
+    "location": {
+      "id": "Kolaborasi Nasional & Pemberdayaan UMKM",
+      "en": "National Collaboration & MSME Empowerment"
+    },
+    "responsibilities": {
+      "id": [
+        "Mengelola inventaris perlengkapan dan kesiapan teknis konferensi akademik Indonesian Association for Public Administration (IAPA) bagi ratusan akademisi & praktisi.",
+        "Berkontribusi aktif dalam eksekusi proyek lokal Youthfest AIESEC in Unand yang berfokus pada implementasi SDGs No. 8 (Decent Work and Economic Growth) melalui edukasi UMKM lokal."
+      ],
+      "en": [
+        "Managed equipment inventory and technical readiness for the Indonesian Association for Public Administration (IAPA) academic conference for hundreds of scholars & practitioners.",
+        "Actively contributed to Youthfest AIESEC in Unand, advancing UN SDGs No. 8 (Decent Work and Economic Growth) through local MSME education."
+      ]
+    }
+  }
+]

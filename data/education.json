@@ -1,0 +1,22 @@
+[
+  {
+    "id": "unand-sap",
+    "institution": "Universitas Andalas",
+    "faculty": "FISIP Universitas Andalas",
+    "degree": {
+      "id": "Sarjana Administrasi Publik (S.AP)",
+      "en": "Bachelor of Public Administration (S.AP)"
+    },
+    "graduationDate": "Juli 2026",
+    "gpa": "3.78",
+    "gpaScale": "4.00",
+    "honors": "Cum Laude",
+    "thesis": {
+      "grade": "A",
+      "topic": {
+        "id": "Evaluasi kualitas pelayanan publik dan kepuasan masyarakat",
+        "en": "Evaluation of public service quality and citizen satisfaction"
+      }
+    }
+  }
+]

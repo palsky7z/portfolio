@@ -1,0 +1,24 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/asset/og-preview.png", "destination": "/asset/profile/og-preview.png" },
+    { "source": "/asset/foto_ofal.webp", "destination": "/asset/profile/foto_ofal.webp" },
+    { "source": "/asset/foto_ofal.png", "destination": "/asset/profile/foto_ofal.png" },
+    {
+      "source": "/asset/CV_Naufal_Giovedi_Ronswid.pdf",
+      "destination": "/asset/documents/CV_Naufal_Giovedi_Ronswid.pdf"
+    },
+    { "source": "/asset/logo-mkri-sm.webp", "destination": "/asset/logos/logo-mkri-sm.webp" },
+    {
+      "source": "/asset/logo-agromuko-sm.webp",
+      "destination": "/asset/logos/logo-agromuko-sm.webp"
+    },
+    { "source": "/asset/logo-unand-sm.webp", "destination": "/asset/logos/logo-unand-sm.webp" },
+    { "source": "/asset/logo-aiesec-sm.webp", "destination": "/asset/logos/logo-aiesec-sm.webp" },
+    {
+      "source": "/asset/preview-ronswid.png",
+      "destination": "/asset/projects/preview-ronswid.png"
+    },
+    { "source": "/asset/preview-giovedi.png", "destination": "/asset/projects/preview-giovedi.png" }
+  ]
+}

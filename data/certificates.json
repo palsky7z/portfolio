@@ -1,0 +1,42 @@
+[
+  {
+    "id": "google-gemini-student",
+    "category": "competency",
+    "issuer": "Google for Education",
+    "title": "Gemini Certified Student - University",
+    "description": "Validasi penguasaan penerapan AI generatif dalam produktivitas akademik dan riset.",
+    "credentialUrl": "https://edu.google.accredible.com/351c3556-fa15-4c5a-adfc-04d9d3bafe79"
+  },
+  {
+    "id": "ms365-fundamentals",
+    "category": "competency",
+    "issuer": "Coursera",
+    "title": "Microsoft 365 Certified: Fundamentals",
+    "description": "Kompetensi dasar pengelolaan dokumen korporat, kolaborasi cloud, dan ekosistem Microsoft 365.",
+    "credentialUrl": "https://www.coursera.org/account/accomplishments/specialization/0HQ10NFAJ27L"
+  },
+  {
+    "id": "hacktiv8-google-ai",
+    "category": "training",
+    "issuer": "Hacktiv8 Indonesia",
+    "title": "AI for Work & Career Readiness with Google AI Products",
+    "description": "Integrasi produk Google AI untuk efisiensi pekerjaan administrasi dan persiapan karir profesional.",
+    "credentialUrl": "https://students.hacktiv8.com/certificates/e1900ae5-a1ac-48b5-ba7e-92443c8950a4"
+  },
+  {
+    "id": "dicoding-ai-basics",
+    "category": "training",
+    "issuer": "Dicoding Academy",
+    "title": "Learn AI Basics (Belajar Dasar AI)",
+    "description": "Pemahaman fundamental kecerdasan buatan, pemrosesan data, dan implementasi praktis.",
+    "credentialUrl": "https://www.dicoding.com/certificates/MEPJMK32JP3V"
+  },
+  {
+    "id": "asean-ai-readiness",
+    "category": "training",
+    "issuer": "ASEAN Foundation & LinkedIn (ASEAN Digital Academy)",
+    "title": "AI Career Readiness Training",
+    "description": "Pelatihan kesiapan karir digital regional tingkat ASEAN bersama LinkedIn.",
+    "credentialUrl": "https://ada.aseanfoundation.org/account/certificate/13/eyJpdiI6Ik44QzFXb1RQbXlhRk1nYko0SFlraEE9PSIsInZhbHVlIjoiVmp2UGEyWlBNWURBRkpPV0NIV0JYUT09IiwibWFjIjoiMGRiMjgyOTYxZThjZTEyNTBmNzk3ZTU3Y2M0M2U2NmExMjA4MzI3OWYzNzkzYWFmOTY3YWE2OGRkMGE4ZDRlZiIsInRhZyI6IiJ9"
+  }
+]

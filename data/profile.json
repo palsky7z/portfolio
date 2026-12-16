@@ -1,0 +1,29 @@
+{
+  "name": "Naufal Giovedi Ronswid, S.AP",
+  "shortName": "Naufal Giovedi Ronswid",
+  "monogram": "NG",
+  "domain": "ofaldigital.tech",
+  "url": "https://ofaldigital.tech/",
+  "positioning": "Public Administration & Digital Operations",
+  "email": "giovediofal@gmail.com",
+  "phone": "+6281374441960",
+  "phoneDisplay": "+62 813-7444-1960",
+  "cvDocument": "asset/documents/CV_Naufal_Giovedi_Ronswid.pdf",
+  "photo": {
+    "primary": "asset/profile/foto_ofal.webp",
+    "fallback": "asset/profile/foto_ofal.png",
+    "ogPreview": "asset/profile/og-preview.png"
+  },
+  "social": {
+    "linkedin": "https://www.linkedin.com/in/naufalgiovedi",
+    "github": "https://github.com/palsky7z",
+    "whatsapp": "https://wa.me/6281374441960",
+    "email": "mailto:giovediofal@gmail.com"
+  },
+  "highlights": {
+    "gpa": "3.78",
+    "gpaScale": "4.00",
+    "typingSpeedWpm": 117,
+    "typingAccuracyPercent": 98
+  }
+}
