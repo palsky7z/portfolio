@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ofaldigital.tech/data/v3/learning-journey.schema.json",
+  "title": "Learning Journey Schema (V3.0.0)",
+  "description": "Skema dokumentasi perkembangan pembelajaran terstruktur (administrasi publik, pengelolaan data, Excel, dan otomasi operasional).",
+  "type": "object",
+  "required": ["version", "tracks"],
+  "properties": {
+    "version": { "type": "string", "const": "3.0.0" },
+    "tracks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "domain", "title", "status", "milestones"],
+        "properties": {
+          "id": { "type": "string" },
+          "domain": {
+            "type": "string",
+            "enum": [
+              "public-administration",
+              "data-operations",
+              "excel-analytics",
+              "automation",
+              "web-systems"
+            ]
+          },
+          "title": {
+            "type": "object",
+            "required": ["id", "en"],
+            "properties": { "id": { "type": "string" }, "en": { "type": "string" } }
+          },
+          "status": { "type": "string", "enum": ["active", "completed", "planned"] },
+          "milestones": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "label", "completedDate", "artifactRef"],
+              "properties": {
+                "id": { "type": "string" },
+                "label": { "type": "string" },
+                "completedDate": { "type": ["string", "null"], "format": "date" },
+                "artifactRef": { "type": ["string", "null"] }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

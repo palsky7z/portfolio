@@ -1,7 +1,8 @@
 /**
- * Main Application Entry Point — Portofolio Ofal (V2.6.0)
+ * Main Application Entry Point — Portofolio Ofal (V3.0.0)
  */
 import { ANALYTICS_EVENTS, getAnalyticsSummary, initAnalytics, trackEvent } from './analytics.js';
+import { getV3ArchitectureStatus } from './v3-architecture.js';
 import { renderLucideIcons } from './lucide-icons.js';
 import { initParticles } from './particles.js';
 import {
@@ -151,6 +152,7 @@ Object.assign(window, {
   runAlgorithmTrace,
   updateCalculator,
   getAnalyticsSummary,
+  getV3ArchitectureStatus,
 });
 
 if (document.readyState === 'loading') {

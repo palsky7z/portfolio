@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ofaldigital.tech/data/v3/testimonials.schema.json",
+  "title": "Professional Testimonials Schema (V3.0.0)",
+  "description": "Skema terstruktur untuk testimoni profesional terverifikasi di masa mendatang. Jangan menambahkan entri fiktif.",
+  "type": "object",
+  "required": ["version", "enabled", "items"],
+  "properties": {
+    "version": { "type": "string", "const": "3.0.0" },
+    "enabled": { "type": "boolean", "default": false },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "authorName",
+          "role",
+          "organization",
+          "relationship",
+          "quote",
+          "verified",
+          "consentGiven",
+          "datePublished"
+        ],
+        "properties": {
+          "id": { "type": "string" },
+          "authorName": { "type": "string" },
+          "role": { "type": "string" },
+          "organization": { "type": "string" },
+          "relationship": {
+            "type": "string",
+            "enum": ["supervisor", "colleague", "client", "mentor", "academic"]
+          },
+          "quote": {
+            "type": "object",
+            "required": ["id", "en"],
+            "properties": {
+              "id": { "type": "string" },
+              "en": { "type": "string" }
+            }
+          },
+          "verified": { "type": "boolean" },
+          "consentGiven": { "type": "boolean" },
+          "linkedinUrl": { "type": "string", "format": "uri" },
+          "datePublished": { "type": "string", "format": "date" }
+        }
+      }
+    }
+  },
+  "x-initial-state": {
+    "version": "3.0.0",
+    "enabled": false,
+    "items": []
+  }
+}

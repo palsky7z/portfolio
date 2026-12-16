@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ofaldigital.tech/data/v3/certificate-verification.schema.json",
+  "title": "Certificate Verification Schema (V3.0.0)",
+  "description": "Skema verifikasi keaslian sertifikat dan kredensial resmi berbasis tautan verifikasi penerbit atau hash SHA-256 dokumen.",
+  "type": "object",
+  "required": ["version", "records"],
+  "properties": {
+    "version": { "type": "string", "const": "3.0.0" },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["certificateId", "issuer", "credentialCode", "verificationMethod", "status"],
+        "properties": {
+          "certificateId": { "type": "string" },
+          "issuer": { "type": "string" },
+          "credentialCode": { "type": "string" },
+          "verificationUrl": { "type": "string", "format": "uri" },
+          "sha256Digest": { "type": "string", "pattern": "^[a-fA-F0-9]{64}$" },
+          "issuedDate": { "type": "string", "format": "date" },
+          "expiryDate": { "type": ["string", "null"], "format": "date" },
+          "verificationMethod": {
+            "type": "string",
+            "enum": ["issuer_url", "badge_registry", "document_hash", "manual_review"]
+          },
+          "status": { "type": "string", "enum": ["verified", "pending_link", "archived"] }
+        }
+      }
+    }
+  }
+}

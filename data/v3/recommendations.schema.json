@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ofaldigital.tech/data/v3/recommendations.schema.json",
+  "title": "Professional Recommendations Schema (V3.0.0)",
+  "description": "Skema surat atau kutipan rekomendasi profesional terverifikasi dari atasan, mentor magang, atau pembimbing akademik.",
+  "type": "object",
+  "required": ["version", "enabled", "recommendations"],
+  "properties": {
+    "version": { "type": "string", "const": "3.0.0" },
+    "enabled": { "type": "boolean", "default": false },
+    "recommendations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "recommenderName",
+          "recommenderTitle",
+          "institution",
+          "context",
+          "summary",
+          "documentPath",
+          "verified"
+        ],
+        "properties": {
+          "id": { "type": "string" },
+          "recommenderName": { "type": "string" },
+          "recommenderTitle": { "type": "string" },
+          "institution": { "type": "string" },
+          "context": { "type": "string" },
+          "summary": {
+            "type": "object",
+            "required": ["id", "en"],
+            "properties": { "id": { "type": "string" }, "en": { "type": "string" } }
+          },
+          "documentPath": { "type": ["string", "null"] },
+          "verified": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

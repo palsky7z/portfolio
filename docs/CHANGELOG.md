@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.0.0] - 2026-12-16 (Phase 7 — Future Professional Development Architecture)
+
+### Added
+
+- Menyiapkan folder skema & konfigurasi masa depan `/data/v3/` (`testimonials.schema.json`, `certificate-verification.schema.json`, `learning-journey.schema.json`, `insights.schema.json`, `career-views.json`, `recommendations.schema.json`, `cv-profiles.schema.json`) menggunakan JSON Schema Draft 2020-12 tanpa menerbitkan data fiktif.
+- Menambahkan modul kontrak ekstensi `js/v3-architecture.js` (`V3_CAPABILITY_MANIFEST`, `loadCareerViewsConfig`, `exportPortfolioPrintView`, `registerV3Adapter`, `getV3ArchitectureStatus`) dengan adapter CMS dan AI tetap nonaktif secara default (`enabled: false`).
+- Menambahkan dokumentasi `docs/V3_ROADMAP_ARCHITECTURE.md` serta memperbarui `docs/ARCHITECTURE.md` dan versi paket menjadi `3.0.0`.
+
 ## [2.6.0] - 2026-12-16 (Phase 6 — SEO, Analytics & Accessibility)
 
 ### Added

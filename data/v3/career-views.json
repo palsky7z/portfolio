@@ -1,0 +1,69 @@
+{
+  "version": "3.0.0",
+  "status": "architecture-ready",
+  "defaultView": "general",
+  "views": [
+    {
+      "id": "cpns-gov",
+      "label": {
+        "id": "Instansi Pemerintah / CPNS",
+        "en": "Government / Civil Service"
+      },
+      "recommendedMode": "recruiter",
+      "sectionOrder": [
+        "hero",
+        "about",
+        "experience",
+        "education",
+        "skills",
+        "portfolio",
+        "contact"
+      ],
+      "featuredCategories": [
+        "Administration",
+        "Asset Management",
+        "Microsoft Excel",
+        "Data Analysis"
+      ],
+      "cvProfileId": "cv-public-admin"
+    },
+    {
+      "id": "bumn",
+      "label": {
+        "id": "BUMN & Korporasi",
+        "en": "State-Owned & Corporate"
+      },
+      "recommendedMode": "recruiter",
+      "sectionOrder": [
+        "hero",
+        "highlights",
+        "experience",
+        "portfolio",
+        "skills",
+        "education",
+        "contact"
+      ],
+      "featuredCategories": ["Administration", "Data Analysis", "Microsoft Excel", "Automation"],
+      "cvProfileId": "cv-digital-operations"
+    },
+    {
+      "id": "remote",
+      "label": {
+        "id": "Remote Operations & Digital",
+        "en": "Remote Digital Operations"
+      },
+      "recommendedMode": "creative",
+      "sectionOrder": [
+        "hero",
+        "portfolio",
+        "skills",
+        "experience",
+        "about",
+        "education",
+        "contact"
+      ],
+      "featuredCategories": ["Automation", "Web Development", "E-Commerce", "Graphic Design"],
+      "cvProfileId": "cv-remote-ops"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
-# Arsitektur Portofolio Ofal (V2.1.0)
+# Arsitektur Portofolio Ofal (V3.0.0)
 
-Dokumen ini menjelaskan struktur modular hasil refactoring Fase 1 (`v2.1.0`) untuk situs portofolio **Naufal Giovedi Ronswid, S.AP** (`https://ofaldigital.tech/`).
+Dokumen ini menjelaskan struktur modular lengkap hingga Fase 7 (`v3.0.0`) untuk situs portofolio **Naufal Giovedi Ronswid, S.AP** (`https://ofaldigital.tech/`).
 
 ## Struktur Direktori
 
@@ -8,42 +8,55 @@ Dokumen ini menjelaskan struktur modular hasil refactoring Fase 1 (`v2.1.0`) unt
 /
 ├── index.html                 # Entry point semantik HTML5 (konten utama tersedia di HTML untuk SEO)
 ├── vercel.json                # Konfigurasi hosting Vercel & rewrite URL aset legacy
-├── package.json               # Metadata proyek (v2.1.0) & script validasi/formatting
+├── package.json               # Metadata proyek (v3.0.0) & script build/validasi/formatting
 ├── robots.txt                 # Direktif crawler mesin pencari
 ├── sitemap.xml                # Peta situs resmi
+├── src/
+│   ├── tailwind.css           # Entry sumber Tailwind CSS
+│   ├── bundle.css             # Bundle CSS terstruktur
+│   └── icons.js               # Subset ikon Lucide yang dipakai
 ├── css/
 │   ├── main.css               # Design token CSS, easing, glow beam, dan styling #bg-canvas
 │   ├── animations.css         # Keyframe ripple, gradientFlow, dan cursorBlink
-│   └── responsive.css         # Aturan viewport overflow-x dan stylesheet cetak (@media print)
+│   ├── responsive.css         # Aturan viewport overflow-x dan stylesheet cetak (@media print)
+│   ├── themes.css             # Token tema Light/Dark, Recruiter Mode, dan Reduced Motion
+│   ├── tailwind.css           # Output Tailwind CSS terkompilasi
+│   └── app.min.css            # Bundle CSS produksi terkompilasi & ter-minify
 ├── js/
-│   ├── tailwind-config.js     # Konfigurasi runtime Tailwind CSS (akan dikompilasi di Fase 2)
 │   ├── main.js                # Entry point ES module, inisialisasi modul, dan delegasi aksi UI
+│   ├── lucide-icons.js        # Bundle ikon Lucide teroptimasi
 │   ├── particles.js           # Engine animasi latar belakang partikel emerald 2D Canvas
 │   ├── animations.js          # Toast manager, ripple effect, counter observer, typewriter, trace
-│   ├── navigation.js          # Menu mobile, smooth scroll, modal, Command Palette, kalkulator
-│   ├── portfolio.js           # Manajemen tab portofolio (localStorage) & modal Case Study
+│   ├── navigation.js          # Menu mobile, smooth scroll, modal, Command Palette, QR, kalkulator
+│   ├── skills.js              # Peta kompetensi terstruktur & relasi proyek berbasis /data/skills.json
+│   ├── portfolio.js           # Galeri proyek interaktif, filter kategori, pencarian & Case Study modal
+│   ├── preferences.js         # Mode Pengalaman (Creative/Recruiter), Tema, & Reduced Motion
+│   ├── analytics.js           # Adaptor analitik lokal sadar-privasi (tanpa cookie/PII/eksternal)
+│   ├── v3-architecture.js     # Registri ekstensi & kontrak adapter V3.0.0 (career views, PDF, CMS/AI opt-in)
 │   └── translation.js         # Mesin alih bahasa ID/EN berbasis /locales/*.json
 ├── data/
 │   ├── profile.json           # Data profil utama, kontak, tautan sosial, dan metrik highlight
 │   ├── experience.json        # Riwayat pengalaman profesional dan organisasi (ID/EN)
 │   ├── education.json         # Data pendidikan formal Universitas Andalas
-│   ├── skills.json            # Daftar 12 ekosistem alat produktivitas & digital
-│   ├── projects.json          # Data proyek & studi kasus lengkap (ID/EN)
+│   ├── skills.json            # Matriks kompetensi inti, pendukung, tambahan & ekosistem alat
+│   ├── projects.json          # Data proyek selesai, studi kasus 11-bidang, & skema proyek mendatang
 │   ├── certificates.json      # Daftar sertifikat kompetensi dan pelatihan
-│   └── achievements.json      # Daftar pencapaian akademik dan kompetisi
+│   ├── achievements.json      # Daftar pencapaian akademik dan kompetisi
+│   └── v3/                    # Skema & konfigurasi masa depan (V3.0.0)
 ├── locales/
 │   ├── id.json                # Kamus terjemahan Bahasa Indonesia & frasa typewriter
 │   └── en.json                # Kamus terjemahan Bahasa Inggris & frasa typewriter
 ├── asset/
-│   ├── profile/               # Foto profil dan gambar og-preview.png
+│   ├── profile/               # Foto profil, og-preview.png, dan portfolio-qr.svg
 │   ├── logos/                 # Logo instansi, organisasi, dan ikon perangkat kerja
-│   ├── projects/              # Gambar pratinjau proyek (Ronswid Shop & Giovedi Store)
+│   ├── projects/              # Gambar pratinjau proyek (WebP/AVIF teroptimasi)
 │   ├── certificates/          # Folder khusus aset sertifikat
 │   └── documents/             # Dokumen CV PDF (CV_Naufal_Giovedi_Ronswid.pdf)
 └── docs/
-    ├── ARCHITECTURE.md        # Dokumentasi arsitektur modular V2.1.0
-    ├── CONTENT_UPDATE_GUIDE.md# Panduan pembaruan konten dan aset portofolio
-    └── CHANGELOG.md           # Catatan perubahan versi
+    ├── ARCHITECTURE.md            # Dokumentasi arsitektur modular V3.0.0
+    ├── V3_ROADMAP_ARCHITECTURE.md # Rancangan skalabilitas fitur masa depan V3.0.0
+    ├── CONTENT_UPDATE_GUIDE.md    # Panduan pembaruan konten dan aset portofolio
+    └── CHANGELOG.md               # Catatan perubahan versi
 ```
 
 ## Prinsip Fase 1 (V2.1.0)

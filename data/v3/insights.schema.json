@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ofaldigital.tech/data/v3/insights.schema.json",
+  "title": "Blog & Professional Insights Schema (V3.0.0)",
+  "description": "Skema artikel dan catatan profesional statis (Markdown/JSON) untuk topik administrasi publik, tata kelola arsip, dan efisiensi digital.",
+  "type": "object",
+  "required": ["version", "enabled", "posts"],
+  "properties": {
+    "version": { "type": "string", "const": "3.0.0" },
+    "enabled": { "type": "boolean", "default": false },
+    "posts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["slug", "category", "publishedAt", "readingTimeMinutes", "locales", "status"],
+        "properties": {
+          "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "category": {
+            "type": "string",
+            "enum": [
+              "public-administration",
+              "digital-operations",
+              "asset-governance",
+              "productivity-tools"
+            ]
+          },
+          "publishedAt": { "type": "string", "format": "date" },
+          "updatedAt": { "type": "string", "format": "date" },
+          "readingTimeMinutes": { "type": "integer", "minimum": 1 },
+          "tags": { "type": "array", "items": { "type": "string" } },
+          "status": { "type": "string", "enum": ["draft", "published", "archived"] },
+          "locales": {
+            "type": "object",
+            "required": ["id", "en"],
+            "properties": {
+              "id": {
+                "type": "object",
+                "required": ["title", "excerpt", "contentPath"],
+                "properties": {
+                  "title": { "type": "string" },
+                  "excerpt": { "type": "string" },
+                  "contentPath": { "type": "string" }
+                }
+              },
+              "en": {
+                "type": "object",
+                "required": ["title", "excerpt", "contentPath"],
+                "properties": {
+                  "title": { "type": "string" },
+                  "excerpt": { "type": "string" },
+                  "contentPath": { "type": "string" }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

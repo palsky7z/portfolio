@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ofaldigital.tech/data/v3/cv-profiles.schema.json",
+  "title": "Career-Specific CV Versions Schema (V3.0.0)",
+  "description": "Skema registri versi CV sesuai jalur karier (Administrasi Publik/CPNS, BUMN & Operasional Bisnis, dan Remote Digital Operations).",
+  "type": "object",
+  "required": ["version", "profiles"],
+  "properties": {
+    "version": { "type": "string", "const": "3.0.0" },
+    "profiles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "targetSector", "language", "filePath", "lastReviewed", "isDefault"],
+        "properties": {
+          "id": { "type": "string" },
+          "targetSector": {
+            "type": "string",
+            "enum": ["cpns-government", "bumn-corporate", "remote-digital-operations", "general"]
+          },
+          "language": { "type": "string", "enum": ["id", "en", "bilingual"] },
+          "filePath": { "type": "string" },
+          "lastReviewed": { "type": "string", "format": "date" },
+          "isDefault": { "type": "boolean" }
+        }
+      }
+    }
+  },
+  "x-registered-default": {
+    "id": "cv-general-default",
+    "targetSector": "general",
+    "language": "bilingual",
+    "filePath": "asset/documents/CV_Naufal_Giovedi_Ronswid.pdf",
+    "lastReviewed": "2026-12-16",
+    "isDefault": true
+  }
+}
