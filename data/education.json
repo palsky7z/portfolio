@@ -2,12 +2,18 @@
   {
     "id": "unand-sap",
     "institution": "Universitas Andalas",
-    "faculty": "FISIP Universitas Andalas",
+    "faculty": {
+      "id": "Fakultas Ilmu Sosial dan Ilmu Politik (FISIP)",
+      "en": "Faculty of Social and Political Sciences (FISIP)"
+    },
     "degree": {
       "id": "Sarjana Administrasi Publik (S.AP)",
       "en": "Bachelor of Public Administration (S.AP)"
     },
-    "graduationDate": "Juli 2026",
+    "graduationDate": {
+      "id": "Juli 2026",
+      "en": "July 2026"
+    },
     "gpa": "3.78",
     "gpaScale": "4.00",
     "honors": "Cum Laude",
@@ -17,6 +23,12 @@
         "id": "Evaluasi kualitas pelayanan publik dan kepuasan masyarakat",
         "en": "Evaluation of public service quality and citizen satisfaction"
       }
-    }
+    },
+    "academicAchievements": [
+      {
+        "id": "Juara 2 Kompetisi Mengetik Cepat Kategori Mahasiswa (117 WPM, akurasi 98% — Juli 2026)",
+        "en": "2nd Place University Speed Typing Competition (117 WPM, 98% accuracy — July 2026)"
+      }
+    ]
   }
 ]

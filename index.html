@@ -124,14 +124,14 @@
                 ofaldigital
                 <span class="text-emerald-400">.tech</span>
               </span>
-              <span class="text-[11px] text-slate-400 hidden xl:block whitespace-nowrap">
+              <span class="text-[11px] text-slate-400 hidden 2xl:block whitespace-nowrap">
                 Naufal Giovedi Ronswid, S.AP
               </span>
             </div>
           </a>
 
           <!-- Desktop Menu -->
-          <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-300">
+          <nav class="hidden lg:flex items-center gap-5 text-sm font-medium text-slate-300">
             <a
               href="#tentang"
               data-i18n="nav_profile"
@@ -152,6 +152,13 @@
               class="hover:text-emerald-400 transition-colors whitespace-nowrap"
             >
               Keahlian
+            </a>
+            <a
+              href="#pendidikan"
+              data-i18n="nav_education"
+              class="hover:text-emerald-400 transition-colors whitespace-nowrap"
+            >
+              Pendidikan
             </a>
             <a
               href="#portofolio"
@@ -283,6 +290,13 @@
           Keahlian
         </a>
         <a
+          href="#pendidikan"
+          data-i18n="nav_education"
+          class="mobile-nav-link block px-3 py-2.5 rounded-xl text-slate-300 hover:bg-slate-800 hover:text-emerald-400 text-sm font-medium"
+        >
+          Pendidikan
+        </a>
+        <a
           href="#portofolio"
           class="mobile-nav-link block px-3 py-2.5 rounded-xl text-slate-300 hover:bg-slate-800 hover:text-emerald-400 text-sm font-medium"
           data-i18n="nav_portfolio"
@@ -310,7 +324,7 @@
     <main class="relative z-10">
       <!-- 1. HERO SECTION: Unified Executive & Strategic Operations Showcase -->
       <section
-        id="tentang"
+        id="hero"
         class="relative overflow-hidden pt-8 pb-12 sm:pt-20 sm:pb-24 border-b border-slate-800/60 bg-transparent"
       >
         <!-- Subtle Background Glow (Emerald Theme Consistent) -->
@@ -350,6 +364,13 @@
                   class="text-[28px] sm:text-5xl lg:text-[50px] font-extrabold text-white tracking-tight leading-[1.15] break-words"
                 >Naufal Giovedi Ronswid<span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-300 animate-gradient-flow">, S.AP.</span></h1>
 
+                <p
+                  data-i18n="hero_headline"
+                  class="text-base sm:text-xl font-semibold text-emerald-400 tracking-tight"
+                >
+                  Public Administration &amp; Digital Operations
+                </p>
+
                 <!-- Dynamic Kinetic Typewriter Role Stream -->
                 <div class="pt-1">
                   <div
@@ -365,36 +386,49 @@
                 </div>
               </div>
 
-              <!-- Clean Narrative Paragraph -->
-              <!-- prettier-ignore -->
+              <!-- Concise Narrative Paragraph -->
               <p
-                data-i18n-html="hero_desc"
+                data-i18n="hero_desc"
                 class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl"
-              >Lulusan <strong class="text-white">Ilmu Administrasi Publik Universitas Andalas</strong> yang saat ini berkontribusi sebagai <strong class="text-white">Penatausaha Barang Milik Negara (BMN)</strong> melalui program <strong class="text-white">MagangHub di Mahkamah Konstitusi RI</strong>. Berpengalaman dalam administrasi operasional di <strong class="text-white">PT Agro Muko Tanah Rekah Estate</strong> serta tersertifikasi <strong class="text-white">Microsoft 365</strong>. Menguasai tata kelola administrasi publik, manajemen aset negara, kearsipan, penyusunan SOP, operasional bisnis, hingga otomasi alur kerja berbasis AI untuk menciptakan sistem kerja yang presisi, adaptif, dan akuntabel.</p>
+              >
+                Lulusan Cum Laude Ilmu Administrasi Publik Universitas Andalas (IPK 3.78/4.00)
+                dengan pengalaman penatausahaan aset negara (BMN) di Mahkamah Konstitusi RI dan
+                administrasi korporat. Menghubungkan ketertiban tata kelola administrasi publik
+                dengan efisiensi operasional digital untuk instansi pemerintah, BUMN, korporat, dan
+                tim remote.
+              </p>
 
-              <!-- Primary & Secondary CTAs with Spring Physics -->
+              <!-- 3 Primary Actions -->
               <div class="flex flex-wrap items-center gap-3 pt-1">
-                <a
-                  href="https://wa.me/6281374441960?text=Halo%20Naufal,%20saya%20melihat%20portofolio%20Anda%20di%20ofaldigital.tech%20dan%20tertarik%20untuk%20berdiskusi."
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <button
+                  type="button"
+                  data-action="open-resume"
                   class="ripple-btn relative overflow-hidden inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition-all shadow-lg shadow-emerald-500/20 hover:shadow-emerald-500/35 hover:-translate-y-0.5 active:scale-95"
+                >
+                  <i data-lucide="file-text" class="w-4 h-4"></i>
+                  <span data-i18n="cta_cv">Unduh CV</span>
+                </button>
+
+                <a
+                  href="#portofolio"
+                  class="ripple-btn relative overflow-hidden inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-slate-600 text-slate-100 font-semibold text-sm transition-all hover:-translate-y-0.5 active:scale-95"
+                >
+                  <i data-lucide="briefcase" class="w-4 h-4 text-emerald-400"></i>
+                  <span data-i18n="cta_portfolio">Lihat Portofolio</span>
+                </a>
+
+                <a
+                  href="#kontak"
+                  class="ripple-btn relative overflow-hidden inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 font-semibold text-sm transition-all hover:-translate-y-0.5 active:scale-95"
                 >
                   <i data-lucide="message-circle" class="w-4 h-4"></i>
                   <span data-i18n="cta_wa">Hubungi Saya</span>
                 </a>
-
-                <button
-                  data-action="open-resume"
-                  class="ripple-btn relative overflow-hidden inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-slate-600 text-slate-100 font-semibold text-sm transition-all hover:-translate-y-0.5 active:scale-95"
-                >
-                  <i data-lucide="file-text" class="w-4 h-4 text-emerald-400"></i>
-                  <span data-i18n="cta_cv">Lihat &amp; Unduh CV</span>
-                </button>
               </div>
 
-              <!-- Key Metrics Strip: Clean 2-Card Layout with Odometer Counters -->
+              <!-- Key Metrics Strip: Clean 2-Card Layout -->
               <div
+                id="hero-metrics"
                 class="grid grid-cols-2 gap-4 sm:gap-6 pt-6 border-t border-slate-800/80 max-w-lg"
               >
                 <div
@@ -491,7 +525,7 @@
                       data-i18n="photo_roles"
                       class="text-xs font-semibold text-emerald-400 tracking-wider"
                     >
-                      Administrasi &bull; Bisnis &bull; Teknologi
+                      Public Administration &bull; Digital Operations
                     </p>
 
                     <!-- Social Media Links: 100% Crisp Visible Vector SVGs -->
@@ -591,7 +625,124 @@
         </div>
       </section>
 
-      <!-- 2. QUANTIFIED EXPERIENCE & LEADERSHIP TIMELINE -->
+      <!-- 2. DEDICATED ABOUT ME SECTION -->
+      <section
+        id="tentang"
+        class="py-16 sm:py-24 border-b border-slate-800/60 bg-transparent relative overflow-hidden"
+      >
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+            <div class="lg:col-span-7 space-y-5">
+              <div>
+                <span
+                  data-i18n="about_eyebrow"
+                  class="text-emerald-400 font-semibold text-xs sm:text-sm uppercase tracking-wider"
+                >
+                  Profil &amp; Posisi Profesional
+                </span>
+                <h2
+                  data-i18n="about_title"
+                  class="text-2xl sm:text-4xl font-extrabold text-white mt-1.5"
+                >
+                  Tentang Saya
+                </h2>
+              </div>
+
+              <p data-i18n="about_p1" class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                Saya Naufal Giovedi Ronswid, S.AP., lulusan Ilmu Administrasi Publik Fakultas Ilmu
+                Sosial dan Ilmu Politik Universitas Andalas (IPK 3.78/4.00, predikat Cum Laude).
+                Saat ini saya berkontribusi sebagai Penatausaha Barang Milik Negara (BMN) melalui
+                program pemagangan nasional MagangHub Kemnaker RI di Mahkamah Konstitusi RI.
+              </p>
+
+              <p data-i18n="about_p2" class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                Sebelumnya, saya berpengalaman sebagai Staf Tata Usaha di PT Agro Muko Tanah Rekah
+                Estate (mengelola 200+ dokumen operasional bulanan dan mempercepat rekapitulasi
+                Excel hingga 30%), tersertifikasi Microsoft 365 Fundamentals, serta aktif memimpin
+                organisasi dan mengelola unit bisnis digital. Kombinasi ketelitian administratif dan
+                penguasaan otomasi alur kerja AI menjadikan saya siap berkontribusi di instansi
+                pemerintah/CPNS, BUMN, perusahaan swasta, maupun kerja jarak jauh (remote).
+              </p>
+            </div>
+
+            <div class="lg:col-span-5 space-y-3.5">
+              <div class="p-4 sm:p-5 rounded-2xl bg-slate-900/80 border border-emerald-500/30">
+                <h3
+                  data-i18n="about_core_title"
+                  class="text-xs font-bold uppercase tracking-wider text-emerald-400 mb-2.5"
+                >
+                  Kompetensi Inti
+                </h3>
+                <div class="flex flex-wrap gap-1.5 text-xs text-slate-200">
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800">
+                    Public Administration
+                  </span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800">
+                    Administrative Operations
+                  </span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800">
+                    Asset Management (BMN)
+                  </span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800">
+                    Document Management
+                  </span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800">
+                    Data Management
+                  </span>
+                </div>
+              </div>
+
+              <div class="p-4 sm:p-5 rounded-2xl bg-slate-900/80 border border-slate-800">
+                <h3
+                  data-i18n="about_supp_title"
+                  class="text-xs font-bold uppercase tracking-wider text-teal-300 mb-2.5"
+                >
+                  Kompetensi Pendukung
+                </h3>
+                <div class="flex flex-wrap gap-1.5 text-xs text-slate-200">
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800">
+                    Microsoft Excel
+                  </span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800">
+                    Microsoft 365
+                  </span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800">
+                    Google Workspace
+                  </span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800">
+                    Business Operations
+                  </span>
+                </div>
+              </div>
+
+              <div class="p-4 sm:p-5 rounded-2xl bg-slate-900/80 border border-slate-800">
+                <h3
+                  data-i18n="about_add_title"
+                  class="text-xs font-bold uppercase tracking-wider text-slate-300 mb-2.5"
+                >
+                  Kompetensi Tambahan
+                </h3>
+                <div class="flex flex-wrap gap-1.5 text-xs text-slate-300">
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800">
+                    AI Workflow Automation
+                  </span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800">
+                    E-Commerce Operations
+                  </span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800">
+                    Web Development
+                  </span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800">
+                    Graphic Design
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. QUANTIFIED EXPERIENCE & LEADERSHIP TIMELINE -->
       <section
         id="pengalaman"
         class="py-16 sm:py-24 border-b border-slate-800/60 bg-transparent relative overflow-hidden"
@@ -612,351 +763,401 @@
               Pengalaman Administrasi & Kepemimpinan
             </h2>
             <p data-i18n="exp_sub" class="text-slate-400 text-sm sm:text-base mt-2 max-w-2xl">
-              Rekam jejak kontribusi dalam pengelolaan administrasi, koordinasi lintas fungsi, serta
-              eksekusi program tingkat regional dan nasional.
+              Kontribusi terverifikasi dalam tata kelola aset negara, administrasi perkantoran
+              korporat, pengabdian masyarakat, dan kepemimpinan organisasi.
             </p>
           </div>
 
-          <div
-            class="space-y-6 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-emerald-500/60 before:via-slate-800 before:to-transparent"
-          >
-            <!-- Item 0: Mahkamah Konstitusi RI (MagangHub - Current) -->
-            <div
-              class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group"
-            >
-              <div
-                class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-slate-950 bg-emerald-500 text-slate-950 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10"
+          <!-- Group 1: Professional Experience -->
+          <div class="mb-12">
+            <div class="flex items-center gap-2.5 mb-6">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+              <h3
+                data-i18n="exp_prof_title"
+                class="text-base sm:text-lg font-bold uppercase tracking-wider text-emerald-300"
               >
-                <i data-lucide="landmark" class="w-4 h-4"></i>
-              </div>
-              <div
-                class="w-[calc(100%-3.5rem)] md:w-[calc(50%-2.5rem)] bg-slate-900 border border-emerald-500/35 hover:border-emerald-500/60 p-5 sm:p-6 rounded-3xl shadow-lg transition-all"
-              >
-                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-                  <span
-                    data-i18n="exp0_badge"
-                    class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 text-xs font-semibold border border-emerald-500/30"
-                  >
-                    Sedang Berlangsung • MagangHub Kemnaker RI
-                  </span>
-                  <span data-i18n="exp0_org" class="text-xs text-slate-400 font-medium">
-                    Mahkamah Konstitusi RI
-                  </span>
-                </div>
-                <div class="flex items-center gap-3.5 mt-1">
-                  <div
-                    class="w-11 h-11 rounded-xl bg-white/95 p-1.5 border border-emerald-500/40 shadow-md shrink-0 flex items-center justify-center"
-                  >
-                    <img
-                      src="asset/logos/logo-mkri-sm.webp"
-                      alt="Logo Mahkamah Konstitusi RI"
-                      width="160"
-                      height="160"
-                      class="w-full h-full object-contain"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </div>
-                  <div class="min-w-0">
-                    <h3 data-i18n="exp0_role" class="text-lg font-bold text-white leading-snug">
-                      Penatausaha Barang Milik Negara (BMN)
-                    </h3>
-                    <p data-i18n="exp0_loc" class="text-xs text-emerald-300/90 font-medium mt-0.5">
-                      Program Pemagangan Nasional Kemnaker RI — Tata Kelola Aset &amp; Inventaris
-                      Negara
-                    </p>
-                  </div>
-                </div>
-                <ul class="mt-3.5 space-y-2 text-xs sm:text-sm text-slate-300">
-                  <li class="flex items-start gap-2">
-                    <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                    <span data-i18n-html="exp0_b1">
-                      Melaksanakan penatausahaan, pencatatan, dan verifikasi data
-                      <strong>Barang Milik Negara (BMN)</strong>
-                      sesuai regulasi tata kelola aset instansi pemerintahan.
-                    </span>
-                  </li>
-                  <li class="flex items-start gap-2">
-                    <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                    <span data-i18n-html="exp0_b2">
-                      Mendukung inventarisasi aset, pelabelan, serta penyusunan laporan mutasi dan
-                      dokumentasi administratif BMN secara
-                      <strong>tertib, akurat, dan akuntabel.</strong>
-                    </span>
-                  </li>
-                </ul>
-              </div>
+                Pengalaman Profesional
+              </h3>
             </div>
 
-            <!-- Item 1: PT Agro Muko -->
             <div
-              class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group"
+              class="space-y-6 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-emerald-500/60 before:via-slate-800 before:to-transparent"
             >
+              <!-- Item 0: Mahkamah Konstitusi RI (MagangHub - Current) -->
               <div
-                class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-slate-950 bg-slate-800 group-hover:bg-emerald-500 text-emerald-400 group-hover:text-slate-950 transition-colors shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10"
+                class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group"
               >
-                <i data-lucide="building-2" class="w-4 h-4"></i>
+                <div
+                  class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-slate-950 bg-emerald-500 text-slate-950 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10"
+                >
+                  <i data-lucide="landmark" class="w-4 h-4"></i>
+                </div>
+                <div
+                  class="w-[calc(100%-3.5rem)] md:w-[calc(50%-2.5rem)] bg-slate-900 border border-emerald-500/35 hover:border-emerald-500/60 p-4 sm:p-6 rounded-3xl shadow-lg transition-all min-w-0"
+                >
+                  <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                    <span
+                      data-i18n="exp0_badge"
+                      class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 text-xs font-semibold border border-emerald-500/30"
+                    >
+                      Sedang Berlangsung
+                    </span>
+                    <span data-i18n="exp0_type" class="text-xs text-slate-400 font-medium">
+                      Magang Nasional • MagangHub Kemnaker RI
+                    </span>
+                  </div>
+                  <div class="flex items-center gap-3.5 mt-1">
+                    <div
+                      class="w-11 h-11 rounded-xl bg-white/95 p-1.5 border border-emerald-500/40 shadow-md shrink-0 flex items-center justify-center"
+                    >
+                      <img
+                        src="asset/logos/logo-mkri-sm.webp"
+                        alt="Logo Mahkamah Konstitusi RI"
+                        width="160"
+                        height="160"
+                        class="w-full h-full object-contain"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </div>
+                    <div class="min-w-0">
+                      <h4 data-i18n="exp0_role" class="text-lg font-bold text-white leading-snug">
+                        Penatausaha Barang Milik Negara (BMN)
+                      </h4>
+                      <p data-i18n="exp0_org" class="text-xs text-emerald-300 font-semibold mt-0.5">
+                        Mahkamah Konstitusi RI
+                      </p>
+                      <p data-i18n="exp0_loc" class="text-[11px] text-slate-400 mt-0.5">
+                        Tata Kelola Aset &amp; Inventaris Negara
+                      </p>
+                    </div>
+                  </div>
+                  <ul class="mt-3.5 space-y-2 text-xs sm:text-sm text-slate-300">
+                    <li class="flex items-start gap-2">
+                      <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
+                      <span data-i18n="exp0_b1">
+                        Melaksanakan penatausahaan, pencatatan, dan verifikasi data Barang Milik
+                        Negara (BMN) sesuai regulasi tata kelola aset instansi pemerintahan.
+                      </span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
+                      <span data-i18n="exp0_b2">
+                        Mendukung inventarisasi aset, pelabelan, serta penyusunan laporan mutasi dan
+                        dokumentasi administratif BMN secara tertib, akurat, dan akuntabel.
+                      </span>
+                    </li>
+                  </ul>
+                </div>
               </div>
+
+              <!-- Item 1: PT Agro Muko -->
               <div
-                class="w-[calc(100%-3.5rem)] md:w-[calc(50%-2.5rem)] bg-slate-900 border border-slate-800 hover:border-emerald-500/40 p-5 sm:p-6 rounded-3xl shadow-lg transition-all"
+                class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group"
               >
-                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-                  <span
-                    data-i18n="exp1_badge"
-                    class="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-semibold"
-                  >
-                    Magang Korporat
-                  </span>
-                  <span class="text-xs text-slate-400 font-medium">PT Agro Muko (SIPEF Group)</span>
+                <div
+                  class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-slate-950 bg-slate-800 group-hover:bg-emerald-500 text-emerald-400 group-hover:text-slate-950 transition-colors shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10"
+                >
+                  <i data-lucide="building-2" class="w-4 h-4"></i>
                 </div>
-                <div class="flex items-center gap-3.5 mt-1">
-                  <div
-                    class="w-11 h-11 rounded-xl bg-white/95 p-1.5 border border-slate-700/60 shadow-md shrink-0 flex items-center justify-center"
-                  >
-                    <img
-                      src="asset/logos/logo-agromuko-sm.webp"
-                      alt="Logo PT Agro Muko"
-                      width="160"
-                      height="160"
-                      class="w-full h-full object-contain"
-                      loading="lazy"
-                      decoding="async"
-                    />
+                <div
+                  class="w-[calc(100%-3.5rem)] md:w-[calc(50%-2.5rem)] bg-slate-900 border border-slate-800 hover:border-emerald-500/40 p-4 sm:p-6 rounded-3xl shadow-lg transition-all min-w-0"
+                >
+                  <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                    <span
+                      data-i18n="exp1_type"
+                      class="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-semibold"
+                    >
+                      Magang Korporat
+                    </span>
+                    <span data-i18n="exp1_badge" class="text-xs text-slate-400 font-medium">
+                      Divisi Administrasi Perkebunan
+                    </span>
                   </div>
-                  <div class="min-w-0">
-                    <h3 data-i18n="exp1_role" class="text-lg font-bold text-white leading-snug">
-                      Staf Tata Usaha / Administrasi Perkantoran
-                    </h3>
-                    <p data-i18n="exp1_loc" class="text-xs text-emerald-300/90 font-medium mt-0.5">
-                      Tanah Rekah Estate — Divisi Administrasi Perkebunan
-                    </p>
+                  <div class="flex items-center gap-3.5 mt-1">
+                    <div
+                      class="w-11 h-11 rounded-xl bg-white/95 p-1.5 border border-slate-700/60 shadow-md shrink-0 flex items-center justify-center"
+                    >
+                      <img
+                        src="asset/logos/logo-agromuko-sm.webp"
+                        alt="Logo PT Agro Muko"
+                        width="160"
+                        height="160"
+                        class="w-full h-full object-contain"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </div>
+                    <div class="min-w-0">
+                      <h4 data-i18n="exp1_role" class="text-lg font-bold text-white leading-snug">
+                        Staf Tata Usaha / Administrasi Perkantoran
+                      </h4>
+                      <p class="text-xs text-emerald-300 font-semibold mt-0.5">
+                        PT Agro Muko (SIPEF Group)
+                      </p>
+                      <p data-i18n="exp1_loc" class="text-[11px] text-slate-400 mt-0.5">
+                        Tanah Rekah Estate — PT Agro Muko (SIPEF Group)
+                      </p>
+                    </div>
                   </div>
+                  <ul class="mt-3.5 space-y-2 text-xs sm:text-sm text-slate-300">
+                    <li class="flex items-start gap-2">
+                      <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
+                      <span data-i18n="exp1_b1">
+                        Mengelola pengarsipan fisik dan digital lebih dari 200+ dokumen operasional
+                        bulanan (absensi karyawan, laporan panen, dan logistik kebun) dengan akurasi
+                        tinggi.
+                      </span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
+                      <span data-i18n="exp1_b2">
+                        Mempercepat rekapitulasi laporan harian menggunakan formula terstruktur di
+                        Microsoft Excel, memangkas waktu pengecekan data hingga 30%.
+                      </span>
+                    </li>
+                  </ul>
                 </div>
-                <ul class="mt-3.5 space-y-2 text-xs sm:text-sm text-slate-300">
-                  <li class="flex items-start gap-2">
-                    <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                    <span data-i18n-html="exp1_b1">
-                      Mengelola pengarsipan fisik dan digital lebih dari
-                      <strong>200+ dokumen operasional bulanan</strong>
-                      (absensi karyawan, laporan panen, dan logistik kebun) dengan akurasi tinggi.
-                    </span>
-                  </li>
-                  <li class="flex items-start gap-2">
-                    <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                    <span data-i18n-html="exp1_b2">
-                      Mempercepat rekapitulasi laporan harian menggunakan formula terstruktur di
-                      Microsoft Excel, memangkas waktu pengecekan data hingga
-                      <strong>30%.</strong>
-                    </span>
-                  </li>
-                </ul>
               </div>
             </div>
+          </div>
 
-            <!-- Item 2: Sekretaris KKN Batu Banyak -->
-            <div
-              class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group"
-            >
-              <div
-                class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-slate-950 bg-slate-800 group-hover:bg-emerald-500 text-emerald-400 group-hover:text-slate-950 transition-colors shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10"
+          <!-- Group 2: Organizational & Leadership Experience -->
+          <div>
+            <div class="flex items-center gap-2.5 mb-6">
+              <span class="w-2.5 h-2.5 rounded-full bg-teal-400"></span>
+              <h3
+                data-i18n="exp_org_title"
+                class="text-base sm:text-lg font-bold uppercase tracking-wider text-teal-300"
               >
-                <i data-lucide="file-signature" class="w-4 h-4"></i>
-              </div>
-              <div
-                class="w-[calc(100%-3.5rem)] md:w-[calc(50%-2.5rem)] bg-slate-900 border border-slate-800 hover:border-emerald-500/40 p-5 sm:p-6 rounded-3xl shadow-lg transition-all"
-              >
-                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-                  <span
-                    data-i18n="exp2_badge"
-                    class="px-3 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-semibold"
-                  >
-                    Pengabdian Masyarakat (2025)
-                  </span>
-                  <span class="text-xs text-slate-400 font-medium">Universitas Andalas</span>
-                </div>
-                <div class="flex items-center gap-3.5 mt-1">
-                  <div
-                    class="w-11 h-11 rounded-xl bg-white/95 p-1.5 border border-slate-700/60 shadow-md shrink-0 flex items-center justify-center"
-                  >
-                    <img
-                      src="asset/logos/logo-unand-sm.webp"
-                      alt="Logo Universitas Andalas"
-                      width="131"
-                      height="160"
-                      class="w-full h-full object-contain"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </div>
-                  <div class="min-w-0">
-                    <h3 data-i18n="exp2_role" class="text-lg font-bold text-white leading-snug">
-                      Sekretaris KKN Nagari Batu Banyak
-                    </h3>
-                    <p class="text-xs text-emerald-300/90 font-medium mt-0.5">
-                      Kabupaten Solok, Sumatera Barat
-                    </p>
-                  </div>
-                </div>
-                <ul class="mt-3.5 space-y-2 text-xs sm:text-sm text-slate-300">
-                  <li class="flex items-start gap-2">
-                    <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                    <span data-i18n-html="exp2_b1">
-                      Menyusun
-                      <strong>
-                        45+ surat resmi, proposal program kerja, notulensi rapat, dan Laporan
-                        Pertanggungjawaban (LPJ)
-                      </strong>
-                      untuk 25+ anggota tim &amp; pemerintah nagari.
-                    </span>
-                  </li>
-                  <li class="flex items-start gap-2">
-                    <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                    <span data-i18n-html="exp2_b2">
-                      Membangun sistem pelacakan jadwal &amp; dokumentasi berbasis Google Workspace
-                      sehingga seluruh program kerja selesai
-                      <strong>100% tepat waktu.</strong>
-                    </span>
-                  </li>
-                </ul>
-              </div>
+                Pengalaman Organisasi &amp; Kepemimpinan
+              </h3>
             </div>
 
-            <!-- Item 3: Ketua Pelaksana POM FISIP Unand 2024 -->
             <div
-              class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group"
+              class="space-y-6 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-teal-500/50 before:via-slate-800 before:to-transparent"
             >
+              <!-- Item 2: Sekretaris KKN Batu Banyak -->
               <div
-                class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-slate-950 bg-slate-800 group-hover:bg-emerald-500 text-emerald-400 group-hover:text-slate-950 transition-colors shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10"
+                class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group"
               >
-                <i data-lucide="trophy" class="w-4 h-4"></i>
-              </div>
-              <div
-                class="w-[calc(100%-3.5rem)] md:w-[calc(50%-2.5rem)] bg-slate-900 border border-slate-800 hover:border-emerald-500/40 p-5 sm:p-6 rounded-3xl shadow-lg transition-all"
-              >
-                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-                  <span
-                    data-i18n="exp3_badge"
-                    class="px-3 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-semibold"
-                  >
-                    Kepemimpinan Acara (2024)
-                  </span>
-                  <span class="text-xs text-slate-400 font-medium">BEM KM FISIP Unand</span>
+                <div
+                  class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-slate-950 bg-slate-800 group-hover:bg-emerald-500 text-emerald-400 group-hover:text-slate-950 transition-colors shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10"
+                >
+                  <i data-lucide="file-signature" class="w-4 h-4"></i>
                 </div>
-                <div class="flex items-center gap-3.5 mt-1">
-                  <div
-                    class="w-11 h-11 rounded-xl bg-white/95 p-1.5 border border-slate-700/60 shadow-md shrink-0 flex items-center justify-center"
-                  >
-                    <img
-                      src="asset/logos/logo-unand-sm.webp"
-                      alt="Logo Universitas Andalas"
-                      width="131"
-                      height="160"
-                      class="w-full h-full object-contain"
-                      loading="lazy"
-                      decoding="async"
-                    />
+                <div
+                  class="w-[calc(100%-3.5rem)] md:w-[calc(50%-2.5rem)] bg-slate-900 border border-slate-800 hover:border-emerald-500/40 p-4 sm:p-6 rounded-3xl shadow-lg transition-all min-w-0"
+                >
+                  <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                    <span
+                      data-i18n="exp2_type"
+                      class="px-3 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-semibold"
+                    >
+                      Pengabdian Masyarakat
+                    </span>
+                    <span
+                      data-i18n="exp2_badge"
+                      class="text-xs text-emerald-400 font-mono font-semibold"
+                    >
+                      2025
+                    </span>
                   </div>
-                  <div class="min-w-0">
-                    <h3 data-i18n="exp3_role" class="text-lg font-bold text-white leading-snug">
-                      Ketua Pelaksana Pekan Olahraga Mahasiswa (POM)
-                    </h3>
-                    <p class="text-xs text-emerald-300/90 font-medium mt-0.5">
-                      Fakultas Ilmu Sosial dan Ilmu Politik, Unand
-                    </p>
+                  <div class="flex items-center gap-3.5 mt-1">
+                    <div
+                      class="w-11 h-11 rounded-xl bg-white/95 p-1.5 border border-slate-700/60 shadow-md shrink-0 flex items-center justify-center"
+                    >
+                      <img
+                        src="asset/logos/logo-unand-sm.webp"
+                        alt="Logo Universitas Andalas"
+                        width="131"
+                        height="160"
+                        class="w-full h-full object-contain"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </div>
+                    <div class="min-w-0">
+                      <h4 data-i18n="exp2_role" class="text-lg font-bold text-white leading-snug">
+                        Sekretaris KKN Nagari Batu Banyak
+                      </h4>
+                      <p class="text-xs text-emerald-300 font-semibold mt-0.5">
+                        Universitas Andalas
+                      </p>
+                      <p data-i18n="exp2_loc" class="text-[11px] text-slate-400 mt-0.5">
+                        Kabupaten Solok, Sumatera Barat
+                      </p>
+                    </div>
                   </div>
+                  <ul class="mt-3.5 space-y-2 text-xs sm:text-sm text-slate-300">
+                    <li class="flex items-start gap-2">
+                      <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
+                      <span data-i18n="exp2_b1">
+                        Menyusun 45+ surat resmi, proposal program kerja, notulensi rapat, dan
+                        Laporan Pertanggungjawaban (LPJ) untuk 25+ anggota tim &amp; pemerintah
+                        nagari.
+                      </span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
+                      <span data-i18n="exp2_b2">
+                        Membangun sistem pelacakan jadwal &amp; dokumentasi berbasis Google
+                        Workspace sehingga seluruh program kerja selesai 100% tepat waktu.
+                      </span>
+                    </li>
+                  </ul>
                 </div>
-                <ul class="mt-3.5 space-y-2 text-xs sm:text-sm text-slate-300">
-                  <li class="flex items-start gap-2">
-                    <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                    <span data-i18n-html="exp3_b1">
-                      Memimpin
-                      <strong>60+ panitia pelaksana</strong>
-                      dalam menyelenggarakan turnamen antar-jurusan yang diikuti oleh lebih dari
-                      <strong>300+ mahasiswa/atlet.</strong>
-                    </span>
-                  </li>
-                  <li class="flex items-start gap-2">
-                    <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                    <span data-i18n="exp3_b2">
-                      Mengelola alokasi anggaran, perizinan venue, dan mitigasi risiko jadwal
-                      pertandingan tanpa kendala operasional.
-                    </span>
-                  </li>
-                </ul>
               </div>
-            </div>
 
-            <!-- Item 4: Logistic Assistant IAPA & AIESEC -->
-            <div
-              class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group"
-            >
+              <!-- Item 3: Ketua Pelaksana POM FISIP Unand 2024 -->
               <div
-                class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-slate-950 bg-slate-800 group-hover:bg-emerald-500 text-emerald-400 group-hover:text-slate-950 transition-colors shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10"
+                class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group"
               >
-                <i data-lucide="globe" class="w-4 h-4"></i>
+                <div
+                  class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-slate-950 bg-slate-800 group-hover:bg-emerald-500 text-emerald-400 group-hover:text-slate-950 transition-colors shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10"
+                >
+                  <i data-lucide="trophy" class="w-4 h-4"></i>
+                </div>
+                <div
+                  class="w-[calc(100%-3.5rem)] md:w-[calc(50%-2.5rem)] bg-slate-900 border border-slate-800 hover:border-emerald-500/40 p-4 sm:p-6 rounded-3xl shadow-lg transition-all min-w-0"
+                >
+                  <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                    <span
+                      data-i18n="exp3_type"
+                      class="px-3 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-semibold"
+                    >
+                      Kepemimpinan Acara
+                    </span>
+                    <span
+                      data-i18n="exp3_badge"
+                      class="text-xs text-emerald-400 font-mono font-semibold"
+                    >
+                      2024
+                    </span>
+                  </div>
+                  <div class="flex items-center gap-3.5 mt-1">
+                    <div
+                      class="w-11 h-11 rounded-xl bg-white/95 p-1.5 border border-slate-700/60 shadow-md shrink-0 flex items-center justify-center"
+                    >
+                      <img
+                        src="asset/logos/logo-unand-sm.webp"
+                        alt="Logo Universitas Andalas"
+                        width="131"
+                        height="160"
+                        class="w-full h-full object-contain"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </div>
+                    <div class="min-w-0">
+                      <h4 data-i18n="exp3_role" class="text-lg font-bold text-white leading-snug">
+                        Ketua Pelaksana Pekan Olahraga Mahasiswa (POM)
+                      </h4>
+                      <p class="text-xs text-emerald-300 font-semibold mt-0.5">
+                        BEM KM FISIP Unand
+                      </p>
+                      <p data-i18n="exp3_loc" class="text-[11px] text-slate-400 mt-0.5">
+                        Fakultas Ilmu Sosial dan Ilmu Politik, Universitas Andalas
+                      </p>
+                    </div>
+                  </div>
+                  <ul class="mt-3.5 space-y-2 text-xs sm:text-sm text-slate-300">
+                    <li class="flex items-start gap-2">
+                      <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
+                      <span data-i18n="exp3_b1">
+                        Memimpin 60+ panitia pelaksana dalam menyelenggarakan turnamen antar-jurusan
+                        yang diikuti oleh lebih dari 300+ mahasiswa/atlet.
+                      </span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
+                      <span data-i18n="exp3_b2">
+                        Mengelola alokasi anggaran, perizinan venue, dan mitigasi risiko jadwal
+                        pertandingan tanpa kendala operasional.
+                      </span>
+                    </li>
+                  </ul>
+                </div>
               </div>
+
+              <!-- Item 4: Logistic Assistant IAPA & AIESEC -->
               <div
-                class="w-[calc(100%-3.5rem)] md:w-[calc(50%-2.5rem)] bg-slate-900 border border-slate-800 hover:border-emerald-500/40 p-5 sm:p-6 rounded-3xl shadow-lg transition-all"
+                class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group"
               >
-                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-                  <span
-                    data-i18n="exp4_badge"
-                    class="px-3 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-semibold"
-                  >
-                    Konferensi &amp; Organisasi (2023)
-                  </span>
-                  <span class="text-xs text-slate-400 font-medium">IAPA & AIESEC in Unand</span>
+                <div
+                  class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-slate-950 bg-slate-800 group-hover:bg-emerald-500 text-emerald-400 group-hover:text-slate-950 transition-colors shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10"
+                >
+                  <i data-lucide="globe" class="w-4 h-4"></i>
                 </div>
-                <div class="flex items-center gap-3.5 mt-1">
-                  <div
-                    class="w-11 h-11 rounded-xl bg-white/95 p-1.5 border border-slate-700/60 shadow-md shrink-0 flex items-center justify-center"
-                  >
-                    <img
-                      src="asset/logos/logo-aiesec-sm.webp"
-                      alt="Logo AIESEC"
-                      width="160"
-                      height="160"
-                      class="w-full h-full object-contain rounded-lg"
-                      loading="lazy"
-                      decoding="async"
-                    />
+                <div
+                  class="w-[calc(100%-3.5rem)] md:w-[calc(50%-2.5rem)] bg-slate-900 border border-slate-800 hover:border-emerald-500/40 p-4 sm:p-6 rounded-3xl shadow-lg transition-all min-w-0"
+                >
+                  <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                    <span
+                      data-i18n="exp4_type"
+                      class="px-3 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-semibold"
+                    >
+                      Konferensi &amp; Organisasi
+                    </span>
+                    <span
+                      data-i18n="exp4_badge"
+                      class="text-xs text-emerald-400 font-mono font-semibold"
+                    >
+                      2023
+                    </span>
                   </div>
-                  <div class="min-w-0">
-                    <h3 data-i18n="exp4_role" class="text-lg font-bold text-white leading-snug">
-                      Asisten Logistik (IAPA) &amp; Proyek Lokal Youthfest (AIESEC)
-                    </h3>
-                    <p data-i18n="exp4_loc" class="text-xs text-emerald-300/90 font-medium mt-0.5">
-                      Kolaborasi Nasional &amp; Pemberdayaan UMKM
-                    </p>
+                  <div class="flex items-center gap-3.5 mt-1">
+                    <div
+                      class="w-11 h-11 rounded-xl bg-white/95 p-1.5 border border-slate-700/60 shadow-md shrink-0 flex items-center justify-center"
+                    >
+                      <img
+                        src="asset/logos/logo-aiesec-sm.webp"
+                        alt="Logo AIESEC"
+                        width="160"
+                        height="160"
+                        class="w-full h-full object-contain rounded-lg"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </div>
+                    <div class="min-w-0">
+                      <h4 data-i18n="exp4_role" class="text-lg font-bold text-white leading-snug">
+                        Asisten Logistik (IAPA) &amp; Proyek Lokal Youthfest (AIESEC)
+                      </h4>
+                      <p class="text-xs text-emerald-300 font-semibold mt-0.5">
+                        IAPA &amp; AIESEC in Unand
+                      </p>
+                      <p data-i18n="exp4_loc" class="text-[11px] text-slate-400 mt-0.5">
+                        Kolaborasi Nasional &amp; Pemberdayaan UMKM
+                      </p>
+                    </div>
                   </div>
+                  <ul class="mt-3.5 space-y-2 text-xs sm:text-sm text-slate-300">
+                    <li class="flex items-start gap-2">
+                      <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
+                      <span data-i18n="exp4_b1">
+                        Mengelola inventaris perlengkapan dan kesiapan teknis konferensi akademik
+                        Indonesian Association for Public Administration (IAPA) bagi ratusan
+                        akademisi &amp; praktisi.
+                      </span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
+                      <span data-i18n="exp4_b2">
+                        Berkontribusi aktif dalam eksekusi proyek lokal Youthfest AIESEC in Unand
+                        yang berfokus pada implementasi SDGs No. 8 (Decent Work and Economic Growth)
+                        melalui edukasi UMKM lokal.
+                      </span>
+                    </li>
+                  </ul>
                 </div>
-                <ul class="mt-3.5 space-y-2 text-xs sm:text-sm text-slate-300">
-                  <li class="flex items-start gap-2">
-                    <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                    <span data-i18n-html="exp4_b1">
-                      Mengelola inventaris perlengkapan dan kesiapan teknis konferensi akademik
-                      <strong>Indonesian Association for Public Administration (IAPA)</strong>
-                      bagi ratusan akademisi &amp; praktisi.
-                    </span>
-                  </li>
-                  <li class="flex items-start gap-2">
-                    <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                    <span data-i18n-html="exp4_b2">
-                      Berkontribusi aktif dalam eksekusi proyek lokal
-                      <strong>Youthfest AIESEC in Unand</strong>
-                      yang berfokus pada implementasi
-                      <strong>SDGs No. 8 (Decent Work and Economic Growth)</strong>
-                      melalui edukasi UMKM lokal.
-                    </span>
-                  </li>
-                </ul>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- 3. SKILLS GRID (12-Icon Clean Grid) -->
+      <!-- 4. INTERACTIVE SKILLS & COMPETENCIES -->
       <section
         id="keahlian"
         class="py-16 sm:py-24 border-b border-slate-800/60 bg-transparent relative overflow-hidden"
@@ -966,30 +1167,109 @@
           class="absolute top-1/3 -right-48 w-96 h-96 bg-teal-500/5 blur-[130px] pointer-events-none"
         ></div>
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="text-center max-w-2xl mx-auto mb-12">
+          <div class="text-center max-w-2xl mx-auto mb-8">
             <span
               data-i18n="skills_eyebrow"
               class="text-emerald-400 font-semibold text-xs sm:text-sm uppercase tracking-wider"
             >
-              Perangkat Kerja & Teknologi
+              Kompetensi &amp; Perangkat Kerja
             </span>
             <h2
               data-i18n="skills_title"
               class="text-2xl sm:text-4xl font-extrabold text-white mt-1.5"
             >
-              12 Ekosistem Produktivitas & Digital
+              Keahlian &amp; Ekosistem Digital
             </h2>
             <p data-i18n="skills_sub" class="text-slate-400 text-sm sm:text-base mt-2">
-              Kombinasi perangkat lunak administrasi perkantoran, kecerdasan buatan (AI), desain
-              grafis, hingga infrastruktur pengembangan web.
+              Dikelompokkan berdasarkan kompetensi inti administrasi, alat operasional kerja, hingga
+              teknologi pendukung — klik kartu untuk melihat bukti penerapan.
             </p>
+          </div>
+
+          <!-- Category Filters -->
+          <div class="flex flex-wrap justify-center gap-2 mb-8">
+            <button
+              type="button"
+              data-skill-filter="all"
+              data-i18n="skills_filter_all"
+              class="skill-filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold transition-all bg-emerald-500 text-slate-950 shadow"
+            >
+              Semua (12)
+            </button>
+            <button
+              type="button"
+              data-skill-filter="core"
+              data-i18n="skills_filter_core"
+              class="skill-filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold transition-all bg-slate-900 border border-slate-800 text-slate-300 hover:border-emerald-500/40 hover:text-white"
+            >
+              Kompetensi Inti
+            </button>
+            <button
+              type="button"
+              data-skill-filter="supporting"
+              data-i18n="skills_filter_supp"
+              class="skill-filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold transition-all bg-slate-900 border border-slate-800 text-slate-300 hover:border-emerald-500/40 hover:text-white"
+            >
+              Pendukung &amp; Operasional
+            </button>
+            <button
+              type="button"
+              data-skill-filter="additional"
+              data-i18n="skills_filter_add"
+              class="skill-filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold transition-all bg-slate-900 border border-slate-800 text-slate-300 hover:border-emerald-500/40 hover:text-white"
+            >
+              Teknologi, AI &amp; Kreatif
+            </button>
           </div>
 
           <div
             class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3.5 sm:gap-4"
           >
-            <!-- 1. MS Office -->
-            <div
+            <!-- 1. Administrasi Publik & BMN -->
+            <button
+              type="button"
+              data-skill-id="public-admin"
+              aria-pressed="true"
+              class="bg-slate-900/90 border border-emerald-500 ring-1 ring-emerald-500/40 hover:border-emerald-500/70 rounded-2xl p-4 flex flex-col items-center text-center transition-all hover:-translate-y-1"
+            >
+              <div
+                class="w-11 h-11 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center mb-3"
+              >
+                <i data-lucide="landmark" class="w-6 h-6"></i>
+              </div>
+              <span class="skill-card-name text-sm font-semibold text-slate-100">
+                Administrasi Publik &amp; BMN
+              </span>
+              <span class="skill-card-sub text-[11px] text-slate-400 mt-0.5">
+                Tata Kelola &amp; Regulasi
+              </span>
+            </button>
+
+            <!-- 2. Kearsipan & Olah Data -->
+            <button
+              type="button"
+              data-skill-id="doc-data-mgmt"
+              aria-pressed="false"
+              class="bg-slate-900/90 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-4 flex flex-col items-center text-center transition-all hover:-translate-y-1"
+            >
+              <div
+                class="w-11 h-11 rounded-xl bg-teal-500/10 text-teal-400 flex items-center justify-center mb-3"
+              >
+                <i data-lucide="folder-check" class="w-6 h-6"></i>
+              </div>
+              <span class="skill-card-name text-sm font-semibold text-slate-100">
+                Kearsipan &amp; Olah Data
+              </span>
+              <span class="skill-card-sub text-[11px] text-slate-400 mt-0.5">
+                SOP, Surat &amp; Verifikasi
+              </span>
+            </button>
+
+            <!-- 3. Microsoft Excel & 365 -->
+            <button
+              type="button"
+              data-skill-id="ms-office"
+              aria-pressed="false"
               class="bg-slate-900/90 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-4 flex flex-col items-center text-center transition-all hover:-translate-y-1"
             >
               <div
@@ -997,12 +1277,19 @@
               >
                 <i data-lucide="file-spreadsheet" class="w-6 h-6"></i>
               </div>
-              <span class="text-sm font-semibold text-slate-100">MS Office</span>
-              <span class="text-[11px] text-slate-400 mt-0.5">Word, Excel, PPT</span>
-            </div>
+              <span class="skill-card-name text-sm font-semibold text-slate-100">
+                Microsoft Excel &amp; 365
+              </span>
+              <span class="skill-card-sub text-[11px] text-slate-400 mt-0.5">
+                Word, Excel, PowerPoint
+              </span>
+            </button>
 
-            <!-- 2. Google Workspace -->
-            <div
+            <!-- 4. Google Workspace -->
+            <button
+              type="button"
+              data-skill-id="google-workspace"
+              aria-pressed="false"
               class="bg-slate-900/90 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-4 flex flex-col items-center text-center transition-all hover:-translate-y-1"
             >
               <div
@@ -1010,12 +1297,19 @@
               >
                 <i data-lucide="cloud" class="w-6 h-6"></i>
               </div>
-              <span class="text-sm font-semibold text-slate-100">Google Workspace</span>
-              <span class="text-[11px] text-slate-400 mt-0.5">Docs, Sheets, Drive</span>
-            </div>
+              <span class="skill-card-name text-sm font-semibold text-slate-100">
+                Google Workspace
+              </span>
+              <span class="skill-card-sub text-[11px] text-slate-400 mt-0.5">
+                Docs, Sheets, Drive
+              </span>
+            </button>
 
-            <!-- 3. Google Gemini -->
-            <div
+            <!-- 5. Google Gemini -->
+            <button
+              type="button"
+              data-skill-id="google-gemini"
+              aria-pressed="false"
               class="bg-slate-900/90 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-4 flex flex-col items-center text-center transition-all hover:-translate-y-1"
             >
               <div
@@ -1023,12 +1317,19 @@
               >
                 <i data-lucide="sparkles" class="w-6 h-6"></i>
               </div>
-              <span class="text-sm font-semibold text-slate-100">Google Gemini</span>
-              <span class="text-[11px] text-slate-400 mt-0.5">AI Research & Analysis</span>
-            </div>
+              <span class="skill-card-name text-sm font-semibold text-slate-100">
+                Google Gemini
+              </span>
+              <span class="skill-card-sub text-[11px] text-slate-400 mt-0.5">
+                Riset &amp; Analisis AI
+              </span>
+            </button>
 
-            <!-- 4. ChatGPT -->
-            <div
+            <!-- 6. ChatGPT & AI Workflow -->
+            <button
+              type="button"
+              data-skill-id="chatgpt"
+              aria-pressed="false"
               class="bg-slate-900/90 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-4 flex flex-col items-center text-center transition-all hover:-translate-y-1"
             >
               <div
@@ -1036,12 +1337,19 @@
               >
                 <i data-lucide="message-square-code" class="w-6 h-6"></i>
               </div>
-              <span class="text-sm font-semibold text-slate-100">ChatGPT</span>
-              <span class="text-[11px] text-slate-400 mt-0.5">Prompt & Workflow</span>
-            </div>
+              <span class="skill-card-name text-sm font-semibold text-slate-100">
+                ChatGPT &amp; AI Workflow
+              </span>
+              <span class="skill-card-sub text-[11px] text-slate-400 mt-0.5">
+                Prompt &amp; Otomasi Kerja
+              </span>
+            </button>
 
-            <!-- 5. Canva -->
-            <div
+            <!-- 7. Canva -->
+            <button
+              type="button"
+              data-skill-id="canva"
+              aria-pressed="false"
               class="bg-slate-900/90 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-4 flex flex-col items-center text-center transition-all hover:-translate-y-1"
             >
               <div
@@ -1049,12 +1357,17 @@
               >
                 <i data-lucide="layout-template" class="w-6 h-6"></i>
               </div>
-              <span class="text-sm font-semibold text-slate-100">Canva</span>
-              <span class="text-[11px] text-slate-400 mt-0.5">Visual & Presentation</span>
-            </div>
+              <span class="skill-card-name text-sm font-semibold text-slate-100">Canva</span>
+              <span class="skill-card-sub text-[11px] text-slate-400 mt-0.5">
+                Visual &amp; Presentasi
+              </span>
+            </button>
 
-            <!-- 6. Adobe Photoshop -->
-            <div
+            <!-- 8. Adobe Photoshop -->
+            <button
+              type="button"
+              data-skill-id="photoshop"
+              aria-pressed="false"
               class="bg-slate-900/90 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-4 flex flex-col items-center text-center transition-all hover:-translate-y-1"
             >
               <div
@@ -1062,12 +1375,19 @@
               >
                 <i data-lucide="image" class="w-6 h-6"></i>
               </div>
-              <span class="text-sm font-semibold text-slate-100">Photoshop</span>
-              <span class="text-[11px] text-slate-400 mt-0.5">Photo & Retouching</span>
-            </div>
+              <span class="skill-card-name text-sm font-semibold text-slate-100">
+                Adobe Photoshop
+              </span>
+              <span class="skill-card-sub text-[11px] text-slate-400 mt-0.5">
+                Foto &amp; Retouching
+              </span>
+            </button>
 
-            <!-- 7. CorelDraw -->
-            <div
+            <!-- 9. CorelDraw -->
+            <button
+              type="button"
+              data-skill-id="coreldraw"
+              aria-pressed="false"
               class="bg-slate-900/90 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-4 flex flex-col items-center text-center transition-all hover:-translate-y-1"
             >
               <div
@@ -1075,12 +1395,17 @@
               >
                 <i data-lucide="pen-tool" class="w-6 h-6"></i>
               </div>
-              <span class="text-sm font-semibold text-slate-100">CorelDraw</span>
-              <span class="text-[11px] text-slate-400 mt-0.5">Vector & Logo Design</span>
-            </div>
+              <span class="skill-card-name text-sm font-semibold text-slate-100">CorelDraw</span>
+              <span class="skill-card-sub text-[11px] text-slate-400 mt-0.5">
+                Desain Vektor &amp; Logo
+              </span>
+            </button>
 
-            <!-- 8. Zotero -->
-            <div
+            <!-- 10. Zotero -->
+            <button
+              type="button"
+              data-skill-id="zotero"
+              aria-pressed="false"
               class="bg-slate-900/90 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-4 flex flex-col items-center text-center transition-all hover:-translate-y-1"
             >
               <div
@@ -1088,12 +1413,17 @@
               >
                 <i data-lucide="book-marked" class="w-6 h-6"></i>
               </div>
-              <span class="text-sm font-semibold text-slate-100">Zotero</span>
-              <span class="text-[11px] text-slate-400 mt-0.5">Academic Citation</span>
-            </div>
+              <span class="skill-card-name text-sm font-semibold text-slate-100">Zotero</span>
+              <span class="skill-card-sub text-[11px] text-slate-400 mt-0.5">
+                Sitasi &amp; Riset Akademik
+              </span>
+            </button>
 
-            <!-- 9. Node.js -->
-            <div
+            <!-- 11. Node.js, VS Code & Web -->
+            <button
+              type="button"
+              data-skill-id="nodejs-web"
+              aria-pressed="false"
               class="bg-slate-900/90 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-4 flex flex-col items-center text-center transition-all hover:-translate-y-1"
             >
               <div
@@ -1101,12 +1431,19 @@
               >
                 <i data-lucide="terminal" class="w-6 h-6"></i>
               </div>
-              <span class="text-sm font-semibold text-slate-100">Node.js</span>
-              <span class="text-[11px] text-slate-400 mt-0.5">Bot & Scripting</span>
-            </div>
+              <span class="skill-card-name text-sm font-semibold text-slate-100">
+                Node.js, VS Code &amp; Web
+              </span>
+              <span class="skill-card-sub text-[11px] text-slate-400 mt-0.5">
+                Pengembangan Web &amp; Skrip
+              </span>
+            </button>
 
-            <!-- 10. Cloudflare -->
-            <div
+            <!-- 12. Cloudflare & DNS -->
+            <button
+              type="button"
+              data-skill-id="cloudflare"
+              aria-pressed="false"
               class="bg-slate-900/90 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-4 flex flex-col items-center text-center transition-all hover:-translate-y-1"
             >
               <div
@@ -1114,36 +1451,126 @@
               >
                 <i data-lucide="shield-check" class="w-6 h-6"></i>
               </div>
-              <span class="text-sm font-semibold text-slate-100">Cloudflare</span>
-              <span class="text-[11px] text-slate-400 mt-0.5">DNS, Pages & Routing</span>
-            </div>
-
-            <!-- 11. VS Code -->
-            <div
-              class="bg-slate-900/90 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-4 flex flex-col items-center text-center transition-all hover:-translate-y-1"
-            >
-              <div
-                class="w-11 h-11 rounded-xl bg-blue-400/10 text-blue-300 flex items-center justify-center mb-3"
-              >
-                <i data-lucide="code-2" class="w-6 h-6"></i>
-              </div>
-              <span class="text-sm font-semibold text-slate-100">VS Code</span>
-              <span class="text-[11px] text-slate-400 mt-0.5">Code Editor</span>
-            </div>
-
-            <!-- 12. Artificial Intelligence -->
-            <div
-              class="bg-slate-900/90 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-4 flex flex-col items-center text-center transition-all hover:-translate-y-1"
-            >
-              <div
-                class="w-11 h-11 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center mb-3"
-              >
-                <i data-lucide="bot" class="w-6 h-6"></i>
-              </div>
-              <span class="text-sm font-semibold text-slate-100">Artificial Intelligence</span>
-              <span class="text-[11px] text-slate-400 mt-0.5">Workflow & Automation</span>
-            </div>
+              <span class="skill-card-name text-sm font-semibold text-slate-100">
+                Cloudflare &amp; DNS
+              </span>
+              <span class="skill-card-sub text-[11px] text-slate-400 mt-0.5">
+                DNS, Routing &amp; Keamanan
+              </span>
+            </button>
           </div>
+
+          <!-- Interactive Demonstrated Competency & Evidence Panel -->
+          <div
+            id="skill-detail-panel"
+            class="mt-6 p-5 sm:p-6 rounded-3xl bg-slate-900/90 border border-emerald-500/30 shadow-xl"
+          >
+            <div class="text-xs font-semibold text-slate-300" data-i18n="skills_evidence_label">
+              Bukti Penerapan &amp; Kompetensi Teruji
+            </div>
+            <p class="text-xs sm:text-sm text-slate-300 mt-1">
+              Penatausahaan, pencatatan, pelabelan, dan verifikasi Barang Milik Negara (BMN) serta
+              penyusunan laporan mutasi sesuai regulasi instansi pemerintah.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. DEDICATED EDUCATION SECTION -->
+      <section
+        id="pendidikan"
+        class="py-16 sm:py-24 border-b border-slate-800/60 bg-transparent relative overflow-hidden"
+      >
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="mb-10">
+            <span
+              data-i18n="edu_eyebrow"
+              class="text-emerald-400 font-semibold text-xs sm:text-sm uppercase tracking-wider"
+            >
+              Latar Belakang Akademik
+            </span>
+            <h2 data-i18n="edu_title" class="text-2xl sm:text-4xl font-extrabold text-white mt-1.5">
+              Pendidikan Formal
+            </h2>
+            <p data-i18n="edu_sub" class="text-slate-400 text-sm sm:text-base mt-2 max-w-2xl">
+              Fondasi keilmuan administrasi publik, tata kelola birokrasi, dan evaluasi pelayanan
+              publik.
+            </p>
+          </div>
+
+          <article
+            class="bg-slate-900/85 border border-emerald-500/35 rounded-3xl p-6 sm:p-8 shadow-2xl"
+          >
+            <div
+              class="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-6 border-b border-slate-800"
+            >
+              <div class="flex items-start sm:items-center gap-4">
+                <div
+                  class="w-14 h-14 rounded-2xl bg-white/95 p-2 border border-emerald-500/40 shadow-md shrink-0 flex items-center justify-center"
+                >
+                  <img
+                    src="asset/logos/logo-unand-sm.webp"
+                    alt="Logo Universitas Andalas"
+                    width="131"
+                    height="160"
+                    class="w-full h-full object-contain"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div>
+                  <h3 data-i18n="edu_degree" class="text-xl sm:text-2xl font-extrabold text-white">
+                    Sarjana Administrasi Publik (S.AP)
+                  </h3>
+                  <p data-i18n="edu_faculty" class="text-sm text-emerald-300 font-medium mt-0.5">
+                    Fakultas Ilmu Sosial dan Ilmu Politik (FISIP) — Universitas Andalas
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2.5">
+                <span
+                  data-i18n="edu_date"
+                  class="px-3.5 py-1.5 rounded-full bg-slate-950 border border-slate-800 text-xs font-mono text-slate-300"
+                >
+                  Lulus Juli 2026
+                </span>
+                <span
+                  data-i18n="edu_honors"
+                  class="px-3.5 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-500/40 text-xs font-bold text-emerald-300"
+                >
+                  Cum Laude • IPK 3.78 / 4.00
+                </span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-6">
+              <div class="p-4 rounded-2xl bg-slate-950/80 border border-slate-800">
+                <div
+                  class="flex items-center gap-2 text-emerald-400 text-xs font-bold uppercase tracking-wider mb-1.5"
+                >
+                  <i data-lucide="book-open" class="w-4 h-4"></i>
+                  <span data-i18n="edu_thesis_label">Tugas Akhir / Skripsi (Nilai A)</span>
+                </div>
+                <p data-i18n="edu_thesis_desc" class="text-sm text-slate-300 leading-relaxed">
+                  Evaluasi kualitas pelayanan publik dan kepuasan masyarakat.
+                </p>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-slate-950/80 border border-slate-800">
+                <div
+                  class="flex items-center gap-2 text-amber-300 text-xs font-bold uppercase tracking-wider mb-1.5"
+                >
+                  <i data-lucide="trophy" class="w-4 h-4"></i>
+                  <span data-i18n="edu_ach_label">Prestasi Akademik &amp; Kompetisi Terkait</span>
+                </div>
+                <p data-i18n="edu_ach_desc" class="text-sm text-slate-300 leading-relaxed">
+                  Juara 2 Kompetisi Mengetik Cepat Kategori Mahasiswa tingkat universitas (117 WPM,
+                  akurasi 98% — Juli 2026).
+                </p>
+              </div>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -1586,13 +2013,10 @@
                     Kompetisi Mengetik Cepat (Kategori Mahasiswa)
                   </h3>
                   <p class="text-xs text-emerald-400 font-medium mt-1">Universitas Andalas</p>
-                  <!-- prettier-ignore -->
-                  <p data-i18n-html="ach1_desc" class="text-slate-400 text-sm leading-relaxed mt-3">
+                  <p data-i18n="ach1_desc" class="text-slate-400 text-sm leading-relaxed mt-3">
                     Meraih peringkat ke-2 tingkat universitas dengan kecepatan mengetik
-                    tersertifikasi sebesar
-                    <strong class="text-slate-200">117 KPM (Kata Per Menit)</strong>
-                    dan tingkat
-                    <strong class="text-slate-200">akurasi 98%</strong>, mendukung kecepatan entri data dan penyusunan dokumen administratif.
+                    tersertifikasi sebesar 117 KPM (Kata Per Menit) dan tingkat akurasi 98%,
+                    mendukung kecepatan entri data dan penyusunan dokumen administratif.
                   </p>
                 </div>
               </div>
@@ -1620,11 +2044,8 @@
                   <p class="text-xs text-emerald-400 font-medium mt-1">
                     FISIP Universitas Andalas (Juli 2026)
                   </p>
-                  <p data-i18n-html="ach2_desc" class="text-slate-400 text-sm leading-relaxed mt-3">
-                    Menyelesaikan studi dengan predikat pujian (
-                    <strong class="text-slate-200">IPK 3.78/4.00</strong>
-                    ) serta meraih
-                    <strong class="text-slate-200">Nilai A</strong>
+                  <p data-i18n="ach2_desc" class="text-slate-400 text-sm leading-relaxed mt-3">
+                    Menyelesaikan studi dengan predikat pujian (IPK 3.78/4.00) serta meraih Nilai A
                     pada tugas akhir skripsi mengenai evaluasi kualitas pelayanan publik dan
                     kepuasan masyarakat.
                   </p>
@@ -1663,15 +2084,12 @@
                 </h2>
 
                 <p
-                  data-i18n-html="contact_desc"
+                  data-i18n="contact_desc"
                   class="text-slate-300 text-sm sm:text-base leading-relaxed"
                 >
-                  Apakah tim atau perusahaan Anda membutuhkan tenaga profesional di bidang
-                  <strong class="text-white">
-                    Administrasi Publik, Tata Usaha Korporat, Operasional Digital, maupun
-                    Pengembangan Sistem Otomatisasi
-                  </strong>
-                  ? Jangan ragu untuk menghubungi saya melalui kanal langsung di samping.
+                  Apakah instansi, BUMN, atau perusahaan Anda membutuhkan tenaga profesional di
+                  bidang Administrasi Publik, Tata Usaha Korporat, Operasional Digital, maupun
+                  Otomatisasi Alur Kerja? Silakan hubungi saya melalui kanal langsung di samping.
                 </p>
 
                 <!-- Copy Email Quick Action -->

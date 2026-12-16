@@ -1,86 +1,251 @@
 [
   {
+    "id": "public-admin",
+    "category": "core",
+    "icon": "landmark",
+    "colorClass": "bg-emerald-500/10 text-emerald-400",
+    "name": {
+      "id": "Administrasi Publik & BMN",
+      "en": "Public Administration & BMN"
+    },
+    "subtitle": {
+      "id": "Tata Kelola & Regulasi",
+      "en": "Governance & Compliance"
+    },
+    "evidence": {
+      "id": "Penatausahaan, pencatatan, pelabelan, dan verifikasi Barang Milik Negara (BMN) serta penyusunan laporan mutasi sesuai regulasi instansi pemerintah.",
+      "en": "Administration, recording, tagging, and verification of State-Owned Assets (BMN) along with mutation reporting in compliance with government regulations."
+    },
+    "related": [
+      { "label": "Mahkamah Konstitusi RI", "type": "section", "target": "#pengalaman" },
+      { "label": "IAPA Conference", "type": "section", "target": "#pengalaman" }
+    ]
+  },
+  {
+    "id": "doc-data-mgmt",
+    "category": "core",
+    "icon": "folder-check",
+    "colorClass": "bg-teal-500/10 text-teal-400",
+    "name": {
+      "id": "Kearsipan & Olah Data",
+      "en": "Records & Data Management"
+    },
+    "subtitle": {
+      "id": "SOP, Surat & Verifikasi",
+      "en": "SOP, Correspondence & QA"
+    },
+    "evidence": {
+      "id": "Pengelolaan arsip fisik/digital 200+ dokumen operasional per bulan, penyusunan 45+ surat resmi/LPJ, serta kecepatan input data 117 WPM (akurasi 98%).",
+      "en": "Managed physical/digital archiving of 200+ monthly operational documents, drafted 45+ official letters/LPJ reports, with 117 WPM typing speed (98% accuracy)."
+    },
+    "related": [
+      { "label": "PT Agro Muko", "type": "section", "target": "#pengalaman" },
+      { "label": "Sekretaris KKN Unand", "type": "section", "target": "#pengalaman" }
+    ]
+  },
+  {
     "id": "ms-office",
-    "name": "MS Office",
-    "subtitle": "Word, Excel, PPT",
+    "category": "supporting",
     "icon": "file-spreadsheet",
-    "category": "office"
+    "colorClass": "bg-blue-500/10 text-blue-400",
+    "name": {
+      "id": "Microsoft Excel & 365",
+      "en": "Microsoft Excel & 365"
+    },
+    "subtitle": {
+      "id": "Word, Excel, PowerPoint",
+      "en": "Word, Excel, PowerPoint"
+    },
+    "evidence": {
+      "id": "Tersertifikasi Microsoft 365 Fundamentals; menyusun formula rekapitulasi harian terstruktur di Excel yang memangkas waktu verifikasi data hingga 30%.",
+      "en": "Certified in Microsoft 365 Fundamentals; built structured Excel daily recap formulas that cut data verification time by up to 30%."
+    },
+    "related": [
+      { "label": "PT Agro Muko", "type": "section", "target": "#pengalaman" },
+      { "label": "Sertifikat MS 365", "type": "tab", "target": "certificates" }
+    ]
   },
   {
     "id": "google-workspace",
-    "name": "Google Workspace",
-    "subtitle": "Docs, Sheets, Drive",
+    "category": "supporting",
     "icon": "cloud",
-    "category": "office"
+    "colorClass": "bg-emerald-500/10 text-emerald-400",
+    "name": {
+      "id": "Google Workspace",
+      "en": "Google Workspace"
+    },
+    "subtitle": {
+      "id": "Docs, Sheets, Drive",
+      "en": "Docs, Sheets, Drive"
+    },
+    "evidence": {
+      "id": "Membangun sistem pelacakan jadwal, dokumentasi KKN (100% tepat waktu), serta spreadsheet pelacakan pesanan otomatis pada operasional ritel.",
+      "en": "Built schedule and KKN documentation tracking (100% on-time completion) as well as automated order-tracking spreadsheets for retail operations."
+    },
+    "related": [
+      { "label": "Sekretaris KKN Unand", "type": "section", "target": "#pengalaman" },
+      { "label": "Ronswid Shop", "type": "caseStudy", "target": "ronswid" }
+    ]
   },
   {
     "id": "google-gemini",
-    "name": "Google Gemini",
-    "subtitle": "AI Research & Analysis",
+    "category": "additional",
     "icon": "sparkles",
-    "category": "ai"
+    "colorClass": "bg-indigo-500/10 text-indigo-400",
+    "name": {
+      "id": "Google Gemini",
+      "en": "Google Gemini"
+    },
+    "subtitle": {
+      "id": "Riset & Analisis AI",
+      "en": "AI Research & Analysis"
+    },
+    "evidence": {
+      "id": "Tersertifikasi Gemini Certified Student & pelatihan Google AI Products untuk merangkum dokumen, penyusunan draf SOP, dan akselerasi riset.",
+      "en": "Gemini Certified Student & trained in Google AI Products for document summarization, SOP drafting, and research acceleration."
+    },
+    "related": [
+      { "label": "Sertifikat Gemini", "type": "tab", "target": "certificates" },
+      { "label": "Sertifikat Hacktiv8", "type": "tab", "target": "certificates" }
+    ]
   },
   {
     "id": "chatgpt",
-    "name": "ChatGPT",
-    "subtitle": "Prompt & Workflow",
+    "category": "additional",
     "icon": "message-square-code",
-    "category": "ai"
+    "colorClass": "bg-teal-500/10 text-teal-400",
+    "name": {
+      "id": "ChatGPT & AI Workflow",
+      "en": "ChatGPT & AI Workflow"
+    },
+    "subtitle": {
+      "id": "Prompt & Otomasi Kerja",
+      "en": "Prompt & Workflow"
+    },
+    "evidence": {
+      "id": "Merancang prompt terstruktur untuk korespondensi administratif, struktur konten katalog e-commerce, dan otomasi tugas berulang.",
+      "en": "Designed structured prompts for administrative correspondence, e-commerce catalog copy, and repetitive workflow automation."
+    },
+    "related": [
+      { "label": "Ronswid Shop", "type": "caseStudy", "target": "ronswid" },
+      { "label": "Pusat Kendali", "type": "dashboard", "target": "dashboard" }
+    ]
   },
   {
     "id": "canva",
-    "name": "Canva",
-    "subtitle": "Visual & Presentation",
+    "category": "additional",
     "icon": "layout-template",
-    "category": "design"
+    "colorClass": "bg-cyan-500/10 text-cyan-400",
+    "name": {
+      "id": "Canva",
+      "en": "Canva"
+    },
+    "subtitle": {
+      "id": "Visual & Presentasi",
+      "en": "Visual & Presentation"
+    },
+    "evidence": {
+      "id": "Pembuatan aset katalog produk berkonversi tinggi, materi presentasi organisasi, dan publikasi kegiatan kemahasiswaan.",
+      "en": "Created high-converting product catalog visuals, organizational presentation decks, and student event publications."
+    },
+    "related": [
+      { "label": "Ronswid Shop", "type": "caseStudy", "target": "ronswid" },
+      { "label": "POM FISIP Unand", "type": "section", "target": "#pengalaman" }
+    ]
   },
   {
     "id": "photoshop",
-    "name": "Photoshop",
-    "subtitle": "Photo & Retouching",
+    "category": "additional",
     "icon": "image",
-    "category": "design"
+    "colorClass": "bg-sky-500/10 text-sky-400",
+    "name": {
+      "id": "Adobe Photoshop",
+      "en": "Adobe Photoshop"
+    },
+    "subtitle": {
+      "id": "Foto & Retouching",
+      "en": "Photo & Retouching"
+    },
+    "evidence": {
+      "id": "Produksi banner promosi, materi visual media sosial, dan pengolahan aset foto untuk 150+ layanan desain klien komunitas.",
+      "en": "Produced promotional banners, social media graphics, and photo assets across 150+ community client design projects."
+    },
+    "related": [{ "label": "Giovedi Store", "type": "caseStudy", "target": "giovedi" }]
   },
   {
     "id": "coreldraw",
-    "name": "CorelDraw",
-    "subtitle": "Vector & Logo Design",
+    "category": "additional",
     "icon": "pen-tool",
-    "category": "design"
+    "colorClass": "bg-lime-500/10 text-lime-400",
+    "name": {
+      "id": "CorelDraw",
+      "en": "CorelDraw"
+    },
+    "subtitle": {
+      "id": "Desain Vektor & Logo",
+      "en": "Vector & Logo Design"
+    },
+    "evidence": {
+      "id": "Pembuatan logo identitas visual berbasis template modular untuk tim esports dan kreator (ZALTAR, YWF ESPORT, PBSG).",
+      "en": "Designed modular vector brand logos and identity kits for esports teams and creators (ZALTAR, YWF ESPORT, PBSG)."
+    },
+    "related": [{ "label": "Giovedi Store", "type": "caseStudy", "target": "giovedi" }]
   },
   {
     "id": "zotero",
-    "name": "Zotero",
-    "subtitle": "Academic Citation",
+    "category": "supporting",
     "icon": "book-marked",
-    "category": "research"
+    "colorClass": "bg-rose-500/10 text-rose-400",
+    "name": {
+      "id": "Zotero",
+      "en": "Zotero"
+    },
+    "subtitle": {
+      "id": "Sitasi & Riset Akademik",
+      "en": "Academic Citation"
+    },
+    "evidence": {
+      "id": "Manajemen referensi literatur kebijakan publik dan sitasi otomatis dalam penyusunan karya ilmiah serta tugas akhir skripsi (Nilai A).",
+      "en": "Managed public policy literature references and automated citations for academic research and final undergraduate thesis (Grade A)."
+    },
+    "related": [{ "label": "Pendidikan Unand", "type": "section", "target": "#pendidikan" }]
   },
   {
-    "id": "nodejs",
-    "name": "Node.js",
-    "subtitle": "Bot & Scripting",
+    "id": "nodejs-web",
+    "category": "additional",
     "icon": "terminal",
-    "category": "development"
+    "colorClass": "bg-green-500/10 text-green-400",
+    "name": {
+      "id": "Node.js, VS Code & Web",
+      "en": "Node.js, VS Code & Web"
+    },
+    "subtitle": {
+      "id": "Pengembangan Web & Skrip",
+      "en": "Web Dev & Scripting"
+    },
+    "evidence": {
+      "id": "Membangun portofolio modular berkecepatan tinggi (HTML5, Tailwind CSS build, ES Modules, Lighthouse 93–100) serta skrip otomatisasi alur kerja.",
+      "en": "Built this high-performance modular portfolio (HTML5, compiled Tailwind CSS, ES Modules, Lighthouse 93–100) and workflow automation scripts."
+    },
+    "related": [{ "label": "Pusat Kendali", "type": "dashboard", "target": "dashboard" }]
   },
   {
     "id": "cloudflare",
-    "name": "Cloudflare",
-    "subtitle": "DNS, Pages & Routing",
+    "category": "additional",
     "icon": "shield-check",
-    "category": "infrastructure"
-  },
-  {
-    "id": "vscode",
-    "name": "VS Code",
-    "subtitle": "Code Editor",
-    "icon": "code-2",
-    "category": "development"
-  },
-  {
-    "id": "ai-automation",
-    "name": "Artificial Intelligence",
-    "subtitle": "Workflow & Automation",
-    "icon": "bot",
-    "category": "ai"
+    "colorClass": "bg-orange-500/10 text-orange-400",
+    "name": {
+      "id": "Cloudflare & DNS",
+      "en": "Cloudflare & DNS"
+    },
+    "subtitle": {
+      "id": "DNS, Routing & Keamanan",
+      "en": "DNS, Routing & Security"
+    },
+    "evidence": {
+      "id": "Pengelolaan domain ofaldigital.tech, DNS routing, SSL/TLS, dan integrasi deployment statis ke Vercel.",
+      "en": "Managed ofaldigital.tech domain configuration, DNS routing, SSL/TLS, and static deployment integration with Vercel."
+    },
+    "related": [{ "label": "ofaldigital.tech", "type": "section", "target": "#hero" }]
   }
 ]

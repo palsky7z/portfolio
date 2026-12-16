@@ -11,6 +11,7 @@ import {
 } from './animations.js';
 import { getCurrentLang, initTranslation, setLanguage } from './translation.js';
 import { initPortfolio, openCaseStudy, switchPortfolioTab } from './portfolio.js';
+import { initSkills } from './skills.js';
 import {
   closeModal,
   copyEmail,
@@ -104,6 +105,7 @@ async function initApp() {
   bindUIActions();
 
   await initTranslation();
+  await initSkills();
 }
 
 // Expose global helpers for backward compatibility

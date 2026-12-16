@@ -5,12 +5,35 @@
   "domain": "ofaldigital.tech",
   "url": "https://ofaldigital.tech/",
   "positioning": "Public Administration & Digital Operations",
+  "targetRoles": [
+    "Government Institutions & CPNS",
+    "State-Owned Enterprises (BUMN)",
+    "Corporate Administration & Operations",
+    "Remote Digital Operations"
+  ],
+  "competencies": {
+    "core": [
+      "Public Administration",
+      "Administrative Operations",
+      "Asset Management",
+      "Document Management",
+      "Data Management"
+    ],
+    "supporting": ["Microsoft Excel", "Microsoft 365", "Google Workspace", "Business Operations"],
+    "additional": [
+      "AI Workflow Automation",
+      "E-Commerce Operations",
+      "Web Development",
+      "Graphic Design"
+    ]
+  },
   "email": "giovediofal@gmail.com",
   "phone": "+6281374441960",
   "phoneDisplay": "+62 813-7444-1960",
   "cvDocument": "asset/documents/CV_Naufal_Giovedi_Ronswid.pdf",
   "photo": {
     "primary": "asset/profile/foto_ofal.webp",
+    "avif": "asset/profile/foto_ofal.avif",
     "fallback": "asset/profile/foto_ofal.png",
     "ogPreview": "asset/profile/og-preview.png"
   },

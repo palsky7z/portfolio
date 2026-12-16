@@ -77,6 +77,8 @@ export async function setLanguage(lang, options = {}) {
     localStorage.setItem('ofal_lang', lang);
   } catch (e) {}
 
+  document.dispatchEvent(new CustomEvent('ofal:languagechange', { detail: { lang } }));
+
   if (!silent) {
     showToast(
       lang === 'en' ? 'Language switched to English' : 'Bahasa diubah ke Indonesia',

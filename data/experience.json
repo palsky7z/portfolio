@@ -1,25 +1,28 @@
 [
   {
     "id": "mkri-bmn",
-    "type": "professional",
-    "status": "ongoing",
+    "category": "professional",
+    "employmentType": {
+      "id": "Magang Nasional (MagangHub Kemnaker RI)",
+      "en": "National Internship (MagangHub Kemnaker RI)"
+    },
+    "period": {
+      "id": "Sedang Berlangsung",
+      "en": "Ongoing"
+    },
     "organization": {
       "id": "Mahkamah Konstitusi RI",
       "en": "Constitutional Court of RI (MKRI)"
     },
     "logo": "asset/logos/logo-mkri-sm.webp",
     "logoAlt": "Logo Mahkamah Konstitusi RI",
-    "badge": {
-      "id": "Sedang Berlangsung • MagangHub Kemnaker RI",
-      "en": "Ongoing • MagangHub Kemnaker RI"
-    },
     "role": {
       "id": "Penatausaha Barang Milik Negara (BMN)",
       "en": "State Asset Administrator (BMN)"
     },
     "location": {
-      "id": "Program Pemagangan Nasional Kemnaker RI — Tata Kelola Aset & Inventaris Negara",
-      "en": "National Internship Program (Kemnaker RI) — State Asset & Inventory Governance"
+      "id": "Tata Kelola Aset & Inventaris Negara",
+      "en": "State Asset & Inventory Governance"
     },
     "responsibilities": {
       "id": [
@@ -34,18 +37,21 @@
   },
   {
     "id": "agro-muko",
-    "type": "professional",
-    "status": "completed",
+    "category": "professional",
+    "employmentType": {
+      "id": "Magang Korporat",
+      "en": "Corporate Internship"
+    },
+    "period": {
+      "id": "Program Magang Industri",
+      "en": "Industry Internship"
+    },
     "organization": {
       "id": "PT Agro Muko (SIPEF Group)",
       "en": "PT Agro Muko (SIPEF Group)"
     },
     "logo": "asset/logos/logo-agromuko-sm.webp",
     "logoAlt": "Logo PT Agro Muko",
-    "badge": {
-      "id": "Magang Korporat",
-      "en": "Corporate Internship"
-    },
     "role": {
       "id": "Staf Tata Usaha / Administrasi Perkantoran",
       "en": "Administration & Office Operations Staff"
@@ -67,25 +73,28 @@
   },
   {
     "id": "kkn-batu-banyak",
-    "type": "organizational",
-    "period": "2025",
+    "category": "organizational",
+    "employmentType": {
+      "id": "Pengabdian Masyarakat",
+      "en": "Community Service"
+    },
+    "period": {
+      "id": "2025",
+      "en": "2025"
+    },
     "organization": {
       "id": "Universitas Andalas",
       "en": "Universitas Andalas"
     },
     "logo": "asset/logos/logo-unand-sm.webp",
     "logoAlt": "Logo Universitas Andalas",
-    "badge": {
-      "id": "Pengabdian Masyarakat (2025)",
-      "en": "Community Service (2025)"
-    },
     "role": {
       "id": "Sekretaris KKN Nagari Batu Banyak",
       "en": "Secretary of KKN Nagari Batu Banyak"
     },
     "location": {
       "id": "Kabupaten Solok, Sumatera Barat",
-      "en": "Kabupaten Solok, Sumatera Barat"
+      "en": "Kabupaten Solok, West Sumatra"
     },
     "responsibilities": {
       "id": [
@@ -100,25 +109,28 @@
   },
   {
     "id": "pom-fisip-unand",
-    "type": "organizational",
-    "period": "2024",
+    "category": "organizational",
+    "employmentType": {
+      "id": "Kepemimpinan Acara",
+      "en": "Event Leadership"
+    },
+    "period": {
+      "id": "2024",
+      "en": "2024"
+    },
     "organization": {
       "id": "BEM KM FISIP Unand",
       "en": "BEM KM FISIP Unand"
     },
     "logo": "asset/logos/logo-unand-sm.webp",
     "logoAlt": "Logo Universitas Andalas",
-    "badge": {
-      "id": "Kepemimpinan Acara (2024)",
-      "en": "Event Leadership (2024)"
-    },
     "role": {
       "id": "Ketua Pelaksana Pekan Olahraga Mahasiswa (POM)",
       "en": "Chief Organizer of Student Sports Week (POM)"
     },
     "location": {
       "id": "Fakultas Ilmu Sosial dan Ilmu Politik, Unand",
-      "en": "Fakultas Ilmu Sosial dan Ilmu Politik, Unand"
+      "en": "Faculty of Social and Political Sciences, Unand"
     },
     "responsibilities": {
       "id": [
@@ -133,18 +145,21 @@
   },
   {
     "id": "iapa-aiesec",
-    "type": "organizational",
-    "period": "2023",
+    "category": "organizational",
+    "employmentType": {
+      "id": "Konferensi & Organisasi",
+      "en": "Conference & Organization"
+    },
+    "period": {
+      "id": "2023",
+      "en": "2023"
+    },
     "organization": {
       "id": "IAPA & AIESEC in Unand",
       "en": "IAPA & AIESEC in Unand"
     },
     "logo": "asset/logos/logo-aiesec-sm.webp",
     "logoAlt": "Logo AIESEC",
-    "badge": {
-      "id": "Konferensi & Organisasi (2023)",
-      "en": "Conference & Organization (2023)"
-    },
     "role": {
       "id": "Asisten Logistik (IAPA) & Proyek Lokal Youthfest (AIESEC)",
       "en": "Logistics Assistant (IAPA) & Youthfest Local Project (AIESEC)"

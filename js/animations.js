@@ -52,7 +52,10 @@ export function showToast(message, type = 'success') {
 }
 
 export function initCounterObserver() {
-  const keyMetricsSection = document.querySelector('#tentang');
+  const keyMetricsSection =
+    document.querySelector('#hero-metrics') ||
+    document.querySelector('#hero') ||
+    document.querySelector('#tentang');
   if (!keyMetricsSection) return;
 
   const counters = keyMetricsSection.querySelectorAll('.counter-val');

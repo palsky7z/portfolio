@@ -1,5 +1,19 @@
 # Changelog
 
+## [2.3.0] - 2026-12-16 (Phase 3 — Personal Branding & Copywriting)
+
+### Added
+
+- Menambahkan section khusus **Tentang Saya (`#tentang`)** dengan biografi lengkap dan 3 pilar kompetensi (Inti, Pendukung, Tambahan).
+- Menambahkan section khusus **Pendidikan (`#pendidikan`)** untuk S1 Ilmu Administrasi Publik Universitas Andalas (IPK 3.78/4.00, Cum Laude, Nilai A Skripsi, Juara 2 Mengetik Cepat).
+- Menambahkan modul interaktif `js/skills.js` dengan filter kategori dan panel bukti penerapan kompetensi terhubung ke pengalaman & proyek.
+
+### Changed
+
+- Menyederhanakan Hero section dengan headline `Public Administration & Digital Operations`, paragraf pengantar yang bersih tanpa bold berlebihan, serta 3 CTA utama (`Unduh CV`, `Lihat Portofolio`, `Hubungi Saya`).
+- Memisahkan **Pengalaman Profesional** dan **Pengalaman Organisasi & Kepemimpinan** pada timeline `#pengalaman` dengan metadata jenis penugasan, periode, dan lokasi terverifikasi.
+- Memperbarui kamus `locales/id.json`, `locales/en.json`, serta data terpusat di `data/*.json` dan versi paket menjadi `2.3.0`.
+
 ## [2.2.0] - 2026-12-16 (Phase 2 — Performance & Responsive Optimization)
 
 ### Added
