@@ -1,0 +1,68 @@
+{
+  "version": "2.8.0",
+  "tracks": [
+    {
+      "id": "track-public-admin",
+      "domain": "public-administration",
+      "title": {
+        "id": "Fondasi Ilmu Administrasi Publik",
+        "en": "Public Administration Foundation"
+      },
+      "status": "completed",
+      "milestones": [
+        {
+          "id": "unand-sap",
+          "label": "Sarjana Administrasi Publik (S.AP) Universitas Andalas — IPK 3.78/4.00 (Cum Laude, Lulus Juli 2026)",
+          "completedDate": "2026-07-01",
+          "artifactRef": "#pendidikan"
+        }
+      ]
+    },
+    {
+      "id": "track-operations-bmn",
+      "domain": "data-operations",
+      "title": {
+        "id": "Tata Kelola Administrasi & Aset Negara",
+        "en": "Corporate Administration & State Asset Governance"
+      },
+      "status": "active",
+      "milestones": [
+        {
+          "id": "agro-muko-ops",
+          "label": "PT Agro Muko — Pengarsipan 200+ dokumen/bulan & optimasi Excel (-30% waktu pengecekan)",
+          "completedDate": null,
+          "artifactRef": "#pengalaman"
+        },
+        {
+          "id": "mkri-bmn",
+          "label": "Mahkamah Konstitusi RI (MagangHub) — Penatausahaan & verifikasi Barang Milik Negara (BMN)",
+          "completedDate": null,
+          "artifactRef": "#pengalaman"
+        }
+      ]
+    },
+    {
+      "id": "track-digital-ai",
+      "domain": "automation",
+      "title": {
+        "id": "Produktivitas Microsoft 365 & AI Workflow",
+        "en": "Microsoft 365 & AI Workflow Readiness"
+      },
+      "status": "completed",
+      "milestones": [
+        {
+          "id": "ms365-cert",
+          "label": "Coursera Microsoft 365 Fundamentals & Juara 2 Speed Typing (117 WPM, 98% akurasi)",
+          "completedDate": "2026-07-01",
+          "artifactRef": "#portofolio"
+        },
+        {
+          "id": "ai-creds",
+          "label": "Google Gemini Certified Student, Hacktiv8 Google AI, Dicoding AI Basics & ASEAN Digital Academy",
+          "completedDate": null,
+          "artifactRef": "#portofolio"
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.8.0] - 2026-12-16 (Verified Credentials, Learning Journey & References Transparency)
+
+### Added
+
+- Menambahkan registri verifikasi sertifikat (`data/certificate-verification.json`) serta penanda host penerbit resmi terverifikasi (`edu.google.accredible.com`, `coursera.org`, `students.hacktiv8.com`, `dicoding.com`, `ada.aseanfoundation.org`) pada 5 kartu sertifikat di tab Sertifikat.
+- Menambahkan blok **Alur Pengembangan Kompetensi (Learning Journey)** (`data/learning-journey.json`) di dalam `#pendidikan` yang memetakan progres terverifikasi dari Administrasi Publik Unand hingga tata kelola BMN & AI Workflow.
+- Menambahkan seksi `#rekomendasi` (`data/testimonials.json`, `enabled: false`, `items: []`) yang menjelaskan kebijakan verifikasi referensi secara transparan tanpa testimoni fiktif.
+
+### Changed
+
+- Menyelaraskan urutan `#rekomendasi` dalam `css/themes.css` untuk Recruiter Mode, melengkapi terjemahan `locales/id.json` & `locales/en.json`, serta menaikkan versi paket ke `2.8.0`.
+
 ## [2.7.0] - 2026-12-16 (Experience Polish, Planned Projects Roadmap & Career CV Focus)
 
 ### Added

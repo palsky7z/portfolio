@@ -128,7 +128,19 @@
     "roadmap_toggle_title": "Peta Rencana Proyek Mendatang (10 Konsep)",
     "roadmap_toggle_sub": "Disiapkan berbasis dataset simulasi & tidak dipublikasikan sebagai karya selesai hingga implementasi tuntas.",
     "roadmap_toggle_btn": "Lihat Peta Rencana",
-    "cv_focus_label": "Sesuaikan Fokus Ringkasan CV:"
+    "cv_focus_label": "Sesuaikan Fokus Ringkasan CV:",
+    "lj_title": "Alur Pengembangan Kompetensi (Learning Journey)",
+    "lj_t1_title": "1. Administrasi Publik",
+    "lj_t1_desc": "S1 Ilmu Administrasi Publik Unand (IPK 3.78/4.00 Cum Laude) & penelitian kualitas pelayanan publik.",
+    "lj_t2_title": "2. Tata Usaha & Aset BMN",
+    "lj_t2_desc": "Kearsipan 200+ dokumen/bln di PT Agro Muko hingga penatausahaan BMN di Mahkamah Konstitusi RI.",
+    "lj_t3_title": "3. Microsoft 365 & AI Workflow",
+    "lj_t3_desc": "Sertifikasi Microsoft 365 Fundamentals, 117 WPM (98%), serta kredensial Google AI, Hacktiv8, Dicoding, & ASEAN.",
+    "cert_verified_label": "Terverifikasi",
+    "rec_eyebrow": "Rekomendasi & Referensi Profesional",
+    "rec_title": "Verifikasi Referensi Instansi & Organisasi",
+    "rec_desc": "Sesuai prinsip integritas data, kutipan testimoni dan surat rekomendasi tertulis hanya dipublikasikan setelah memperoleh persetujuan tertulis narasumber. Daftar kontak referensi dari pembimbing magang maupun organisasi tersedia berdasarkan permintaan resmi proses rekrutmen.",
+    "rec_cta": "Ajukan Permintaan Referensi"
   },
   "typewriterPhrases": [
     "Public Administration & Digital Operations",

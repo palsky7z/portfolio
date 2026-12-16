@@ -67,8 +67,12 @@ html[data-mode='recruiter'] #tentang {
   order: 7;
 }
 
-html[data-mode='recruiter'] #kontak {
+html[data-mode='recruiter'] #rekomendasi {
   order: 8;
+}
+
+html[data-mode='recruiter'] #kontak {
+  order: 9;
 }
 
 /* Light Theme & Recruiter Light Surface Tokens */
@@ -94,7 +98,9 @@ html[data-theme='light'] footer {
 
 html[data-theme='light'] .bg-slate-950,
 html[data-theme='light'] .bg-slate-950\/90,
-html[data-theme='light'] .bg-slate-950\/80 {
+html[data-theme='light'] .bg-slate-950\/80,
+html[data-theme='light'] .bg-slate-950\/75,
+html[data-theme='light'] .bg-slate-950\/70 {
   background-color: #f8fafc !important;
 }
 
@@ -102,7 +108,9 @@ html[data-theme='light'] .bg-slate-900,
 html[data-theme='light'] .bg-slate-900\/90,
 html[data-theme='light'] .bg-slate-900\/85,
 html[data-theme='light'] .bg-slate-900\/80,
-html[data-theme='light'] .bg-slate-900\/70 {
+html[data-theme='light'] .bg-slate-900\/75,
+html[data-theme='light'] .bg-slate-900\/70,
+html[data-theme='light'] .bg-slate-900\/60 {
   background-color: #ffffff !important;
 }
 

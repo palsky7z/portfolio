@@ -128,7 +128,19 @@
     "roadmap_toggle_title": "Upcoming Project Roadmap (10 Planned Concepts)",
     "roadmap_toggle_sub": "Structured with simulated datasets only and excluded from completed portfolio claims until implemented.",
     "roadmap_toggle_btn": "View Planned Roadmap",
-    "cv_focus_label": "Tailor CV Summary Focus:"
+    "cv_focus_label": "Tailor CV Summary Focus:",
+    "lj_title": "Competency Progression (Learning Journey)",
+    "lj_t1_title": "1. Public Administration",
+    "lj_t1_desc": "B.A. Public Administration at Unand (GPA 3.78/4.00 Cum Laude) & public service quality thesis.",
+    "lj_t2_title": "2. Office Operations & State Assets (BMN)",
+    "lj_t2_desc": "200+ monthly documents archiving at PT Agro Muko to State Asset (BMN) governance at MKRI.",
+    "lj_t3_title": "3. Microsoft 365 & AI Workflow",
+    "lj_t3_desc": "Microsoft 365 Fundamentals certified, 117 WPM (98%), plus Google AI, Hacktiv8, Dicoding & ASEAN credentials.",
+    "cert_verified_label": "Verified",
+    "rec_eyebrow": "Professional Recommendations & References",
+    "rec_title": "Institutional & Organizational Reference Verification",
+    "rec_desc": "In line with data integrity standards, written endorsements and testimonials are published only with explicit author consent. Formal reference contacts from internship supervisors and organizations are available upon recruiter request.",
+    "rec_cta": "Request Professional References"
   },
   "typewriterPhrases": [
     "Public Administration & Digital Operations",

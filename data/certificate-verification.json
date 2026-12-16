@@ -1,0 +1,50 @@
+{
+  "version": "2.8.0",
+  "records": [
+    {
+      "certificateId": "google-gemini-student",
+      "issuer": "Google for Education",
+      "credentialCode": "351c3556-fa15-4c5a-adfc-04d9d3bafe79",
+      "verificationUrl": "https://edu.google.accredible.com/351c3556-fa15-4c5a-adfc-04d9d3bafe79",
+      "verificationHost": "edu.google.accredible.com",
+      "verificationMethod": "issuer_url",
+      "status": "verified"
+    },
+    {
+      "certificateId": "ms365-fundamentals",
+      "issuer": "Coursera",
+      "credentialCode": "0HQ10NFAJ27L",
+      "verificationUrl": "https://www.coursera.org/account/accomplishments/specialization/0HQ10NFAJ27L",
+      "verificationHost": "coursera.org",
+      "verificationMethod": "issuer_url",
+      "status": "verified"
+    },
+    {
+      "certificateId": "hacktiv8-google-ai",
+      "issuer": "Hacktiv8 Indonesia",
+      "credentialCode": "e1900ae5-a1ac-48b5-ba7e-92443c8950a4",
+      "verificationUrl": "https://students.hacktiv8.com/certificates/e1900ae5-a1ac-48b5-ba7e-92443c8950a4",
+      "verificationHost": "students.hacktiv8.com",
+      "verificationMethod": "issuer_url",
+      "status": "verified"
+    },
+    {
+      "certificateId": "dicoding-ai-basics",
+      "issuer": "Dicoding Academy",
+      "credentialCode": "MEPJMK32JP3V",
+      "verificationUrl": "https://www.dicoding.com/certificates/MEPJMK32JP3V",
+      "verificationHost": "dicoding.com",
+      "verificationMethod": "issuer_url",
+      "status": "verified"
+    },
+    {
+      "certificateId": "asean-ai-readiness",
+      "issuer": "ASEAN Foundation & LinkedIn (ASEAN Digital Academy)",
+      "credentialCode": "ADA-13",
+      "verificationUrl": "https://ada.aseanfoundation.org/account/certificate/13/eyJpdiI6Ik44QzFXb1RQbXlhRk1nYko0SFlraEE9PSIsInZhbHVlIjoiVmp2UGEyWlBNWURBRkpPV0NIV0JYUT09IiwibWFjIjoiMGRiMjgyOTYxZThjZTEyNTBmNzk3ZTU3Y2M0M2U2NmExMjA4MzI3OWYzNzkzYWFmOTY3YWE2OGRkMGE4ZDRlZiIsInRhZyI6IiJ9",
+      "verificationHost": "ada.aseanfoundation.org",
+      "verificationMethod": "issuer_url",
+      "status": "verified"
+    }
+  ]
+}
