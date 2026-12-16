@@ -1,0 +1,58 @@
+{
+  "version": "2.9.0",
+  "mode": "verified-methodology-notes",
+  "futureArticleSchema": "data/v3/insights.schema.json",
+  "notes": [
+    {
+      "id": "bmn-asset-governance",
+      "domain": "public-administration",
+      "sourceRef": "#pengalaman",
+      "locales": {
+        "id": {
+          "tag": "Tata Kelola Aset Negara",
+          "title": "Ketertiban Penatausahaan & Verifikasi BMN",
+          "summary": "Memastikan kesesuaian antara catatan administratif, pelabelan fisik, dan pelaporan mutasi aset agar dokumentasi instansi tetap akuntabel serta siap diaudit."
+        },
+        "en": {
+          "tag": "State Asset Governance",
+          "title": "Orderly BMN Registration & Verification",
+          "summary": "Maintaining alignment between administrative ledgers, physical tagging, and asset mutation reporting so institutional records remain audit-ready."
+        }
+      }
+    },
+    {
+      "id": "excel-archive-workflow",
+      "domain": "digital-operations",
+      "sourceRef": "#pengalaman",
+      "locales": {
+        "id": {
+          "tag": "Efisiensi Administrasi",
+          "title": "Standardisasi Formula Excel & Kearsipan Harian",
+          "summary": "Mengindeks arsip fisik-digital terstruktur untuk 200+ dokumen/bulan dan menerapkan formula rekap otomatis guna memangkas waktu pengecekan data hingga 30%."
+        },
+        "en": {
+          "tag": "Office Efficiency",
+          "title": "Structured Excel & Daily Document Archiving",
+          "summary": "Indexing 200+ monthly physical-digital documents and applying standardized Excel formulas to cut daily verification time by up to 30%."
+        }
+      }
+    },
+    {
+      "id": "service-quality-ai",
+      "domain": "public-administration",
+      "sourceRef": "#pendidikan",
+      "locales": {
+        "id": {
+          "tag": "Pelayanan Publik & AI",
+          "title": "Evaluasi Kualitas Layanan & Otomasi Dokumen",
+          "summary": "Menggabungkan kerangka evaluasi kepuasan masyarakat dari riset Administrasi Publik dengan Microsoft 365, Google Workspace, serta alur kerja AI secara terukur."
+        },
+        "en": {
+          "tag": "Public Service & AI",
+          "title": "Service Quality Evaluation & Workflow Automation",
+          "summary": "Combining Public Administration citizen satisfaction evaluation frameworks with Microsoft 365, Google Workspace, and practical AI automation."
+        }
+      }
+    }
+  ]
+}

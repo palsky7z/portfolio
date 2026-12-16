@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.9.0] - 2026-12-16 (Personalized Career Views, Methodology Insights & Portfolio PDF Export)
+
+### Added
+
+- Mengaktifkan **Jalur Karier (`Career View`)** (`Umum`, `CPNS / Pemerintah`, `BUMN / Korporat`, `Remote Ops`) di Pusat Kendali (`#dashboard-modal`) dan Command Palette (`js/preferences.js`, `js/navigation.js`, `js/main.js`) dengan persistensi `localStorage` (`ofal_career_view`) yang tersinkronisasi ke fokus ringkasan CV.
+- Menambahkan tombol **Ekspor PDF Ringkasan** di Pusat Kendali (`exportPortfolioPrintView` dari `js/v3-architecture.js`).
+- Menambahkan seksi `#wawasan` (**Catatan Praktik & Metodologi Profesional**) serta `data/insights.json` yang terikat erat pada praktik nyata di MKRI, PT Agro Muko, dan riset Administrasi Publik Unand tanpa metrik maupun artikel fiktif.
+
+### Changed
+
+- Memperbarui `css/themes.css` (`#wawasan` dalam Recruiter Mode), melengkapi kamus `locales/id.json` & `locales/en.json`, dan menaikkan versi paket menjadi `2.9.0`.
+
 ## [2.8.0] - 2026-12-16 (Verified Credentials, Learning Journey & References Transparency)
 
 ### Added

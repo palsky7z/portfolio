@@ -11,7 +11,10 @@ const STORAGE_KEYS = {
   mode: 'ofal_mode',
   theme: 'ofal_theme',
   motion: 'ofal_reduced_motion',
+  careerView: 'ofal_career_view',
 };
+
+const VALID_CAREER_VIEWS = ['general', 'cpns-gov', 'bumn', 'remote'];
 
 const systemThemeQuery =
   typeof window !== 'undefined' && window.matchMedia
@@ -27,6 +30,7 @@ let state = {
   mode: 'creative',
   theme: 'dark',
   motion: 'auto',
+  careerView: 'general',
 };
 
 function readStorage(key, fallback) {
@@ -80,6 +84,10 @@ function updatePreferenceButtons() {
   setActiveStyle(document.getElementById('pref-motion-auto'), state.motion === 'auto');
   setActiveStyle(document.getElementById('pref-motion-on'), state.motion === 'on');
   setActiveStyle(document.getElementById('pref-motion-off'), state.motion === 'off');
+
+  VALID_CAREER_VIEWS.forEach(viewKey => {
+    setActiveStyle(document.getElementById(`pref-career-${viewKey}`), state.careerView === viewKey);
+  });
 }
 
 export function applyPreferences(notify = false) {
@@ -89,6 +97,7 @@ export function applyPreferences(notify = false) {
   root.setAttribute('data-mode', resolved.mode);
   root.setAttribute('data-theme', resolved.resolvedTheme);
   root.setAttribute('data-reduced-motion', String(resolved.resolvedReducedMotion));
+  root.setAttribute('data-career-view', resolved.careerView);
 
   updatePreferenceButtons();
 
@@ -139,14 +148,34 @@ export function setMotionMode(motion, notify = true) {
   applyPreferences(notify);
 }
 
+export function setCareerView(careerView, notify = true) {
+  if (!VALID_CAREER_VIEWS.includes(careerView)) return;
+  state.careerView = careerView;
+  writeStorage(STORAGE_KEYS.careerView, careerView);
+  applyPreferences(false);
+
+  if (notify) {
+    const lang = getCurrentLang();
+    const labels = {
+      general: lang === 'en' ? 'General View' : 'Tampilan Umum',
+      'cpns-gov': lang === 'en' ? 'Government / CPNS Focus' : 'Fokus Instansi / CPNS',
+      bumn: lang === 'en' ? 'SOE & Corporate Focus' : 'Fokus BUMN & Korporat',
+      remote: lang === 'en' ? 'Remote Operations Focus' : 'Fokus Remote Operations',
+    };
+    showToast(labels[careerView] || careerView, 'info');
+  }
+}
+
 export function initPreferences() {
   const savedMode = readStorage(STORAGE_KEYS.mode, 'creative');
   const savedTheme = readStorage(STORAGE_KEYS.theme, 'dark');
   const savedMotion = readStorage(STORAGE_KEYS.motion, 'auto');
+  const savedCareerView = readStorage(STORAGE_KEYS.careerView, 'general');
 
   if (['creative', 'recruiter'].includes(savedMode)) state.mode = savedMode;
   if (['dark', 'light', 'system'].includes(savedTheme)) state.theme = savedTheme;
   if (['auto', 'on', 'off'].includes(savedMotion)) state.motion = savedMotion;
+  if (VALID_CAREER_VIEWS.includes(savedCareerView)) state.careerView = savedCareerView;
 
   systemThemeQuery.addEventListener?.('change', () => {
     if (state.theme === 'system') applyPreferences(false);

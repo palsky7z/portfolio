@@ -2,7 +2,7 @@
  * Main Application Entry Point — Portofolio Ofal (V3.0.0)
  */
 import { ANALYTICS_EVENTS, getAnalyticsSummary, initAnalytics, trackEvent } from './analytics.js';
-import { getV3ArchitectureStatus } from './v3-architecture.js';
+import { exportPortfolioPrintView, getV3ArchitectureStatus } from './v3-architecture.js';
 import { renderLucideIcons } from './lucide-icons.js';
 import { initParticles } from './particles.js';
 import {
@@ -14,7 +14,13 @@ import {
 import { getCurrentLang, initTranslation, setLanguage } from './translation.js';
 import { initPortfolio, openCaseStudy, switchPortfolioTab } from './portfolio.js';
 import { initSkills } from './skills.js';
-import { initPreferences, setExperienceMode, setMotionMode, setThemeMode } from './preferences.js';
+import {
+  initPreferences,
+  setCareerView,
+  setExperienceMode,
+  setMotionMode,
+  setThemeMode,
+} from './preferences.js';
 import {
   closeModal,
   copyEmail,
@@ -53,6 +59,18 @@ function bindUIActions() {
         break;
       case 'set-motion':
         setMotionMode(target, true);
+        break;
+      case 'set-career-view':
+        if (target) {
+          setCareerView(target, true);
+          setCvFocus(target);
+        }
+        break;
+      case 'export-portfolio-pdf':
+        trackEvent(ANALYTICS_EVENTS.CV_DOWNLOAD, { method: 'export_portfolio_pdf' });
+        closeModal('dashboard-modal');
+        openResumeModal();
+        setTimeout(() => exportPortfolioPrintView(), 120);
         break;
       case 'open-command-palette':
         toggleCommandPalette(true);
@@ -143,6 +161,7 @@ async function initApp() {
 Object.assign(window, {
   setLanguage,
   setExperienceMode,
+  setCareerView,
   setThemeMode,
   setMotionMode,
   toggleCommandPalette,

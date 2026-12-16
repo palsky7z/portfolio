@@ -140,7 +140,21 @@
     "rec_eyebrow": "Professional Recommendations & References",
     "rec_title": "Institutional & Organizational Reference Verification",
     "rec_desc": "In line with data integrity standards, written endorsements and testimonials are published only with explicit author consent. Formal reference contacts from internship supervisors and organizations are available upon recruiter request.",
-    "rec_cta": "Request Professional References"
+    "rec_cta": "Request Professional References",
+    "ins_eyebrow": "Practice Notes & Methodology",
+    "ins_title": "Professional Work Approach Summary",
+    "ins_badge": "Verified Practice Grounded",
+    "ins1_tag": "State Asset Governance",
+    "ins1_title": "Orderly BMN Registration & Verification",
+    "ins1_desc": "Aligning administrative ledgers, physical tagging, and asset mutation reports so institutional records remain transparent and audit-ready.",
+    "ins2_tag": "Office Efficiency",
+    "ins2_title": "Structured Excel & Daily Document Archiving",
+    "ins2_desc": "Indexing 200+ monthly physical-digital documents and applying standardized Excel formulas to cut daily verification time by up to 30%.",
+    "ins3_tag": "Public Service & AI",
+    "ins3_title": "Service Quality Evaluation & Automation",
+    "ins3_desc": "Integrating public service evaluation frameworks (Grade-A Undergraduate Thesis) with Microsoft 365, Google Workspace, and practical AI workflows.",
+    "cc_career_label": "Career View Preset",
+    "cc_export_pdf": "Export Summary PDF"
   },
   "typewriterPhrases": [
     "Public Administration & Digital Operations",

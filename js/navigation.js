@@ -3,7 +3,13 @@
  */
 import { runAlgorithmTrace, showToast } from './animations.js';
 import { openCaseStudy, switchPortfolioTab } from './portfolio.js';
-import { getPreferences, setExperienceMode, setMotionMode, setThemeMode } from './preferences.js';
+import {
+  getPreferences,
+  setCareerView,
+  setExperienceMode,
+  setMotionMode,
+  setThemeMode,
+} from './preferences.js';
 import { getCurrentLang, setLanguage } from './translation.js';
 
 const MODAL_IDS = ['case-study-modal', 'resume-modal', 'command-palette-modal', 'dashboard-modal'];
@@ -170,6 +176,30 @@ function getCommandItems() {
             : 'Pindah ke Recruiter Mode (Ringkas & Terang)',
       category: 'Mode',
       action: () => setExperienceMode(prefs.mode === 'recruiter' ? 'creative' : 'recruiter', true),
+    },
+    {
+      label: isEn ? 'Career View: Government / CPNS' : 'Jalur Karier: Instansi / CPNS',
+      category: 'Career',
+      action: () => {
+        setCareerView('cpns-gov', true);
+        setCvFocus('cpns-gov');
+      },
+    },
+    {
+      label: isEn ? 'Career View: BUMN / Corporate' : 'Jalur Karier: BUMN & Korporat',
+      category: 'Career',
+      action: () => {
+        setCareerView('bumn', true);
+        setCvFocus('bumn');
+      },
+    },
+    {
+      label: isEn ? 'Career View: Remote Operations' : 'Jalur Karier: Remote Operations',
+      category: 'Career',
+      action: () => {
+        setCareerView('remote', true);
+        setCvFocus('remote');
+      },
     },
     {
       label: isEn ? 'Theme: Light Mode' : 'Tema: Mode Terang (Light)',

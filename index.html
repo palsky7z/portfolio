@@ -2333,6 +2333,91 @@
         </div>
       </section>
 
+      <!-- V2.9.0: GROUNDED PRACTICE NOTES & INSIGHTS -->
+      <section
+        id="wawasan"
+        class="py-12 sm:py-16 border-t border-slate-800/60 bg-transparent relative overflow-hidden"
+      >
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+            <div>
+              <span
+                data-i18n="ins_eyebrow"
+                class="text-emerald-400 font-semibold text-xs sm:text-sm uppercase tracking-wider"
+              >
+                Catatan Praktik &amp; Metodologi
+              </span>
+              <h2 data-i18n="ins_title" class="text-xl sm:text-3xl font-extrabold text-white mt-1">
+                Ringkasan Pendekatan Kerja Profesional
+              </h2>
+            </div>
+            <span
+              data-i18n="ins_badge"
+              class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-900 border border-slate-800 text-[11px] text-slate-300 font-mono shrink-0"
+            >
+              <i data-lucide="book-text" class="w-3.5 h-3.5 text-emerald-400"></i>
+              Berbasis Praktik Terverifikasi
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <article
+              class="p-5 rounded-3xl bg-slate-900/80 border border-slate-800 hover:border-emerald-500/40 transition-colors space-y-2.5"
+            >
+              <span
+                data-i18n="ins1_tag"
+                class="inline-block px-2.5 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-300 text-[11px] font-semibold"
+              >
+                Tata Kelola Aset Negara
+              </span>
+              <h3 data-i18n="ins1_title" class="text-base font-bold text-white leading-snug">
+                Ketertiban Penatausahaan &amp; Verifikasi BMN
+              </h3>
+              <p data-i18n="ins1_desc" class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Memastikan kesesuaian catatan administratif, pelabelan fisik, dan pelaporan mutasi
+                aset pemerintahan agar dokumentasi instansi tetap akuntabel dan siap diaudit.
+              </p>
+            </article>
+
+            <article
+              class="p-5 rounded-3xl bg-slate-900/80 border border-slate-800 hover:border-teal-500/40 transition-colors space-y-2.5"
+            >
+              <span
+                data-i18n="ins2_tag"
+                class="inline-block px-2.5 py-0.5 rounded-full bg-teal-500/10 border border-teal-500/25 text-teal-300 text-[11px] font-semibold"
+              >
+                Efisiensi Administrasi
+              </span>
+              <h3 data-i18n="ins2_title" class="text-base font-bold text-white leading-snug">
+                Standardisasi Excel &amp; Kearsipan Harian
+              </h3>
+              <p data-i18n="ins2_desc" class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Mengindeks arsip fisik-digital untuk 200+ dokumen/bulan serta menerapkan rumus
+                rekapitulasi terstruktur untuk memangkas waktu verifikasi laporan harian hingga 30%.
+              </p>
+            </article>
+
+            <article
+              class="p-5 rounded-3xl bg-slate-900/80 border border-slate-800 hover:border-cyan-500/40 transition-colors space-y-2.5"
+            >
+              <span
+                data-i18n="ins3_tag"
+                class="inline-block px-2.5 py-0.5 rounded-full bg-cyan-500/10 border border-cyan-500/25 text-cyan-300 text-[11px] font-semibold"
+              >
+                Pelayanan Publik &amp; AI
+              </span>
+              <h3 data-i18n="ins3_title" class="text-base font-bold text-white leading-snug">
+                Evaluasi Kualitas Layanan &amp; Otomasi
+              </h3>
+              <p data-i18n="ins3_desc" class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Menyelaraskan kerangka evaluasi pelayanan publik (Skripsi Nilai A) dengan Microsoft
+                365, Google Workspace, serta alur kerja AI secara terukur.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <!-- V2.8.0: VERIFIED REFERENCES & RECOMMENDATIONS TRANSPARENCY -->
       <section
         id="rekomendasi"
@@ -3024,6 +3109,67 @@
                   </button>
                 </div>
               </div>
+            </div>
+
+            <!-- V2.9.0: Personalized Career View & Quick Portfolio PDF Export -->
+            <div
+              class="pt-3 border-t border-slate-800/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs"
+            >
+              <div class="space-y-1.5">
+                <div data-i18n="cc_career_label" class="font-semibold text-slate-300">
+                  Jalur Karier (Career View)
+                </div>
+                <div class="flex flex-wrap gap-1.5">
+                  <button
+                    type="button"
+                    id="pref-career-general"
+                    data-action="set-career-view"
+                    data-target="general"
+                    aria-pressed="true"
+                    class="px-2.5 py-1 rounded-xl text-[11px] font-bold bg-emerald-500 text-slate-950 transition-all"
+                  >
+                    Umum
+                  </button>
+                  <button
+                    type="button"
+                    id="pref-career-cpns-gov"
+                    data-action="set-career-view"
+                    data-target="cpns-gov"
+                    aria-pressed="false"
+                    class="px-2.5 py-1 rounded-xl text-[11px] font-semibold bg-slate-900 border border-slate-800 text-slate-300 hover:border-emerald-500/40 transition-all"
+                  >
+                    CPNS / Pemerintah
+                  </button>
+                  <button
+                    type="button"
+                    id="pref-career-bumn"
+                    data-action="set-career-view"
+                    data-target="bumn"
+                    aria-pressed="false"
+                    class="px-2.5 py-1 rounded-xl text-[11px] font-semibold bg-slate-900 border border-slate-800 text-slate-300 hover:border-emerald-500/40 transition-all"
+                  >
+                    BUMN / Korporat
+                  </button>
+                  <button
+                    type="button"
+                    id="pref-career-remote"
+                    data-action="set-career-view"
+                    data-target="remote"
+                    aria-pressed="false"
+                    class="px-2.5 py-1 rounded-xl text-[11px] font-semibold bg-slate-900 border border-slate-800 text-slate-300 hover:border-emerald-500/40 transition-all"
+                  >
+                    Remote Ops
+                  </button>
+                </div>
+              </div>
+              <button
+                type="button"
+                data-action="export-portfolio-pdf"
+                class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-slate-800 hover:bg-emerald-500 border border-slate-700 hover:border-emerald-400 text-slate-100 hover:text-slate-950 font-semibold text-xs transition-all shrink-0"
+              >
+                <i data-lucide="file-down" class="w-3.5 h-3.5"></i>
+                <span data-i18n="cc_export_pdf">Ekspor PDF Ringkasan</span>
+              </button>
             </div>
           </div>
 

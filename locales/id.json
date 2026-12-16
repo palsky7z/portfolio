@@ -140,7 +140,21 @@
     "rec_eyebrow": "Rekomendasi & Referensi Profesional",
     "rec_title": "Verifikasi Referensi Instansi & Organisasi",
     "rec_desc": "Sesuai prinsip integritas data, kutipan testimoni dan surat rekomendasi tertulis hanya dipublikasikan setelah memperoleh persetujuan tertulis narasumber. Daftar kontak referensi dari pembimbing magang maupun organisasi tersedia berdasarkan permintaan resmi proses rekrutmen.",
-    "rec_cta": "Ajukan Permintaan Referensi"
+    "rec_cta": "Ajukan Permintaan Referensi",
+    "ins_eyebrow": "Catatan Praktik & Metodologi",
+    "ins_title": "Ringkasan Pendekatan Kerja Profesional",
+    "ins_badge": "Berbasis Praktik Terverifikasi",
+    "ins1_tag": "Tata Kelola Aset Negara",
+    "ins1_title": "Ketertiban Penatausahaan & Verifikasi BMN",
+    "ins1_desc": "Memastikan kesesuaian catatan administratif, pelabelan fisik, dan pelaporan mutasi aset pemerintahan agar dokumentasi instansi tetap akuntabel dan siap diaudit.",
+    "ins2_tag": "Efisiensi Administrasi",
+    "ins2_title": "Standardisasi Excel & Kearsipan Harian",
+    "ins2_desc": "Mengindeks arsip fisik-digital untuk 200+ dokumen/bulan serta menerapkan rumus rekapitulasi terstruktur untuk memangkas waktu verifikasi laporan harian hingga 30%.",
+    "ins3_tag": "Pelayanan Publik & AI",
+    "ins3_title": "Evaluasi Kualitas Layanan & Otomasi",
+    "ins3_desc": "Menyelaraskan kerangka evaluasi pelayanan publik (Skripsi Nilai A) dengan Microsoft 365, Google Workspace, serta alur kerja AI secara terukur.",
+    "cc_career_label": "Jalur Karier (Career View)",
+    "cc_export_pdf": "Ekspor PDF Ringkasan"
   },
   "typewriterPhrases": [
     "Public Administration & Digital Operations",

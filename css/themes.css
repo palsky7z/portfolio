@@ -63,7 +63,7 @@ html[data-mode='recruiter'] #portofolio {
   order: 6;
 }
 
-html[data-mode='recruiter'] #tentang {
+html[data-mode='recruiter'] #wawasan {
   order: 7;
 }
 
@@ -71,8 +71,12 @@ html[data-mode='recruiter'] #rekomendasi {
   order: 8;
 }
 
-html[data-mode='recruiter'] #kontak {
+html[data-mode='recruiter'] #tentang {
   order: 9;
+}
+
+html[data-mode='recruiter'] #kontak {
+  order: 10;
 }
 
 /* Light Theme & Recruiter Light Surface Tokens */
