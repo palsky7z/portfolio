@@ -1638,193 +1638,230 @@
           </div>
 
           <!-- TAB 1: PROYEK -->
-          <div
-            id="tab-panel-projects"
-            class="portfolio-tab-panel grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto"
-          >
-            <!-- Card 1: Ronswid Shop -->
-            <article
-              class="group bg-slate-900/80 border border-slate-800 hover:border-emerald-500/50 rounded-3xl p-6 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 shadow-xl"
+          <div id="tab-panel-projects" class="portfolio-tab-panel max-w-5xl mx-auto space-y-6">
+            <!-- Gallery Search & Filter Toolbar -->
+            <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-4 space-y-3.5">
+              <div
+                class="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center justify-between"
+              >
+                <div class="relative flex-1">
+                  <i
+                    data-lucide="search"
+                    class="w-4 h-4 text-emerald-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+                  ></i>
+                  <input
+                    id="project-search-input"
+                    type="search"
+                    aria-label="Cari proyek portofolio"
+                    placeholder="Cari proyek, kategori, atau perangkat..."
+                    class="w-full pl-10 pr-4 py-2 rounded-xl bg-slate-950 border border-slate-800 focus:border-emerald-500/60 focus:outline-none text-xs sm:text-sm text-slate-100 placeholder-slate-500"
+                  />
+                </div>
+                <button
+                  type="button"
+                  id="project-featured-btn"
+                  class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold transition-all bg-slate-900 border border-slate-800 text-slate-300 hover:border-amber-400/40 shrink-0"
+                >
+                  <i data-lucide="star" class="w-3.5 h-3.5"></i>
+                  <span data-i18n="proj_featured_btn">Proyek Unggulan</span>
+                </button>
+              </div>
+
+              <div
+                id="project-category-filters"
+                class="flex flex-wrap gap-2"
+                aria-label="Filter kategori proyek"
+              ></div>
+            </div>
+
+            <div
+              id="project-gallery-grid"
+              class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto"
             >
-              <div>
-                <div class="flex items-center justify-between mb-5">
-                  <div
-                    class="w-12 h-12 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400"
-                  >
-                    <i data-lucide="shopping-bag" class="w-6 h-6"></i>
-                  </div>
-                  <span
-                    class="px-3 py-1 rounded-full bg-slate-800 text-emerald-300 text-xs font-medium"
-                  >
-                    E-Commerce
-                  </span>
-                </div>
-
-                <h3
-                  class="text-xl font-bold text-white group-hover:text-emerald-400 transition-colors"
-                >
-                  Ronswid Shop
-                </h3>
-                <p data-i18n="proj1_desc" class="text-slate-400 text-sm leading-relaxed mt-2.5">
-                  Sistem operasional toko ritel daring terpadu yang mengintegrasikan kurasi katalog
-                  produk pilihan, otomatisasi alur pesanan, serta strategi optimasi konversi
-                  pelanggan.
-                </p>
-
-                <div
-                  class="mt-4 p-3 rounded-2xl bg-slate-950/80 border border-slate-800/90 flex items-center gap-3"
-                >
-                  <i data-lucide="bar-chart-3" class="w-5 h-5 text-emerald-400 shrink-0"></i>
-                  <div class="text-xs">
-                    <span data-i18n="proj1_metric_title" class="text-slate-200 font-semibold">
-                      100% Bebas Risiko Stok Mati
-                    </span>
-                    <span data-i18n="proj1_metric_sub" class="block text-slate-400">
-                      Sinkronisasi katalog &amp; pelacakan resi otomatis
-                    </span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="pt-6 mt-6 border-t border-slate-800/80">
-                <div class="flex flex-wrap gap-1.5 mb-4">
-                  <span class="px-2.5 py-1 rounded-lg bg-slate-800/90 text-slate-300 text-xs">
-                    Tokopedia
-                  </span>
-                  <span class="px-2.5 py-1 rounded-lg bg-slate-800/90 text-slate-300 text-xs">
-                    TikTok Shop
-                  </span>
-                </div>
-                <div class="grid grid-cols-2 gap-2">
-                  <button
-                    data-action="open-case-study"
-                    data-target="ronswid"
-                    class="w-full py-3 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold text-xs flex items-center justify-center gap-1.5 transition-all"
-                  >
-                    <i data-lucide="layers" class="w-3.5 h-3.5"></i>
-                    <span data-i18n="btn_case_study">Studi Kasus</span>
-                  </button>
-                  <a
-                    href="https://www.tokopedia.com/ronswid-shop"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="w-full py-3 px-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs flex items-center justify-center gap-1.5 transition-all"
-                  >
-                    <span>Tokopedia</span>
-                    <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-                  </a>
-                </div>
-              </div>
-            </article>
-
-            <!-- Card 2: Giovedi Store -->
-            <article
-              class="group bg-slate-900/80 border border-slate-800 hover:border-emerald-500/50 rounded-3xl p-6 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 shadow-xl"
-            >
-              <div>
-                <div class="flex items-center justify-between mb-5">
-                  <div
-                    class="w-12 h-12 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400"
-                  >
-                    <i data-lucide="palette" class="w-6 h-6"></i>
-                  </div>
-                  <span
-                    class="px-3 py-1 rounded-full bg-slate-800 text-emerald-300 text-xs font-medium"
-                  >
-                    Digital Services &amp; Branding
-                  </span>
-                </div>
-
-                <h3
-                  class="text-xl font-bold text-white group-hover:text-emerald-400 transition-colors"
-                >
-                  Giovedi Store
-                </h3>
-                <p class="text-slate-400 text-sm leading-relaxed mt-2.5">
-                  Penyedia layanan produk digital mencakup top up game online, langganan aplikasi
-                  premium, layanan sosial media, serta jasa desain identitas visual bagi komunitas
-                  esports dan kreator konten.
-                </p>
-
-                <div
-                  class="mt-4 p-3 rounded-2xl bg-slate-950/80 border border-slate-800/90 flex items-center gap-3"
-                >
-                  <i data-lucide="zap" class="w-5 h-5 text-emerald-400 shrink-0"></i>
-                  <div class="text-xs">
-                    <span class="text-slate-200 font-semibold">
-                      Layanan Instan &amp; Klien Esports
-                    </span>
-                    <span class="block text-slate-400">
-                      ZALTAR, YWF ESPORT, PBSG &amp; repeat order tinggi
-                    </span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="pt-6 mt-6 border-t border-slate-800/80">
-                <div class="flex flex-wrap gap-1.5 mb-4">
-                  <span class="px-2.5 py-1 rounded-lg bg-slate-800/90 text-slate-300 text-xs">
-                    Photoshop
-                  </span>
-                  <span class="px-2.5 py-1 rounded-lg bg-slate-800/90 text-slate-300 text-xs">
-                    CorelDraw
-                  </span>
-                  <span class="px-2.5 py-1 rounded-lg bg-slate-800/90 text-slate-300 text-xs">
-                    Digital Fulfillment
-                  </span>
-                </div>
-                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                  <button
-                    data-action="open-case-study"
-                    data-target="giovedi"
-                    class="py-2.5 px-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold text-xs flex items-center justify-center gap-1 transition-all"
-                  >
-                    <i data-lucide="layers" class="w-3.5 h-3.5"></i>
-                    <span>Detail</span>
-                  </button>
-                  <a
-                    href="https://giovedistore.com/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="py-2.5 px-2 rounded-xl bg-slate-800 hover:bg-emerald-500 text-slate-100 hover:text-slate-950 font-semibold text-xs flex items-center justify-center gap-1 transition-all"
-                  >
-                    <i data-lucide="globe" class="w-3.5 h-3.5 shrink-0"></i>
-                    <span>Web</span>
-                  </a>
-                  <a
-                    href="https://www.instagram.com/giovedistore_"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="py-2.5 px-2 rounded-xl bg-slate-800 hover:bg-emerald-500 text-slate-100 hover:text-slate-950 font-semibold text-xs flex items-center justify-center gap-1 transition-all"
-                  >
-                    <svg
-                      class="w-3.5 h-3.5 shrink-0"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
+              <!-- Card 1: Ronswid Shop -->
+              <article
+                class="group bg-slate-900/80 border border-slate-800 hover:border-emerald-500/50 rounded-3xl p-6 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 shadow-xl"
+              >
+                <div>
+                  <div class="flex items-center justify-between mb-5">
+                    <div
+                      class="w-12 h-12 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400"
                     >
-                      <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
-                      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-                      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
-                    </svg>
-                    <span>IG</span>
-                  </a>
-                  <a
-                    href="https://www.tiktok.com/@giovedi.store"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="py-2.5 px-2 rounded-xl bg-slate-800 hover:bg-emerald-500 text-slate-100 hover:text-slate-950 font-semibold text-xs flex items-center justify-center gap-1 transition-all"
+                      <i data-lucide="shopping-bag" class="w-6 h-6"></i>
+                    </div>
+                    <span
+                      class="px-3 py-1 rounded-full bg-slate-800 text-emerald-300 text-xs font-medium"
+                    >
+                      E-Commerce
+                    </span>
+                  </div>
+
+                  <h3
+                    class="text-xl font-bold text-white group-hover:text-emerald-400 transition-colors"
                   >
-                    <i data-lucide="music-2" class="w-3.5 h-3.5 shrink-0"></i>
-                    <span>TikTok</span>
-                  </a>
+                    Ronswid Shop
+                  </h3>
+                  <p data-i18n="proj1_desc" class="text-slate-400 text-sm leading-relaxed mt-2.5">
+                    Sistem operasional toko ritel daring terpadu yang mengintegrasikan kurasi
+                    katalog produk pilihan, otomatisasi alur pesanan, serta strategi optimasi
+                    konversi pelanggan.
+                  </p>
+
+                  <div
+                    class="mt-4 p-3 rounded-2xl bg-slate-950/80 border border-slate-800/90 flex items-center gap-3"
+                  >
+                    <i data-lucide="bar-chart-3" class="w-5 h-5 text-emerald-400 shrink-0"></i>
+                    <div class="text-xs">
+                      <span data-i18n="proj1_metric_title" class="text-slate-200 font-semibold">
+                        100% Bebas Risiko Stok Mati
+                      </span>
+                      <span data-i18n="proj1_metric_sub" class="block text-slate-400">
+                        Sinkronisasi katalog &amp; pelacakan resi otomatis
+                      </span>
+                    </div>
+                  </div>
                 </div>
-              </div>
-            </article>
+
+                <div class="pt-6 mt-6 border-t border-slate-800/80">
+                  <div class="flex flex-wrap gap-1.5 mb-4">
+                    <span class="px-2.5 py-1 rounded-lg bg-slate-800/90 text-slate-300 text-xs">
+                      Tokopedia
+                    </span>
+                    <span class="px-2.5 py-1 rounded-lg bg-slate-800/90 text-slate-300 text-xs">
+                      TikTok Shop
+                    </span>
+                  </div>
+                  <div class="grid grid-cols-2 gap-2">
+                    <button
+                      data-action="open-case-study"
+                      data-target="ronswid"
+                      class="w-full py-3 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold text-xs flex items-center justify-center gap-1.5 transition-all"
+                    >
+                      <i data-lucide="layers" class="w-3.5 h-3.5"></i>
+                      <span data-i18n="btn_case_study">Studi Kasus</span>
+                    </button>
+                    <a
+                      href="https://www.tokopedia.com/ronswid-shop"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="w-full py-3 px-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs flex items-center justify-center gap-1.5 transition-all"
+                    >
+                      <span>Tokopedia</span>
+                      <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Card 2: Giovedi Store -->
+              <article
+                class="group bg-slate-900/80 border border-slate-800 hover:border-emerald-500/50 rounded-3xl p-6 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 shadow-xl"
+              >
+                <div>
+                  <div class="flex items-center justify-between mb-5">
+                    <div
+                      class="w-12 h-12 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400"
+                    >
+                      <i data-lucide="palette" class="w-6 h-6"></i>
+                    </div>
+                    <span
+                      class="px-3 py-1 rounded-full bg-slate-800 text-emerald-300 text-xs font-medium"
+                    >
+                      Digital Services &amp; Branding
+                    </span>
+                  </div>
+
+                  <h3
+                    class="text-xl font-bold text-white group-hover:text-emerald-400 transition-colors"
+                  >
+                    Giovedi Store
+                  </h3>
+                  <p class="text-slate-400 text-sm leading-relaxed mt-2.5">
+                    Penyedia layanan produk digital mencakup top up game online, langganan aplikasi
+                    premium, layanan sosial media, serta jasa desain identitas visual bagi komunitas
+                    esports dan kreator konten.
+                  </p>
+
+                  <div
+                    class="mt-4 p-3 rounded-2xl bg-slate-950/80 border border-slate-800/90 flex items-center gap-3"
+                  >
+                    <i data-lucide="zap" class="w-5 h-5 text-emerald-400 shrink-0"></i>
+                    <div class="text-xs">
+                      <span class="text-slate-200 font-semibold">
+                        Layanan Instan &amp; Klien Esports
+                      </span>
+                      <span class="block text-slate-400">
+                        ZALTAR, YWF ESPORT, PBSG &amp; repeat order tinggi
+                      </span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="pt-6 mt-6 border-t border-slate-800/80">
+                  <div class="flex flex-wrap gap-1.5 mb-4">
+                    <span class="px-2.5 py-1 rounded-lg bg-slate-800/90 text-slate-300 text-xs">
+                      Photoshop
+                    </span>
+                    <span class="px-2.5 py-1 rounded-lg bg-slate-800/90 text-slate-300 text-xs">
+                      CorelDraw
+                    </span>
+                    <span class="px-2.5 py-1 rounded-lg bg-slate-800/90 text-slate-300 text-xs">
+                      Digital Fulfillment
+                    </span>
+                  </div>
+                  <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                    <button
+                      data-action="open-case-study"
+                      data-target="giovedi"
+                      class="py-2.5 px-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-semibold text-xs flex items-center justify-center gap-1 transition-all"
+                    >
+                      <i data-lucide="layers" class="w-3.5 h-3.5"></i>
+                      <span>Detail</span>
+                    </button>
+                    <a
+                      href="https://giovedistore.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="py-2.5 px-2 rounded-xl bg-slate-800 hover:bg-emerald-500 text-slate-100 hover:text-slate-950 font-semibold text-xs flex items-center justify-center gap-1 transition-all"
+                    >
+                      <i data-lucide="globe" class="w-3.5 h-3.5 shrink-0"></i>
+                      <span>Web</span>
+                    </a>
+                    <a
+                      href="https://www.instagram.com/giovedistore_"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="py-2.5 px-2 rounded-xl bg-slate-800 hover:bg-emerald-500 text-slate-100 hover:text-slate-950 font-semibold text-xs flex items-center justify-center gap-1 transition-all"
+                    >
+                      <svg
+                        class="w-3.5 h-3.5 shrink-0"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                      </svg>
+                      <span>IG</span>
+                    </a>
+                    <a
+                      href="https://www.tiktok.com/@giovedi.store"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="py-2.5 px-2 rounded-xl bg-slate-800 hover:bg-emerald-500 text-slate-100 hover:text-slate-950 font-semibold text-xs flex items-center justify-center gap-1 transition-all"
+                    >
+                      <i data-lucide="music-2" class="w-3.5 h-3.5 shrink-0"></i>
+                      <span>TikTok</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
           </div>
 
           <!-- TAB 2: SERTIFIKAT -->

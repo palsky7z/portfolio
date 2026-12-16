@@ -101,11 +101,11 @@ async function initApp() {
   initCounterObserver();
   initTypewriter();
   initRippleEffect();
-  initPortfolio();
   bindUIActions();
 
   await initTranslation();
   await initSkills();
+  await initPortfolio();
 }
 
 // Expose global helpers for backward compatibility

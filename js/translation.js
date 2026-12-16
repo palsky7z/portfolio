@@ -73,6 +73,14 @@ export async function setLanguage(lang, options = {}) {
     mobBtn.textContent = lang.toUpperCase();
   }
 
+  const projectSearchEl = document.getElementById('project-search-input');
+  if (projectSearchEl) {
+    projectSearchEl.placeholder =
+      lang === 'en'
+        ? 'Search projects, categories, or tools...'
+        : 'Cari proyek, kategori, atau perangkat...';
+  }
+
   try {
     localStorage.setItem('ofal_lang', lang);
   } catch (e) {}

@@ -1,98 +1,580 @@
 {
-  "ronswid": {
-    "id": "ronswid",
-    "name": "Ronswid Shop",
-    "category": "E-Commerce",
-    "previewAvif": "asset/projects/preview-ronswid.avif",
-    "previewWebp": "asset/projects/preview-ronswid.webp",
-    "previewImg": "asset/projects/preview-ronswid.png",
-    "links": {
-      "tokopedia": "https://www.tokopedia.com/ronswid-shop"
-    },
-    "locales": {
-      "id": {
-        "badge": "E-Commerce & Dropshipping Operations",
-        "title": "Ronswid Shop: Sistem Ritel Daring Tanpa Stok Fisik",
-        "problem": "Memulai bisnis ritel daring membutuhkan modal inventaris besar dan risiko penumpukan barang tidak terjual, sementara pencatatan pesanan manual rawan menyebabkan keterlambatan input resi pengiriman.",
-        "process": "Merancang alur kerja dropshipping terintegrasi dengan pemasok terverifikasi, menyusun katalog produk berkonversi tinggi, dan membangun spreadsheet pelacakan pesanan otomatis dari pembayaran hingga pengiriman.",
-        "outcome": "Berhasil menjalankan operasional toko dengan 0% risiko inventaris mati, memangkas waktu pemrosesan pesanan menjadi di bawah 15 menit per transaksi, dan menjaga tingkat kepuasan pembeli tetap optimal.",
-        "metrics": [
-          "0% Risiko Stok Mati",
-          "< 15 Menit Proses Order",
-          "100% Pelacakan Terdigitalisasi"
-        ],
-        "tools": [
-          "Marketplace Management",
-          "Google Sheets Automation",
-          "Canva Visual Assets",
-          "Customer CRM"
-        ]
+  "categories": [
+    { "id": "all", "label": { "id": "Semua", "en": "All" } },
+    { "id": "administration", "label": { "id": "Administrasi", "en": "Administration" } },
+    { "id": "data-analysis", "label": { "id": "Analisis Data", "en": "Data Analysis" } },
+    { "id": "excel", "label": { "id": "Microsoft Excel", "en": "Microsoft Excel" } },
+    { "id": "asset-management", "label": { "id": "Manajemen Aset", "en": "Asset Management" } },
+    { "id": "automation", "label": { "id": "Otomasi", "en": "Automation" } },
+    { "id": "ecommerce", "label": { "id": "E-Commerce", "en": "E-Commerce" } },
+    { "id": "web-dev", "label": { "id": "Pengembangan Web", "en": "Web Development" } },
+    { "id": "graphic-design", "label": { "id": "Desain Grafis", "en": "Graphic Design" } }
+  ],
+  "projects": [
+    {
+      "id": "ronswid",
+      "status": "completed",
+      "featured": true,
+      "icon": "shopping-bag",
+      "categories": ["ecommerce", "excel", "automation", "administration"],
+      "primaryCategory": { "id": "E-Commerce", "en": "E-Commerce" },
+      "previewAvif": "asset/projects/preview-ronswid.avif",
+      "previewWebp": "asset/projects/preview-ronswid.webp",
+      "previewImg": "asset/projects/preview-ronswid.png",
+      "links": {
+        "liveDemo": "https://www.tokopedia.com/ronswid-shop",
+        "liveLabel": { "id": "Tokopedia", "en": "Tokopedia" },
+        "github": null,
+        "documentation": null
       },
-      "en": {
-        "badge": "E-Commerce & Dropshipping Operations",
-        "title": "Ronswid Shop: Zero-Inventory Online Retail System",
-        "problem": "Launching an online retail store typically requires heavy inventory capital and risks unsold stock, while manual order entry often delays shipment tracking updates.",
-        "process": "Designed a dropshipping workflow integrated with verified suppliers, structured high-converting product catalogs, and built automated order-tracking spreadsheets from checkout to delivery.",
-        "outcome": "Operated the store with 0% dead-stock risk, cut order processing time to under 15 minutes per transaction, and maintained high customer satisfaction.",
-        "metrics": ["0% Dead-Stock Risk", "< 15 Min Order Processing", "100% Digital Tracking"],
-        "tools": [
-          "Marketplace Management",
-          "Google Sheets Automation",
-          "Canva Visual Assets",
-          "Customer CRM"
-        ]
+      "sampleFiles": [],
+      "locales": {
+        "id": {
+          "name": "Ronswid Shop",
+          "badge": "E-Commerce & Dropshipping Operations",
+          "title": "Ronswid Shop: Sistem Ritel Daring Tanpa Stok Fisik",
+          "description": "Sistem operasional toko ritel daring terpadu yang mengintegrasikan kurasi katalog produk pilihan, otomatisasi alur pesanan, serta strategi optimasi konversi pelanggan.",
+          "highlightTitle": "100% Bebas Risiko Stok Mati",
+          "highlightSub": "Sinkronisasi katalog & pelacakan resi otomatis",
+          "problem": "Memulai bisnis ritel daring membutuhkan modal inventaris besar dan risiko penumpukan barang tidak terjual, sementara pencatatan pesanan manual rawan menyebabkan keterlambatan input resi pengiriman.",
+          "objective": "Membangun operasional toko ritel daring tanpa modal stok fisik dengan alur pencatatan pesanan dan pemantauan resi yang tertib serta minim kesalahan.",
+          "responsibilities": [
+            "Kurasi katalog produk dan koordinasi keandalan pemasok terverifikasi.",
+            "Penyusunan alur kerja pemrosesan pesanan dari pembayaran hingga pembaruan resi.",
+            "Pengelolaan spreadsheet pelacakan transaksi serta layanan pelanggan."
+          ],
+          "process": "Merancang alur kerja dropshipping terintegrasi dengan pemasok terverifikasi, menyusun katalog produk berkonversi tinggi, dan membangun spreadsheet pelacakan pesanan otomatis dari pembayaran hingga pengiriman.",
+          "outcome": "Berhasil menjalankan operasional toko dengan 0% risiko inventaris mati, memangkas waktu pemrosesan pesanan menjadi di bawah 15 menit per transaksi, dan menjaga tingkat kepuasan pembeli tetap optimal.",
+          "lessonsLearned": "Standardisasi format input pesanan dan verifikasi stok pemasok sebelum promosi sangat menentukan ketepatan waktu pengiriman serta kepercayaan pelanggan.",
+          "metrics": [
+            "0% Risiko Stok Mati",
+            "< 15 Menit Proses Order",
+            "100% Pelacakan Terdigitalisasi"
+          ],
+          "tools": [
+            "Marketplace Management",
+            "Google Sheets Automation",
+            "Canva Visual Assets",
+            "Customer CRM"
+          ],
+          "tags": ["Tokopedia", "TikTok Shop", "Google Sheets"]
+        },
+        "en": {
+          "name": "Ronswid Shop",
+          "badge": "E-Commerce & Dropshipping Operations",
+          "title": "Ronswid Shop: Zero-Inventory Online Retail System",
+          "description": "An integrated online retail operating system combining curated product catalogs, automated order fulfillment workflows, and customer conversion optimization.",
+          "highlightTitle": "100% Zero-Inventory Risk",
+          "highlightSub": "Automated catalog sync & shipment tracking",
+          "problem": "Launching an online retail store typically requires heavy inventory capital and risks unsold stock, while manual order entry often delays shipment tracking updates.",
+          "objective": "Establish a zero-inventory online retail operation with structured order tracking and accurate fulfillment updates.",
+          "responsibilities": [
+            "Curated product catalogs and coordinated with verified suppliers.",
+            "Designed end-to-end order processing workflows from checkout to shipment updates.",
+            "Maintained automated order-tracking spreadsheets and customer support."
+          ],
+          "process": "Designed a dropshipping workflow integrated with verified suppliers, structured high-converting product catalogs, and built automated order-tracking spreadsheets from checkout to delivery.",
+          "outcome": "Operated the store with 0% dead-stock risk, cut order processing time to under 15 minutes per transaction, and maintained high customer satisfaction.",
+          "lessonsLearned": "Standardizing order intake templates and verifying supplier availability prior to promotions keeps delivery timelines reliable.",
+          "metrics": ["0% Dead-Stock Risk", "< 15 Min Order Processing", "100% Digital Tracking"],
+          "tools": [
+            "Marketplace Management",
+            "Google Sheets Automation",
+            "Canva Visual Assets",
+            "Customer CRM"
+          ],
+          "tags": ["Tokopedia", "TikTok Shop", "Google Sheets"]
+        }
+      }
+    },
+    {
+      "id": "giovedi",
+      "status": "completed",
+      "featured": true,
+      "icon": "palette",
+      "categories": ["ecommerce", "graphic-design", "web-dev"],
+      "primaryCategory": {
+        "id": "Digital Services & Branding",
+        "en": "Digital Services & Branding"
+      },
+      "previewAvif": "asset/projects/preview-giovedi.avif",
+      "previewWebp": "asset/projects/preview-giovedi.webp",
+      "previewImg": "asset/projects/preview-giovedi.png",
+      "links": {
+        "liveDemo": "https://giovedistore.com/",
+        "liveLabel": { "id": "Website", "en": "Website" },
+        "instagram": "https://www.instagram.com/giovedistore_",
+        "tiktok": "https://www.tiktok.com/@giovedi.store",
+        "github": null,
+        "documentation": null
+      },
+      "sampleFiles": [],
+      "locales": {
+        "id": {
+          "name": "Giovedi Store",
+          "badge": "Digital Services & Visual Branding",
+          "title": "Giovedi Store: Layanan Mikrotransaksi & Desain Identitas",
+          "description": "Penyedia layanan produk digital mencakup top up game online, langganan aplikasi premium, layanan sosial media, serta jasa desain identitas visual bagi komunitas esports dan kreator konten.",
+          "highlightTitle": "Layanan Instan & Klien Esports",
+          "highlightSub": "ZALTAR, YWF ESPORT, PBSG & repeat order tinggi",
+          "problem": "Komunitas gim dan kreator digital membutuhkan layanan transaksi produk digital yang instan sekaligus desain logo/identitas visual yang profesional dengan harga terjangkau dan pengerjaan cepat.",
+          "objective": "Menyediakan layanan mikrotransaksi digital berkecepatan tinggi sekaligus jasa desain identitas visual yang konsisten bagi komunitas esports dan kreator.",
+          "responsibilities": [
+            "Pengelolaan pemenuhan produk digital serta katalog layanan pada website dan media sosial.",
+            "Perancangan aset logo tim esports, banner, dan identitas visual menggunakan Adobe Photoshop dan CorelDraw.",
+            "Penanganan komunikasi klien, revisi desain, dan retensi pelanggan komunitas."
+          ],
+          "process": "Menggabungkan sistem pemenuhan produk digital (top-up & voucher) dengan layanan desain grafis kustom menggunakan Adobe Photoshop dan CorelDraw berbasis template modular untuk mempercepat revisi.",
+          "outcome": "Menyelesaikan lebih dari 150+ transaksi produk digital dan proyek identitas visual (clan logo, banner, dan aset sosial media) dengan tingkat repeat order tinggi dari pelanggan komunitas.",
+          "lessonsLearned": "Pendekatan template modular pada CorelDraw dan Photoshop mempercepat waktu pengerjaan tanpa mengorbankan keunikan identitas visual setiap klien.",
+          "metrics": [
+            "150+ Transaksi & Aset",
+            "Pengiriman Instan < 5 Menit",
+            "High Repeat Client Rate"
+          ],
+          "tools": [
+            "Adobe Photoshop",
+            "CorelDraw",
+            "WhatsApp Business Catalog",
+            "Digital Payment Gateway"
+          ],
+          "tags": ["Photoshop", "CorelDraw", "Web"]
+        },
+        "en": {
+          "name": "Giovedi Store",
+          "badge": "Digital Services & Visual Branding",
+          "title": "Giovedi Store: Micro-Transactions & Visual Identity Design",
+          "description": "Digital services brand covering online game top-ups, premium app subscriptions, social media services, and custom visual identity design for esports communities and content creators.",
+          "highlightTitle": "Instant Service & Esports Clients",
+          "highlightSub": "ZALTAR, YWF ESPORT, PBSG & strong repeat orders",
+          "problem": "Gaming communities and digital creators need instant digital product fulfillment alongside affordable, fast-turnaround logo and visual identity design.",
+          "objective": "Deliver sub-5-minute digital fulfillment paired with modular, repeatable visual branding workflows.",
+          "responsibilities": [
+            "Operated digital fulfillment pipelines and service catalogs across web and social channels.",
+            "Designed custom esports logos, banners, and social assets in Adobe Photoshop and CorelDraw.",
+            "Managed client onboarding, design revisions, and repeat-customer relationships."
+          ],
+          "process": "Combined digital fulfillment (top-ups & vouchers) with custom graphic design using Adobe Photoshop and CorelDraw modular templates to accelerate revisions.",
+          "outcome": "Completed 150+ digital transactions and visual identity projects (clan logos, banners, social assets) with a strong repeat-order rate.",
+          "lessonsLearned": "Modular design templates in CorelDraw and Photoshop substantially cut revision turnaround while keeping each team identity distinct.",
+          "metrics": [
+            "150+ Transactions & Assets",
+            "Instant Delivery < 5 Min",
+            "High Repeat Client Rate"
+          ],
+          "tools": [
+            "Adobe Photoshop",
+            "CorelDraw",
+            "WhatsApp Business Catalog",
+            "Digital Payment Gateway"
+          ],
+          "tags": ["Photoshop", "CorelDraw", "Web"]
+        }
+      }
+    },
+    {
+      "id": "asset-inventory-dashboard",
+      "status": "planned",
+      "featured": false,
+      "simulatedDatasetOnly": true,
+      "categories": ["asset-management", "administration", "data-analysis"],
+      "previewImg": null,
+      "links": { "liveDemo": null, "github": null, "documentation": null },
+      "sampleFiles": [],
+      "locales": {
+        "id": {
+          "name": "Asset Inventory Management Dashboard",
+          "badge": "Rencana Proyek • Dataset Simulasi",
+          "title": "Asset Inventory Management Dashboard",
+          "description": "Konsep dashboard inventaris aset dan barang bergerak/tidak bergerak menggunakan dataset simulasi.",
+          "problem": "",
+          "objective": "",
+          "responsibilities": [],
+          "process": "",
+          "outcome": "",
+          "lessonsLearned": "",
+          "metrics": [],
+          "tools": ["Microsoft Excel", "Data Visualization"]
+        },
+        "en": {
+          "name": "Asset Inventory Management Dashboard",
+          "badge": "Planned Project • Simulated Dataset",
+          "title": "Asset Inventory Management Dashboard",
+          "description": "Concept dashboard for tracking asset inventory and condition logs using simulated datasets.",
+          "problem": "",
+          "objective": "",
+          "responsibilities": [],
+          "process": "",
+          "outcome": "",
+          "lessonsLearned": "",
+          "metrics": [],
+          "tools": ["Microsoft Excel", "Data Visualization"]
+        }
+      }
+    },
+    {
+      "id": "incoming-outgoing-letter-mgmt",
+      "status": "planned",
+      "featured": false,
+      "simulatedDatasetOnly": true,
+      "categories": ["administration", "automation"],
+      "previewImg": null,
+      "links": { "liveDemo": null, "github": null, "documentation": null },
+      "sampleFiles": [],
+      "locales": {
+        "id": {
+          "name": "Incoming and Outgoing Letter Management",
+          "badge": "Rencana Proyek • Dataset Simulasi",
+          "title": "Incoming and Outgoing Letter Management",
+          "description": "Rancangan sistem pencatatan agenda surat masuk dan surat keluar berbasis dataset simulasi.",
+          "problem": "",
+          "objective": "",
+          "responsibilities": [],
+          "process": "",
+          "outcome": "",
+          "lessonsLearned": "",
+          "metrics": [],
+          "tools": ["Google Workspace", "Google Sheets"]
+        },
+        "en": {
+          "name": "Incoming and Outgoing Letter Management",
+          "badge": "Planned Project • Simulated Dataset",
+          "title": "Incoming and Outgoing Letter Management",
+          "description": "Planned registry and tracking system for incoming and outgoing correspondence using simulated datasets.",
+          "problem": "",
+          "objective": "",
+          "responsibilities": [],
+          "process": "",
+          "outcome": "",
+          "lessonsLearned": "",
+          "metrics": [],
+          "tools": ["Google Workspace", "Google Sheets"]
+        }
+      }
+    },
+    {
+      "id": "excel-sales-dashboard",
+      "status": "planned",
+      "featured": false,
+      "simulatedDatasetOnly": true,
+      "categories": ["excel", "data-analysis", "ecommerce"],
+      "previewImg": null,
+      "links": { "liveDemo": null, "github": null, "documentation": null },
+      "sampleFiles": [],
+      "locales": {
+        "id": {
+          "name": "Excel Sales Dashboard",
+          "badge": "Rencana Proyek • Dataset Simulasi",
+          "title": "Excel Sales Dashboard",
+          "description": "Template dashboard penjualan interaktif di Microsoft Excel menggunakan data simulasi.",
+          "problem": "",
+          "objective": "",
+          "responsibilities": [],
+          "process": "",
+          "outcome": "",
+          "lessonsLearned": "",
+          "metrics": [],
+          "tools": ["Microsoft Excel", "PivotTable"]
+        },
+        "en": {
+          "name": "Excel Sales Dashboard",
+          "badge": "Planned Project • Simulated Dataset",
+          "title": "Excel Sales Dashboard",
+          "description": "Interactive Microsoft Excel sales analytics template built on simulated datasets.",
+          "problem": "",
+          "objective": "",
+          "responsibilities": [],
+          "process": "",
+          "outcome": "",
+          "lessonsLearned": "",
+          "metrics": [],
+          "tools": ["Microsoft Excel", "PivotTable"]
+        }
+      }
+    },
+    {
+      "id": "inventory-monitoring-system",
+      "status": "planned",
+      "featured": false,
+      "simulatedDatasetOnly": true,
+      "categories": ["asset-management", "excel"],
+      "previewImg": null,
+      "links": { "liveDemo": null, "github": null, "documentation": null },
+      "sampleFiles": [],
+      "locales": {
+        "id": {
+          "name": "Inventory Monitoring System",
+          "badge": "Rencana Proyek • Dataset Simulasi",
+          "title": "Inventory Monitoring System",
+          "description": "Konsep pemantauan stok masuk/keluar dan ambang batas pengadaan dengan data simulasi.",
+          "problem": "",
+          "objective": "",
+          "responsibilities": [],
+          "process": "",
+          "outcome": "",
+          "lessonsLearned": "",
+          "metrics": [],
+          "tools": ["Microsoft Excel", "Google Sheets"]
+        },
+        "en": {
+          "name": "Inventory Monitoring System",
+          "badge": "Planned Project • Simulated Dataset",
+          "title": "Inventory Monitoring System",
+          "description": "Planned stock movement and reorder threshold tracker using simulated datasets.",
+          "problem": "",
+          "objective": "",
+          "responsibilities": [],
+          "process": "",
+          "outcome": "",
+          "lessonsLearned": "",
+          "metrics": [],
+          "tools": ["Microsoft Excel", "Google Sheets"]
+        }
+      }
+    },
+    {
+      "id": "employee-attendance-dashboard",
+      "status": "planned",
+      "featured": false,
+      "simulatedDatasetOnly": true,
+      "categories": ["administration", "excel", "data-analysis"],
+      "previewImg": null,
+      "links": { "liveDemo": null, "github": null, "documentation": null },
+      "sampleFiles": [],
+      "locales": {
+        "id": {
+          "name": "Employee Attendance Dashboard",
+          "badge": "Rencana Proyek • Dataset Simulasi",
+          "title": "Employee Attendance Dashboard",
+          "description": "Rancangan rekapitulasi absensi dan ketepatan waktu karyawan berbasis data simulasi.",
+          "problem": "",
+          "objective": "",
+          "responsibilities": [],
+          "process": "",
+          "outcome": "",
+          "lessonsLearned": "",
+          "metrics": [],
+          "tools": ["Microsoft Excel"]
+        },
+        "en": {
+          "name": "Employee Attendance Dashboard",
+          "badge": "Planned Project • Simulated Dataset",
+          "title": "Employee Attendance Dashboard",
+          "description": "Planned employee attendance and punctuality recap dashboard using simulated datasets.",
+          "problem": "",
+          "objective": "",
+          "responsibilities": [],
+          "process": "",
+          "outcome": "",
+          "lessonsLearned": "",
+          "metrics": [],
+          "tools": ["Microsoft Excel"]
+        }
+      }
+    },
+    {
+      "id": "automated-document-generation",
+      "status": "planned",
+      "featured": false,
+      "simulatedDatasetOnly": true,
+      "categories": ["automation", "administration"],
+      "previewImg": null,
+      "links": { "liveDemo": null, "github": null, "documentation": null },
+      "sampleFiles": [],
+      "locales": {
+        "id": {
+          "name": "Automated Document Generation",
+          "badge": "Rencana Proyek • Dataset Simulasi",
+          "title": "Automated Document Generation",
+          "description": "Konsep pembuatan surat dan laporan otomatis dari spreadsheet ke template dokumen menggunakan data simulasi.",
+          "problem": "",
+          "objective": "",
+          "responsibilities": [],
+          "process": "",
+          "outcome": "",
+          "lessonsLearned": "",
+          "metrics": [],
+          "tools": ["Google Workspace", "Node.js"]
+        },
+        "en": {
+          "name": "Automated Document Generation",
+          "badge": "Planned Project • Simulated Dataset",
+          "title": "Automated Document Generation",
+          "description": "Planned template-based document generation workflow from spreadsheet records using simulated data.",
+          "problem": "",
+          "objective": "",
+          "responsibilities": [],
+          "process": "",
+          "outcome": "",
+          "lessonsLearned": "",
+          "metrics": [],
+          "tools": ["Google Workspace", "Node.js"]
+        }
+      }
+    },
+    {
+      "id": "digital-archive-management",
+      "status": "planned",
+      "featured": false,
+      "simulatedDatasetOnly": true,
+      "categories": ["administration", "asset-management"],
+      "previewImg": null,
+      "links": { "liveDemo": null, "github": null, "documentation": null },
+      "sampleFiles": [],
+      "locales": {
+        "id": {
+          "name": "Digital Archive Management",
+          "badge": "Rencana Proyek • Dataset Simulasi",
+          "title": "Digital Archive Management",
+          "description": "Rancangan indeks pengarsipan digital, penamaan berkas terstandar, dan pencarian arsip menggunakan data simulasi.",
+          "problem": "",
+          "objective": "",
+          "responsibilities": [],
+          "process": "",
+          "outcome": "",
+          "lessonsLearned": "",
+          "metrics": [],
+          "tools": ["Google Drive", "Metadata Indexing"]
+        },
+        "en": {
+          "name": "Digital Archive Management",
+          "badge": "Planned Project • Simulated Dataset",
+          "title": "Digital Archive Management",
+          "description": "Planned digital archive index with standardized naming conventions using simulated datasets.",
+          "problem": "",
+          "objective": "",
+          "responsibilities": [],
+          "process": "",
+          "outcome": "",
+          "lessonsLearned": "",
+          "metrics": [],
+          "tools": ["Google Drive", "Metadata Indexing"]
+        }
+      }
+    },
+    {
+      "id": "ai-administrative-assistant",
+      "status": "planned",
+      "featured": false,
+      "simulatedDatasetOnly": true,
+      "categories": ["automation", "administration"],
+      "previewImg": null,
+      "links": { "liveDemo": null, "github": null, "documentation": null },
+      "sampleFiles": [],
+      "locales": {
+        "id": {
+          "name": "AI Administrative Assistant",
+          "badge": "Rencana Proyek • Dataset Simulasi",
+          "title": "AI Administrative Assistant",
+          "description": "Konsep asisten alur kerja AI untuk perangkuman notulensi dan draf korespondensi administratif dengan data simulasi.",
+          "problem": "",
+          "objective": "",
+          "responsibilities": [],
+          "process": "",
+          "outcome": "",
+          "lessonsLearned": "",
+          "metrics": [],
+          "tools": ["Google Gemini", "ChatGPT", "Node.js"]
+        },
+        "en": {
+          "name": "AI Administrative Assistant",
+          "badge": "Planned Project • Simulated Dataset",
+          "title": "AI Administrative Assistant",
+          "description": "Concept AI workflow assistant for meeting note summaries and administrative correspondence drafts using simulated data.",
+          "problem": "",
+          "objective": "",
+          "responsibilities": [],
+          "process": "",
+          "outcome": "",
+          "lessonsLearned": "",
+          "metrics": [],
+          "tools": ["Google Gemini", "ChatGPT", "Node.js"]
+        }
+      }
+    },
+    {
+      "id": "public-policy-data-analysis",
+      "status": "planned",
+      "featured": false,
+      "simulatedDatasetOnly": true,
+      "categories": ["data-analysis", "administration"],
+      "previewImg": null,
+      "links": { "liveDemo": null, "github": null, "documentation": null },
+      "sampleFiles": [],
+      "locales": {
+        "id": {
+          "name": "Public Policy Data Analysis",
+          "badge": "Rencana Proyek • Dataset Simulasi",
+          "title": "Public Policy Data Analysis",
+          "description": "Studi analisis indikator pelayanan publik berbasis dataset simulasi dan terbuka.",
+          "problem": "",
+          "objective": "",
+          "responsibilities": [],
+          "process": "",
+          "outcome": "",
+          "lessonsLearned": "",
+          "metrics": [],
+          "tools": ["Microsoft Excel", "Zotero"]
+        },
+        "en": {
+          "name": "Public Policy Data Analysis",
+          "badge": "Planned Project • Simulated Dataset",
+          "title": "Public Policy Data Analysis",
+          "description": "Public service indicator study structured on simulated and open datasets.",
+          "problem": "",
+          "objective": "",
+          "responsibilities": [],
+          "process": "",
+          "outcome": "",
+          "lessonsLearned": "",
+          "metrics": [],
+          "tools": ["Microsoft Excel", "Zotero"]
+        }
+      }
+    },
+    {
+      "id": "personal-portfolio-website",
+      "status": "planned",
+      "featured": false,
+      "simulatedDatasetOnly": false,
+      "categories": ["web-dev", "automation"],
+      "previewImg": null,
+      "links": {
+        "liveDemo": "https://ofaldigital.tech/",
+        "github": "https://github.com/palsky7z/portfolio",
+        "documentation": "docs/ARCHITECTURE.md"
+      },
+      "sampleFiles": [],
+      "locales": {
+        "id": {
+          "name": "Personal Portfolio Website",
+          "badge": "Dokumentasi Studi Kasus • Rencana Publikasi",
+          "title": "Personal Portfolio Website (ofaldigital.tech)",
+          "description": "Dokumentasi arsitektur modular, optimasi Lighthouse, dan alur CI/CD portofolio statis pada Vercel.",
+          "problem": "",
+          "objective": "",
+          "responsibilities": [],
+          "process": "",
+          "outcome": "",
+          "lessonsLearned": "",
+          "metrics": [],
+          "tools": ["HTML5", "Tailwind CSS", "Vanilla JavaScript", "Vercel"]
+        },
+        "en": {
+          "name": "Personal Portfolio Website",
+          "badge": "Case Study Draft • Planned Publication",
+          "title": "Personal Portfolio Website (ofaldigital.tech)",
+          "description": "Architecture documentation, Lighthouse optimization, and static CI/CD workflow on Vercel.",
+          "problem": "",
+          "objective": "",
+          "responsibilities": [],
+          "process": "",
+          "outcome": "",
+          "lessonsLearned": "",
+          "metrics": [],
+          "tools": ["HTML5", "Tailwind CSS", "Vanilla JavaScript", "Vercel"]
+        }
       }
     }
-  },
-  "giovedi": {
-    "id": "giovedi",
-    "name": "Giovedi Store",
-    "category": "Digital Services & Branding",
-    "previewAvif": "asset/projects/preview-giovedi.avif",
-    "previewWebp": "asset/projects/preview-giovedi.webp",
-    "previewImg": "asset/projects/preview-giovedi.png",
-    "links": {
-      "web": "https://giovedistore.com/",
-      "instagram": "https://www.instagram.com/giovedistore_",
-      "tiktok": "https://www.tiktok.com/@giovedi.store"
-    },
-    "locales": {
-      "id": {
-        "badge": "Digital Services & Visual Branding",
-        "title": "Giovedi Store: Layanan Mikrotransaksi & Desain Identitas",
-        "problem": "Komunitas gim dan kreator digital membutuhkan layanan transaksi produk digital yang instan sekaligus desain logo/identitas visual yang profesional dengan harga terjangkau dan pengerjaan cepat.",
-        "process": "Menggabungkan sistem pemenuhan produk digital (top-up & voucher) dengan layanan desain grafis kustom menggunakan Adobe Photoshop dan CorelDraw berbasis template modular untuk mempercepat revisi.",
-        "outcome": "Menyelesaikan lebih dari 150+ transaksi produk digital dan proyek identitas visual (clan logo, banner, dan aset sosial media) dengan tingkat repeat order tinggi dari pelanggan komunitas.",
-        "metrics": [
-          "150+ Transaksi & Aset",
-          "Pengiriman Instan < 5 Menit",
-          "High Repeat Client Rate"
-        ],
-        "tools": [
-          "Adobe Photoshop",
-          "CorelDraw",
-          "WhatsApp Business Catalog",
-          "Digital Payment Gateway"
-        ]
-      },
-      "en": {
-        "badge": "Digital Services & Visual Branding",
-        "title": "Giovedi Store: Micro-Transactions & Visual Identity Design",
-        "problem": "Gaming communities and digital creators need instant digital product fulfillment alongside affordable, fast-turnaround logo and visual identity design.",
-        "process": "Combined digital fulfillment (top-ups & vouchers) with custom graphic design using Adobe Photoshop and CorelDraw modular templates to accelerate revisions.",
-        "outcome": "Completed 150+ digital transactions and visual identity projects (clan logos, banners, social assets) with a strong repeat-order rate.",
-        "metrics": [
-          "150+ Transactions & Assets",
-          "Instant Delivery < 5 Min",
-          "High Repeat Client Rate"
-        ],
-        "tools": [
-          "Adobe Photoshop",
-          "CorelDraw",
-          "WhatsApp Business Catalog",
-          "Digital Payment Gateway"
-        ]
-      }
-    }
-  }
+  ]
 }

@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.4.0] - 2026-12-16 (Phase 4 — Professional Project Showcase)
+
+### Added
+
+- Mengubah tab Proyek menjadi galeri proyek interaktif (`js/portfolio.js`) dengan filter 8 kategori (`Administration`, `Data Analysis`, `Microsoft Excel`, `Asset Management`, `Automation`, `E-Commerce`, `Web Development`, `Graphic Design`), pencarian real-time, filter Proyek Unggulan, serta pratinjau gambar langsung di kartu.
+- Memperluas skema `data/projects.json` agar mendukung 11 atribut lengkap studi kasus (judul, deskripsi, tantangan, tujuan, peran pribadi, perangkat, proses implementasi, hasil terukur, screenshot, tautan demo/sampel/dokumentasi, dan pembelajaran utama).
+- Menyiapkan entri skema terstruktur untuk 10 proyek mendatang (`status: "planned"`, dataset simulasi untuk topik pemerintahan) tanpa menerbitkan karya yang belum selesai sebagai proyek jadi.
+
+### Changed
+
+- Memperbarui modal detail proyek (`#case-study-modal`) untuk merender seluruh 11 bagian studi kasus secara bilingual (`ID`/`EN`).
+- Memperbarui versi paket di `package.json` menjadi `2.4.0`.
+
 ## [2.3.0] - 2026-12-16 (Phase 3 — Personal Branding & Copywriting)
 
 ### Added
