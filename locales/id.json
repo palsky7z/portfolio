@@ -124,7 +124,11 @@
     "cc_theme_label": "Tema Warna",
     "cc_motion_label": "Animasi & Gerakan",
     "cc_qr_title": "QR Portofolio",
-    "cc_qr_copy": "Salin Link"
+    "cc_qr_copy": "Salin Link",
+    "roadmap_toggle_title": "Peta Rencana Proyek Mendatang (10 Konsep)",
+    "roadmap_toggle_sub": "Disiapkan berbasis dataset simulasi & tidak dipublikasikan sebagai karya selesai hingga implementasi tuntas.",
+    "roadmap_toggle_btn": "Lihat Peta Rencana",
+    "cv_focus_label": "Sesuaikan Fokus Ringkasan CV:"
   },
   "typewriterPhrases": [
     "Public Administration & Digital Operations",

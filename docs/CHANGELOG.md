@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.7.0] - 2026-12-16 (Experience Polish, Planned Projects Roadmap & Career CV Focus)
+
+### Added
+
+- Menambahkan **Peta Rencana Proyek Mendatang (10 Konsep)** yang dapat dibuka/tutup di tab Proyek (`#tab-panel-projects`, `js/portfolio.js`), memvisualisasikan seluruh item `status: "planned"` dari `data/projects.json` dengan label transparan _Rencana • Dataset Simulasi_.
+- Menambahkan pemilih **Fokus Ringkasan CV** (`Umum`, `CPNS / Instansi`, `BUMN / Korporat`, `Remote Ops`) di dalam `#resume-modal` (`js/navigation.js`, `js/main.js`) dengan ringkasan dwibahasa berbasis fakta terverifikasi.
+
+### Changed
+
+- Memperbaiki penempatan penanda titik (_timeline dot_) dan jarak kartu pada linimasa `#pengalaman` (`md:left-1/2 md:-translate-x-1/2`, `w-[calc(100%-3.75rem)] md:w-[calc(50%-2.75rem)]`) agar bebas dari potensi tumpang tindih garis batas di seluruh resolusi, serta merapikan lencana dual-organisasi `IAPA 2023` dan `AIESEC in Unand`.
+- Memperbarui `locales/id.json`, `locales/en.json`, dan versi paket menjadi `2.7.0`.
+
 ## [3.0.0] - 2026-12-16 (Phase 7 — Future Professional Development Architecture)
 
 ### Added

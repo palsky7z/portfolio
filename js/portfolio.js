@@ -542,9 +542,57 @@ export async function initPortfolio() {
     });
   }
 
+  const roadmapToggleBtn = document.getElementById('toggle-planned-roadmap-btn');
+  const plannedGrid = document.getElementById('planned-projects-grid');
+  if (roadmapToggleBtn && plannedGrid) {
+    roadmapToggleBtn.addEventListener('click', () => {
+      const isHidden = plannedGrid.classList.toggle('hidden');
+      roadmapToggleBtn.setAttribute('aria-expanded', String(!isHidden));
+      if (!isHidden && plannedGrid.childElementCount === 0) {
+        renderPlannedProjectsRoadmap();
+      }
+    });
+  }
+
   document.addEventListener('ofal:languagechange', () => {
     renderProjectGallery();
+    if (plannedGrid && !plannedGrid.classList.contains('hidden')) {
+      renderPlannedProjectsRoadmap();
+    }
   });
 
   renderProjectGallery();
+}
+
+function renderPlannedProjectsRoadmap() {
+  const grid = document.getElementById('planned-projects-grid');
+  if (!grid || !projectsPayload?.projects) return;
+
+  const lang = getCurrentLang() === 'en' ? 'en' : 'id';
+  const planned = projectsPayload.projects.filter(p => p.status === 'planned');
+  const statusBadge = lang === 'en' ? 'Planned • Simulated Dataset' : 'Rencana • Dataset Simulasi';
+
+  grid.innerHTML = planned
+    .map(item => {
+      const loc = item.locales?.[lang] || item.locales?.id || {};
+      const tools = (loc.tools || [])
+        .map(
+          t =>
+            `<span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[10px] text-slate-300">${t}</span>`
+        )
+        .join('');
+      return `
+        <div class="p-3.5 rounded-xl bg-slate-950/80 border border-slate-800/90 space-y-2">
+          <div class="flex items-start justify-between gap-2">
+            <h4 class="text-xs sm:text-sm font-bold text-white leading-snug">${loc.name || item.id}</h4>
+            <span class="px-2 py-0.5 rounded-full bg-amber-500/10 border border-amber-400/25 text-amber-300 text-[10px] font-semibold shrink-0">
+              ${statusBadge}
+            </span>
+          </div>
+          <p class="text-[11px] sm:text-xs text-slate-400 leading-relaxed">${loc.description || ''}</p>
+          <div class="flex flex-wrap gap-1">${tools}</div>
+        </div>
+      `;
+    })
+    .join('');
 }

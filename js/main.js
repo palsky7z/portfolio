@@ -25,6 +25,7 @@ import {
   initSmoothScroll,
   openDashboardModal,
   openResumeModal,
+  setCvFocus,
   toggleCommandPalette,
   updateCalculator,
 } from './navigation.js';
@@ -65,6 +66,9 @@ function bindUIActions() {
       case 'open-resume':
         trackEvent(ANALYTICS_EVENTS.CV_DOWNLOAD, { method: 'modal_open' });
         openResumeModal();
+        break;
+      case 'set-cv-focus':
+        if (target) setCvFocus(target);
         break;
       case 'switch-tab':
         if (target) {
@@ -144,6 +148,7 @@ Object.assign(window, {
   toggleCommandPalette,
   openDashboardModal,
   openResumeModal,
+  setCvFocus,
   switchPortfolioTab,
   openCaseStudy,
   closeModal,

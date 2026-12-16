@@ -68,7 +68,47 @@ export function updateCalculator() {
   hoursSavedEl.textContent = hoursSaved;
 }
 
+const CV_FOCUS_SUMMARIES = {
+  general: {
+    id: 'Ringkasan terpadu Administrasi Publik, tata kelola BMN, administrasi korporat, dan operasional digital.',
+    en: 'Unified profile across Public Administration, state asset governance (BMN), corporate administration, and digital operations.',
+  },
+  'cpns-gov': {
+    id: 'Fokus Instansi Pemerintah / CPNS: S.AP Universitas Andalas (IPK 3.78/4.00 Cum Laude), Penatausaha BMN di Mahkamah Konstitusi RI (MagangHub), Sekretaris KKN 45+ dokumen resmi, serta kecepatan ketik 117 WPM (akurasi 98%).',
+    en: 'Government / Civil Service Focus: B.A. Public Administration (GPA 3.78/4.00 Cum Laude), BMN State Asset Administrator at the Constitutional Court (MKRI), 45+ official KKN governance docs, and 117 WPM typing at 98% accuracy.',
+  },
+  bumn: {
+    id: 'Fokus BUMN & Korporat: Staf Tata Usaha PT Agro Muko (SIPEF Group) dengan 200+ dokumen/bulan, percepatan rekap Excel hingga 30%, Microsoft 365 Fundamentals, dan kepemimpinan POM FISIP (60+ panitia, 300+ peserta).',
+    en: 'SOE & Corporate Focus: Administration Staff at PT Agro Muko (SIPEF Group) handling 200+ monthly documents, 30% faster Excel consolidation, Microsoft 365 Fundamentals certified, and POM FISIP leadership (60+ committee, 300+ participants).',
+  },
+  remote: {
+    id: 'Fokus Remote Digital Operations: Pengelolaan operasional Ronswid Shop & Giovedi Store, orkestrasi alur kerja AI (Google Gemini, Hacktiv8, Dicoding, ASEAN Digital Academy), Google Workspace, serta pengembangan web statis.',
+    en: 'Remote Operations Focus: End-to-end digital store operations (Ronswid Shop & Giovedi Store), AI productivity workflows (Google Gemini, Hacktiv8, Dicoding, ASEAN Digital Academy), Google Workspace, and web development.',
+  },
+};
+
+let activeCvFocus = 'general';
+
+export function setCvFocus(focusKey = 'general') {
+  if (!CV_FOCUS_SUMMARIES[focusKey]) return;
+  activeCvFocus = focusKey;
+  const lang = getCurrentLang() === 'en' ? 'en' : 'id';
+  const summaryEl = document.getElementById('resume-focus-summary');
+  if (summaryEl) {
+    summaryEl.textContent = CV_FOCUS_SUMMARIES[focusKey][lang];
+  }
+
+  document.querySelectorAll('.cv-focus-btn').forEach(btn => {
+    const isActive = btn.getAttribute('data-target') === focusKey;
+    btn.setAttribute('aria-pressed', String(isActive));
+    btn.className = isActive
+      ? 'cv-focus-btn px-2.5 py-1 rounded-lg text-[11px] font-bold bg-emerald-500 text-slate-950 transition-all'
+      : 'cv-focus-btn px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-900 border border-slate-800 text-slate-300 hover:border-emerald-500/40 transition-all';
+  });
+}
+
 export function openResumeModal() {
+  setCvFocus(activeCvFocus);
   openModal('resume-modal');
 }
 

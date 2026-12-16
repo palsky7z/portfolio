@@ -124,7 +124,11 @@
     "cc_theme_label": "Color Theme",
     "cc_motion_label": "Motion & Animation",
     "cc_qr_title": "Portfolio QR",
-    "cc_qr_copy": "Copy Link"
+    "cc_qr_copy": "Copy Link",
+    "roadmap_toggle_title": "Upcoming Project Roadmap (10 Planned Concepts)",
+    "roadmap_toggle_sub": "Structured with simulated datasets only and excluded from completed portfolio claims until implemented.",
+    "roadmap_toggle_btn": "View Planned Roadmap",
+    "cv_focus_label": "Tailor CV Summary Focus:"
   },
   "typewriterPhrases": [
     "Public Administration & Digital Operations",
