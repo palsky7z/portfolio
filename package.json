@@ -1,6 +1,6 @@
 {
   "name": "portofolio-ofal",
-  "version": "2.9.0",
+  "version": "3.0.0",
   "description": "Portofolio Profesional & Interactive Cinematic Dashboard - Naufal Giovedi Ronswid, S.AP",
   "scripts": {
     "build:css": "tailwindcss -i ./src/tailwind.css -o ./css/tailwind.css --minify && esbuild ./src/bundle.css --bundle --minify --outfile=./css/app.min.css",

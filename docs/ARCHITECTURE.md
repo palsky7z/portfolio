@@ -35,14 +35,18 @@ Dokumen ini menjelaskan struktur modular lengkap hingga Fase 7 (`v3.0.0`) untuk 
 │   ├── v3-architecture.js     # Registri ekstensi & kontrak adapter V3.0.0 (career views, PDF, CMS/AI opt-in)
 │   └── translation.js         # Mesin alih bahasa ID/EN berbasis /locales/*.json
 ├── data/
-│   ├── profile.json           # Data profil utama, kontak, tautan sosial, dan metrik highlight
-│   ├── experience.json        # Riwayat pengalaman profesional dan organisasi (ID/EN)
-│   ├── education.json         # Data pendidikan formal Universitas Andalas
-│   ├── skills.json            # Matriks kompetensi inti, pendukung, tambahan & ekosistem alat
-│   ├── projects.json          # Data proyek selesai, studi kasus 11-bidang, & skema proyek mendatang
-│   ├── certificates.json      # Daftar sertifikat kompetensi dan pelatihan
-│   ├── achievements.json      # Daftar pencapaian akademik dan kompetisi
-│   └── v3/                    # Skema & konfigurasi masa depan (V3.0.0)
+│   ├── profile.json                  # Data profil utama, kontak, tautan sosial, dan metrik highlight
+│   ├── experience.json               # Riwayat pengalaman profesional dan organisasi (ID/EN)
+│   ├── education.json                # Data pendidikan formal Universitas Andalas
+│   ├── skills.json                   # Matriks kompetensi inti, pendukung, tambahan & ekosistem alat
+│   ├── projects.json                 # Data proyek selesai, studi kasus 11-bidang, & 10 proyek rencana
+│   ├── certificates.json             # Daftar sertifikat kompetensi dan pelatihan
+│   ├── certificate-verification.json # Registri host & kode kredensial resmi sertifikat (V2.8.0)
+│   ├── learning-journey.json         # Progres pembelajaran terverifikasi 2022-2026 (V2.8.0)
+│   ├── testimonials.json             # Registri testimoni terverifikasi (enabled: false, tanpa data fiktif)
+│   ├── insights.json                 # Catatan praktik & metodologi profesional terverifikasi (V2.9.0)
+│   ├── achievements.json             # Daftar pencapaian akademik dan kompetisi
+│   └── v3/                           # Skema & konfigurasi ekspansi masa depan (V3.0.0)
 ├── locales/
 │   ├── id.json                # Kamus terjemahan Bahasa Indonesia & frasa typewriter
 │   └── en.json                # Kamus terjemahan Bahasa Inggris & frasa typewriter

@@ -1,5 +1,16 @@
 # Changelog
 
+## [3.0.0] - 2026-12-16 (Unified V3.0.0 Complete Release)
+
+### Summary
+
+Menyatukan seluruh fondasi arsitektur V3.0.0 bersama implementasi bertahap `2.7.0`, `2.8.0`, dan `2.9.0`:
+
+- Penyempurnaan spacing linimasa `#pengalaman` & badge dual-organisasi (`IAPA` & `AIESEC in Unand`), Peta Rencana 10 Proyek Mendatang (`#planned-projects-roadmap`), serta pemilih Fokus Ringkasan CV (`V2.7.0`).
+- Registri verifikasi sertifikat penerbit resmi, Learning Journey (`#pendidikan`), serta kebijakan transparansi referensi & testimoni (`#rekomendasi`) tanpa testimoni fiktif (`V2.8.0`).
+- Jalur Karier Personal (`Umum`, `CPNS / Pemerintah`, `BUMN / Korporat`, `Remote Ops`), Catatan Praktik & Metodologi (`#wawasan`), dan Ekspor PDF Ringkasan di Pusat Kendali (`V2.9.0`).
+- Registri skema `/data/v3/` dan kontrak ekstensi `js/v3-architecture.js` dengan adapter CMS & AI tetap nonaktif secara default (`enabled: false`) hingga dibutuhkan (`V3.0.0`).
+
 ## [2.9.0] - 2026-12-16 (Personalized Career Views, Methodology Insights & Portfolio PDF Export)
 
 ### Added

@@ -20,6 +20,12 @@ export const V3_CAPABILITY_MANIFEST = Object.freeze({
     recommendations: './data/v3/recommendations.schema.json',
     cvProfiles: './data/v3/cv-profiles.schema.json',
   },
+  datasets: {
+    certificateVerification: './data/certificate-verification.json',
+    learningJourney: './data/learning-journey.json',
+    testimonials: './data/testimonials.json',
+    insights: './data/insights.json',
+  },
   adapters: {
     cms: { enabled: false, mode: 'static-json', provider: null },
     aiAssistant: { enabled: false, mode: 'disabled', provider: null },
