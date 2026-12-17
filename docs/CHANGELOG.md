@@ -1,5 +1,15 @@
 # Changelog
 
+## [3.0.1] - 2026-12-17 (Separate IAPA Logo & Card Split)
+
+### Added
+
+- Membuat aset logo vektor terpisah untuk **IAPA** (`asset/logos/logo-iapa.svg`).
+
+### Changed
+
+- Memisahkan pengalaman **Asisten Logistik Konferensi Nasional (IAPA)** (`exp4_*`) dan **Proyek Lokal Youthfest — AIESEC in Unand** (`exp5_*`) menjadi 2 kartu linimasa tersendiri pada `#pengalaman`, `data/experience.json`, `locales/id.json`, dan `locales/en.json` agar masing-masing program tampil dengan logo dan identitasnya sendiri.
+
 ## [3.0.0] - 2026-12-16 (Unified V3.0.0 Complete Release)
 
 ### Summary

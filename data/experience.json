@@ -144,38 +144,74 @@
     }
   },
   {
-    "id": "iapa-aiesec",
+    "id": "iapa-conference",
     "category": "organizational",
     "employmentType": {
-      "id": "Konferensi & Organisasi",
-      "en": "Conference & Organization"
+      "id": "Konferensi Nasional",
+      "en": "National Conference"
     },
     "period": {
       "id": "2023",
       "en": "2023"
     },
     "organization": {
-      "id": "IAPA & AIESEC in Unand",
-      "en": "IAPA & AIESEC in Unand"
+      "id": "Indonesian Association for Public Administration (IAPA)",
+      "en": "Indonesian Association for Public Administration (IAPA)"
     },
-    "logo": "asset/logos/logo-aiesec-sm.webp",
-    "logoAlt": "Logo AIESEC",
+    "logo": "asset/logos/logo-iapa.svg",
+    "logoAlt": "Logo IAPA",
     "role": {
-      "id": "Asisten Logistik (IAPA) & Proyek Lokal Youthfest (AIESEC)",
-      "en": "Logistics Assistant (IAPA) & Youthfest Local Project (AIESEC)"
+      "id": "Asisten Logistik Konferensi Nasional (IAPA)",
+      "en": "National Conference Logistics Assistant (IAPA)"
     },
     "location": {
-      "id": "Kolaborasi Nasional & Pemberdayaan UMKM",
-      "en": "National Collaboration & MSME Empowerment"
+      "id": "Konferensi Akademik & Praktisi Administrasi Publik",
+      "en": "Public Administration Academic & Practitioner Conference"
     },
     "responsibilities": {
       "id": [
         "Mengelola inventaris perlengkapan dan kesiapan teknis konferensi akademik Indonesian Association for Public Administration (IAPA) bagi ratusan akademisi & praktisi.",
-        "Berkontribusi aktif dalam eksekusi proyek lokal Youthfest AIESEC in Unand yang berfokus pada implementasi SDGs No. 8 (Decent Work and Economic Growth) melalui edukasi UMKM lokal."
+        "Mendukung koordinasi kesiapan ruang, distribusi perlengkapan sesi, dan kelancaran operasional teknis selama konferensi berlangsung."
       ],
       "en": [
         "Managed equipment inventory and technical readiness for the Indonesian Association for Public Administration (IAPA) academic conference for hundreds of scholars & practitioners.",
-        "Actively contributed to Youthfest AIESEC in Unand, advancing UN SDGs No. 8 (Decent Work and Economic Growth) through local MSME education."
+        "Supported room readiness coordination, session supply distribution, and smooth technical logistics throughout the conference."
+      ]
+    }
+  },
+  {
+    "id": "aiesec-youthfest",
+    "category": "organizational",
+    "employmentType": {
+      "id": "Organisasi & Proyek Sosial",
+      "en": "Organization & Local Project"
+    },
+    "period": {
+      "id": "2023",
+      "en": "2023"
+    },
+    "organization": {
+      "id": "AIESEC in Unand",
+      "en": "AIESEC in Unand"
+    },
+    "logo": "asset/logos/logo-aiesec-sm.webp",
+    "logoAlt": "Logo AIESEC",
+    "role": {
+      "id": "Proyek Lokal Youthfest — AIESEC in Unand",
+      "en": "Youthfest Local Project — AIESEC in Unand"
+    },
+    "location": {
+      "id": "Pemberdayaan UMKM & SDGs No. 8",
+      "en": "MSME Empowerment & UN SDGs No. 8"
+    },
+    "responsibilities": {
+      "id": [
+        "Berkontribusi aktif dalam eksekusi proyek lokal Youthfest AIESEC in Unand yang berfokus pada implementasi SDGs No. 8 (Decent Work and Economic Growth) melalui edukasi UMKM lokal.",
+        "Mendukung operasional lapangan serta penyampaian edukasi penguatan kapasitas usaha bagi pelaku UMKM lokal."
+      ],
+      "en": [
+        "Actively contributed to Youthfest AIESEC in Unand, advancing UN SDGs No. 8 (Decent Work and Economic Growth) through local MSME education.",
+        "Supported field execution and capacity-building outreach for local small business owners."
       ]
     }
   }
