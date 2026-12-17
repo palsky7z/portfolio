@@ -19,6 +19,7 @@
       "categories": ["ecommerce", "excel", "automation", "administration"],
       "primaryCategory": { "id": "E-Commerce", "en": "E-Commerce" },
       "previewAvif": "asset/projects/preview-ronswid.avif",
+      "previewWebpSm": "asset/projects/preview-ronswid-sm.webp",
       "previewWebp": "asset/projects/preview-ronswid.webp",
       "previewImg": "asset/projects/preview-ronswid.png",
       "links": {
@@ -98,6 +99,7 @@
         "en": "Digital Services & Branding"
       },
       "previewAvif": "asset/projects/preview-giovedi.avif",
+      "previewWebpSm": "asset/projects/preview-giovedi-sm.webp",
       "previewWebp": "asset/projects/preview-giovedi.webp",
       "previewImg": "asset/projects/preview-giovedi.png",
       "links": {

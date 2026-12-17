@@ -76,8 +76,16 @@
       />
     </noscript>
 
-    <!-- Bundled Production Stylesheet -->
+    <!-- Bundled Production Stylesheet & Hero LCP Image Preload -->
     <link rel="stylesheet" href="css/app.min.css" />
+    <link
+      rel="preload"
+      as="image"
+      href="asset/profile/foto_ofal-sm.webp"
+      imagesrcset="asset/profile/foto_ofal-sm.webp 400w, asset/profile/foto_ofal.webp 640w"
+      imagesizes="(max-width: 640px) 360px, 400px"
+      fetchpriority="high"
+    />
     <meta name="robots" content="index, follow" />
     <!-- Structured Data (Schema.org Person) for Google Search -->
     <script type="application/ld+json">
@@ -152,7 +160,9 @@
     ></div>
 
     <!-- Navigation Bar -->
-    <header class="sticky top-0 z-40 bg-slate-950/80 backdrop-blur-xl border-b border-slate-800/70">
+    <header
+      class="sticky top-0 z-40 bg-slate-950/95 md:bg-slate-950/85 md:backdrop-blur-md border-b border-slate-800/70"
+    >
       <div class="max-w-6xl mx-auto px-3 sm:px-6 lg:px-8">
         <div class="flex items-center justify-between gap-2 sm:gap-4 h-16 sm:h-[72px]">
           <!-- Brand Logo -->
@@ -430,7 +440,7 @@
       >
         <!-- Subtle Background Glow (Emerald Theme Consistent) -->
         <div
-          class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-4xl h-80 bg-emerald-500/10 blur-[120px] pointer-events-none"
+          class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-4xl h-80 ambient-glow-emerald pointer-events-none"
         ></div>
 
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -586,31 +596,23 @@
                   <div
                     class="rounded-2xl overflow-hidden bg-slate-950 border border-slate-800 relative aspect-[4/5] flex items-center justify-center"
                   >
-                    <!-- Photo Display -->
+                    <!-- Photo Display (Fast hardware-decoded WebP) -->
                     <picture class="block w-full h-full">
                       <source
                         srcset="
-                          asset/profile/foto_ofal-sm.avif 480w,
-                          asset/profile/foto_ofal.avif    800w
-                        "
-                        sizes="(max-width: 640px) 360px, 400px"
-                        type="image/avif"
-                      />
-                      <source
-                        srcset="
-                          asset/profile/foto_ofal-sm.webp 480w,
-                          asset/profile/foto_ofal.webp    800w
+                          asset/profile/foto_ofal-sm.webp 400w,
+                          asset/profile/foto_ofal.webp    640w
                         "
                         sizes="(max-width: 640px) 360px, 400px"
                         type="image/webp"
                       />
                       <img
                         id="profile-display-img"
-                        src="asset/profile/foto_ofal.png"
-                        width="800"
-                        height="800"
+                        src="asset/profile/foto_ofal-sm.webp"
+                        width="400"
+                        height="400"
                         fetchpriority="high"
-                        decoding="async"
+                        decoding="sync"
                         alt="Naufal Giovedi Ronswid, S.AP"
                         class="w-full h-full object-cover object-top rounded-2xl"
                       />
@@ -850,7 +852,7 @@
       >
         <!-- Ambient Background Glow Behind Pengalaman -->
         <div
-          class="absolute top-1/4 -left-48 w-96 h-96 bg-emerald-500/5 blur-[130px] pointer-events-none"
+          class="absolute top-1/4 -left-48 w-96 h-96 ambient-glow-emerald opacity-70 pointer-events-none"
         ></div>
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="mb-12">
@@ -1214,8 +1216,8 @@
                       <img
                         src="asset/logos/logo-iapa-sm.webp"
                         alt="Logo IAPA"
-                        width="220"
-                        height="90"
+                        width="140"
+                        height="57"
                         class="w-full h-full object-contain"
                         loading="lazy"
                         decoding="async"
@@ -1334,7 +1336,7 @@
       >
         <!-- Ambient Background Glow Behind Keahlian -->
         <div
-          class="absolute top-1/3 -right-48 w-96 h-96 bg-teal-500/5 blur-[130px] pointer-events-none"
+          class="absolute top-1/3 -right-48 w-96 h-96 ambient-glow-teal opacity-70 pointer-events-none"
         ></div>
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center max-w-2xl mx-auto mb-8">
@@ -1793,7 +1795,7 @@
       >
         <!-- Ambient Background Glow Behind Portofolio -->
         <div
-          class="absolute top-1/4 left-1/2 -translate-x-1/2 w-full max-w-4xl h-96 bg-emerald-500/5 blur-[140px] pointer-events-none"
+          class="absolute top-1/4 left-1/2 -translate-x-1/2 w-full max-w-4xl h-96 ambient-glow-emerald opacity-60 pointer-events-none"
         ></div>
         <div class="max-w-6xl mx-auto">
           <!-- Header & Segmented Tab Navigation -->
@@ -2518,7 +2520,7 @@
       <!-- 5. ENHANCED CONTACT SECTION: "Mari Terhubung & Berkolaborasi" -->
       <section id="kontak" class="py-16 sm:py-24 relative overflow-hidden">
         <div
-          class="absolute bottom-0 right-0 w-96 h-96 bg-emerald-500/10 blur-[130px] pointer-events-none"
+          class="absolute bottom-0 right-0 w-96 h-96 ambient-glow-emerald pointer-events-none"
         ></div>
 
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative">

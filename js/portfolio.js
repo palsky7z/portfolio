@@ -237,22 +237,20 @@ function renderProjectGallery() {
     .map(project => {
       const loc = project.locales?.[lang] || project.locales?.id;
       const catBadge = project.primaryCategory?.[lang] || project.primaryCategory?.id || '';
-      const previewMarkup = project.previewImg
+      const previewMarkup = project.previewWebp
         ? `
           <div class="mb-4 rounded-2xl overflow-hidden bg-slate-950 border border-slate-800 aspect-[20/9]">
-            <picture class="block w-full h-full">
-              ${project.previewAvif ? `<source srcset="${project.previewAvif}" type="image/avif" />` : ''}
-              ${project.previewWebp ? `<source srcset="${project.previewWebp}" type="image/webp" />` : ''}
-              <img
-                src="${project.previewImg}"
-                alt="${loc.name}"
-                width="800"
-                height="360"
-                loading="lazy"
-                decoding="async"
-                class="w-full h-full object-contain group-hover:scale-[1.02] transition-transform duration-300"
-              />
-            </picture>
+            <img
+              src="${project.previewWebpSm || project.previewWebp}"
+              srcset="${project.previewWebpSm ? `${project.previewWebpSm} 480w, ` : ''}${project.previewWebp} 800w"
+              sizes="(max-width: 640px) 440px, 460px"
+              alt="${loc.name}"
+              width="480"
+              height="216"
+              loading="lazy"
+              decoding="async"
+              class="w-full h-full object-contain group-hover:scale-[1.02] transition-transform duration-300"
+            />
           </div>
         `
         : '';
@@ -435,21 +433,19 @@ export async function openCaseStudy(key) {
       </div>
 
       ${
-        project.previewImg
+        project.previewWebp
           ? `
-        <picture>
-          ${project.previewAvif ? `<source srcset="${project.previewAvif}" type="image/avif" />` : ''}
-          ${project.previewWebp ? `<source srcset="${project.previewWebp}" type="image/webp" />` : ''}
-          <img
-            src="${project.previewImg}"
-            alt="${data.title}"
-            width="800"
-            height="360"
-            loading="lazy"
-            decoding="async"
-            class="w-full aspect-[20/9] object-contain bg-slate-950 rounded-2xl border border-slate-800"
-          />
-        </picture>
+        <img
+          src="${project.previewWebpSm || project.previewWebp}"
+          srcset="${project.previewWebpSm ? `${project.previewWebpSm} 480w, ` : ''}${project.previewWebp} 800w"
+          sizes="(max-width: 640px) 440px, 600px"
+          alt="${data.title}"
+          width="480"
+          height="216"
+          loading="lazy"
+          decoding="async"
+          class="w-full aspect-[20/9] object-contain bg-slate-950 rounded-2xl border border-slate-800"
+        />
       `
           : ''
       }

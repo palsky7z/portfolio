@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.2] - 2026-12-17 (Mobile Image Decode & Render Performance Fix)
+
+### Performance
+
+- Mengganti prioritas gambar Hero & Proyek dari AVIF (yang berat di-decode CPU ponsel tertentu) ke **WebP ringan terakselerasi hardware** (`foto_ofal-sm.webp` 31KB, `preview-*-sm.webp` ~6KB, logo instansi ~6-10KB) serta menambahkan `<link rel="preload" as="image" fetchpriority="high">` untuk foto profil Hero.
+- Menghapus 5 filter GPU berat `blur-[120px..140px]` dengan `radial-gradient` murni (`ambient-glow-emerald` & `ambient-glow-teal` di `css/main.css`), meringankan `backdrop-blur` sticky header di layar mobile, menambahkan `content-visibility: auto` untuk bagian di bawah lipatan (`css/responsive.css`), serta menaikkan cache statis di `vercel.json`.
+
 ## [3.0.1] - 2026-12-17 (Separate IAPA Logo & Card Split)
 
 ### Added

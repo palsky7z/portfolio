@@ -3,6 +3,17 @@ html {
   overflow-x: hidden;
 }
 
+/* Skip offscreen section paint on mobile until near viewport */
+#keahlian,
+#pendidikan,
+#portofolio,
+#wawasan,
+#rekomendasi,
+#kontak {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 700px;
+}
+
 @media print {
   body {
     background: #ffffff !important;

@@ -17,6 +17,17 @@
   pointer-events: none;
   z-index: 0;
   display: block;
+  transform: translateZ(0);
+  will-change: transform;
+}
+
+/* Lightweight GPU-free radial ambient glows (replaces costly CSS filter blur-[130px] on mobile) */
+.ambient-glow-emerald {
+  background: radial-gradient(closest-side, rgba(16, 185, 129, 0.14), transparent);
+}
+
+.ambient-glow-teal {
+  background: radial-gradient(closest-side, rgba(20, 184, 166, 0.12), transparent);
 }
 
 /* Subtle glowing border beam */
