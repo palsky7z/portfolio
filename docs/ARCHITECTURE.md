@@ -1,6 +1,6 @@
-# Arsitektur Portofolio Ofal (V3.0.0)
+# Arsitektur Portofolio Ofal (V3.1.0)
 
-Dokumen ini menjelaskan struktur modular lengkap hingga Fase 7 (`v3.0.0`) untuk situs portofolio **Naufal Giovedi Ronswid, S.AP** (`https://ofaldigital.tech/`).
+Dokumen ini menjelaskan struktur modular lengkap hingga tahap **V3.1.0** (_Final Polishing, Professional Branding & Quality Control_) untuk situs portofolio **Naufal Giovedi Ronswid, S.AP** (`https://ofaldigital.tech/`).
 
 ## Struktur Direktori
 

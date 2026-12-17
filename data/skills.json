@@ -9,16 +9,16 @@
       "en": "Public Administration & BMN"
     },
     "subtitle": {
-      "id": "Tata Kelola & Regulasi",
-      "en": "Governance & Compliance"
+      "id": "Tata Kelola & Inventaris",
+      "en": "Governance & Inventory"
     },
     "evidence": {
-      "id": "Penatausahaan, pencatatan, pelabelan, dan verifikasi Barang Milik Negara (BMN) serta penyusunan laporan mutasi sesuai regulasi instansi pemerintah.",
-      "en": "Administration, recording, tagging, and verification of State-Owned Assets (BMN) along with mutation reporting in compliance with government regulations."
+      "id": "Menjalankan pelabelan inventaris buku, verifikasi data melalui AppSheet, serta pembaruan data aset BMN di Mahkamah Konstitusi RI.",
+      "en": "Performing book inventory labeling, record verification via AppSheet, and asset system updates for BMN governance at the Constitutional Court of RI."
     },
     "related": [
       { "label": "Mahkamah Konstitusi RI", "type": "section", "target": "#pengalaman" },
-      { "label": "IAPA Conference", "type": "section", "target": "#pengalaman" }
+      { "label": "Konferensi IAPA", "type": "section", "target": "#pengalaman" }
     ]
   },
   {
@@ -31,12 +31,12 @@
       "en": "Records & Data Management"
     },
     "subtitle": {
-      "id": "SOP, Surat & Verifikasi",
-      "en": "SOP, Correspondence & QA"
+      "id": "Surat, Arsip & Verifikasi",
+      "en": "Correspondence & Archiving"
     },
     "evidence": {
-      "id": "Pengelolaan arsip fisik/digital 200+ dokumen operasional per bulan, penyusunan 45+ surat resmi/LPJ, serta kecepatan input data 117 WPM (akurasi 98%).",
-      "en": "Managed physical/digital archiving of 200+ monthly operational documents, drafted 45+ official letters/LPJ reports, with 117 WPM typing speed (98% accuracy)."
+      "id": "Mengelola pengarsipan fisik dan digital untuk lebih dari 200 dokumen operasional per bulan serta penyusunan surat resmi dan LPJ kegiatan.",
+      "en": "Managed physical and digital archiving for more than 200 monthly operational documents alongside official correspondence and accountability reports."
     },
     "related": [
       { "label": "PT Agro Muko", "type": "section", "target": "#pengalaman" },
@@ -57,8 +57,8 @@
       "en": "Word, Excel, PowerPoint"
     },
     "evidence": {
-      "id": "Tersertifikasi Microsoft 365 Fundamentals; menyusun formula rekapitulasi harian terstruktur di Excel yang memangkas waktu verifikasi data hingga 30%.",
-      "en": "Certified in Microsoft 365 Fundamentals; built structured Excel daily recap formulas that cut data verification time by up to 30%."
+      "id": "Tersertifikasi Microsoft 365 Fundamentals; menyusun formula rekapitulasi harian di Excel untuk mempercepat pengecekan data operasional.",
+      "en": "Certified in Microsoft 365 Fundamentals; built structured daily Excel recap formulas to speed up operational data verification."
     },
     "related": [
       { "label": "PT Agro Muko", "type": "section", "target": "#pengalaman" },
@@ -71,19 +71,19 @@
     "icon": "cloud",
     "colorClass": "bg-emerald-500/10 text-emerald-400",
     "name": {
-      "id": "Google Workspace",
-      "en": "Google Workspace"
+      "id": "Google Workspace & AppSheet",
+      "en": "Google Workspace & AppSheet"
     },
     "subtitle": {
-      "id": "Docs, Sheets, Drive",
-      "en": "Docs, Sheets, Drive"
+      "id": "Docs, Sheets, Drive, AppSheet",
+      "en": "Docs, Sheets, Drive, AppSheet"
     },
     "evidence": {
-      "id": "Membangun sistem pelacakan jadwal, dokumentasi KKN (100% tepat waktu), serta spreadsheet pelacakan pesanan otomatis pada operasional ritel.",
-      "en": "Built schedule and KKN documentation tracking (100% on-time completion) as well as automated order-tracking spreadsheets for retail operations."
+      "id": "Menggunakan AppSheet untuk verifikasi data inventaris di MKRI, Google Workspace untuk pelacakan jadwal KKN, serta Sheets untuk pelacakan pesanan.",
+      "en": "Uses AppSheet for inventory verification at MKRI, Google Workspace for KKN schedule tracking, and Sheets for retail order logs."
     },
     "related": [
-      { "label": "Sekretaris KKN Unand", "type": "section", "target": "#pengalaman" },
+      { "label": "Mahkamah Konstitusi RI", "type": "section", "target": "#pengalaman" },
       { "label": "Ronswid Shop", "type": "caseStudy", "target": "ronswid" }
     ]
   },
@@ -97,12 +97,12 @@
       "en": "Google Gemini"
     },
     "subtitle": {
-      "id": "Riset & Analisis AI",
-      "en": "AI Research & Analysis"
+      "id": "Riset & Produktivitas AI",
+      "en": "AI Research & Productivity"
     },
     "evidence": {
-      "id": "Tersertifikasi Gemini Certified Student & pelatihan Google AI Products untuk merangkum dokumen, penyusunan draf SOP, dan akselerasi riset.",
-      "en": "Gemini Certified Student & trained in Google AI Products for document summarization, SOP drafting, and research acceleration."
+      "id": "Tersertifikasi Gemini Certified Student dan pelatihan Google AI Products untuk perangkuman informasi, penyusunan draf, serta riset kerja.",
+      "en": "Gemini Certified Student and trained in Google AI Products for information summarization, drafting, and workplace research."
     },
     "related": [
       { "label": "Sertifikat Gemini", "type": "tab", "target": "certificates" },
@@ -123,12 +123,12 @@
       "en": "Prompt & Workflow"
     },
     "evidence": {
-      "id": "Merancang prompt terstruktur untuk korespondensi administratif, struktur konten katalog e-commerce, dan otomasi tugas berulang.",
-      "en": "Designed structured prompts for administrative correspondence, e-commerce catalog copy, and repetitive workflow automation."
+      "id": "Memanfaatkan alur prompt terstruktur untuk penyusunan draf korespondensi, deskripsi katalog, dan perapihan tugas administratif berulang.",
+      "en": "Uses structured prompts for drafting correspondence, catalog copy, and streamlining repetitive administrative tasks."
     },
     "related": [
       { "label": "Ronswid Shop", "type": "caseStudy", "target": "ronswid" },
-      { "label": "Pusat Kendali", "type": "dashboard", "target": "dashboard" }
+      { "label": "Cara Saya Bekerja", "type": "section", "target": "#wawasan" }
     ]
   },
   {
@@ -145,8 +145,8 @@
       "en": "Visual & Presentation"
     },
     "evidence": {
-      "id": "Pembuatan aset katalog produk berkonversi tinggi, materi presentasi organisasi, dan publikasi kegiatan kemahasiswaan.",
-      "en": "Created high-converting product catalog visuals, organizational presentation decks, and student event publications."
+      "id": "Menyusun materi visual katalog produk, dek presentasi kegiatan, dan kebutuhan publikasi acara kampus.",
+      "en": "Designed product catalog visuals, presentation decks, and publication graphics for campus activities."
     },
     "related": [
       { "label": "Ronswid Shop", "type": "caseStudy", "target": "ronswid" },
@@ -163,12 +163,12 @@
       "en": "Adobe Photoshop"
     },
     "subtitle": {
-      "id": "Foto & Retouching",
-      "en": "Photo & Retouching"
+      "id": "Foto & Materi Promosi",
+      "en": "Photo & Promotional Visuals"
     },
     "evidence": {
-      "id": "Produksi banner promosi, materi visual media sosial, dan pengolahan aset foto untuk 150+ layanan desain klien komunitas.",
-      "en": "Produced promotional banners, social media graphics, and photo assets across 150+ community client design projects."
+      "id": "Mengolah aset grafis promosi, banner media sosial, dan pengeditan foto untuk kebutuhan identitas visual Giovedi Store.",
+      "en": "Produced promotional banners, social media graphics, and photo editing for Giovedi Store visual identity services."
     },
     "related": [{ "label": "Giovedi Store", "type": "caseStudy", "target": "giovedi" }]
   },
@@ -186,8 +186,8 @@
       "en": "Vector & Logo Design"
     },
     "evidence": {
-      "id": "Pembuatan logo identitas visual berbasis template modular untuk tim esports dan kreator (ZALTAR, YWF ESPORT, PBSG).",
-      "en": "Designed modular vector brand logos and identity kits for esports teams and creators (ZALTAR, YWF ESPORT, PBSG)."
+      "id": "Merancang logo dan identitas visual berbasis template modular untuk tim komunitas serta kreator melalui Giovedi Store.",
+      "en": "Created vector logos and visual identity assets using modular templates for community teams and creators via Giovedi Store."
     },
     "related": [{ "label": "Giovedi Store", "type": "caseStudy", "target": "giovedi" }]
   },
@@ -205,8 +205,8 @@
       "en": "Academic Citation"
     },
     "evidence": {
-      "id": "Manajemen referensi literatur kebijakan publik dan sitasi otomatis dalam penyusunan karya ilmiah serta tugas akhir skripsi (Nilai A).",
-      "en": "Managed public policy literature references and automated citations for academic research and final undergraduate thesis (Grade A)."
+      "id": "Pengelolaan referensi literatur kebijakan publik dan sitasi terstruktur dalam penyusunan tugas akhir skripsi (Nilai A).",
+      "en": "Managed public policy literature references and structured citations for undergraduate thesis research (Grade A)."
     },
     "related": [{ "label": "Pendidikan Unand", "type": "section", "target": "#pendidikan" }]
   },
@@ -220,12 +220,12 @@
       "en": "Node.js, VS Code & Web"
     },
     "subtitle": {
-      "id": "Pengembangan Web & Skrip",
-      "en": "Web Dev & Scripting"
+      "id": "Pengembangan Web Statis",
+      "en": "Static Web Development"
     },
     "evidence": {
-      "id": "Membangun portofolio modular berkecepatan tinggi (HTML5, Tailwind CSS build, ES Modules, Lighthouse 93–100) serta skrip otomatisasi alur kerja.",
-      "en": "Built this high-performance modular portfolio (HTML5, compiled Tailwind CSS, ES Modules, Lighthouse 93–100) and workflow automation scripts."
+      "id": "Mengelola situs portofolio statis modular berbasis HTML5, Tailwind CSS, JavaScript ES Modules, dan skrip build lokal.",
+      "en": "Maintains this modular static portfolio using HTML5, compiled Tailwind CSS, JavaScript ES Modules, and local build scripts."
     },
     "related": [{ "label": "Pusat Kendali", "type": "dashboard", "target": "dashboard" }]
   },
@@ -239,12 +239,12 @@
       "en": "Cloudflare & DNS"
     },
     "subtitle": {
-      "id": "DNS, Routing & Keamanan",
-      "en": "DNS, Routing & Security"
+      "id": "DNS, Routing & Hosting",
+      "en": "DNS, Routing & Hosting"
     },
     "evidence": {
-      "id": "Pengelolaan domain ofaldigital.tech, DNS routing, SSL/TLS, dan integrasi deployment statis ke Vercel.",
-      "en": "Managed ofaldigital.tech domain configuration, DNS routing, SSL/TLS, and static deployment integration with Vercel."
+      "id": "Mengelola konfigurasi domain ofaldigital.tech, DNS routing, SSL/TLS, dan deployment statis terhubung ke Vercel.",
+      "en": "Configured ofaldigital.tech domain routing, DNS, SSL/TLS, and static Vercel deployment."
     },
     "related": [{ "label": "ofaldigital.tech", "type": "section", "target": "#hero" }]
   }

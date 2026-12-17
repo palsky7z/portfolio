@@ -1,7 +1,7 @@
 /**
  * Navigation, Smooth Scroll, Accessible Modals (Focus Trap), Command Palette & Control Center
  */
-import { runAlgorithmTrace, showToast } from './animations.js';
+import { showToast } from './animations.js';
 import { openCaseStudy, switchPortfolioTab } from './portfolio.js';
 import {
   getPreferences,
@@ -76,20 +76,20 @@ export function updateCalculator() {
 
 const CV_FOCUS_SUMMARIES = {
   general: {
-    id: 'Ringkasan terpadu Administrasi Publik, tata kelola BMN, administrasi korporat, dan operasional digital.',
-    en: 'Unified profile across Public Administration, state asset governance (BMN), corporate administration, and digital operations.',
+    id: 'Ringkasan terpadu Administrasi Publik, tata kelola BMN di Mahkamah Konstitusi RI, administrasi korporat PT Agro Muko, dan operasional digital.',
+    en: 'Unified profile across Public Administration, State Asset (BMN) administration at MKRI, corporate administration at PT Agro Muko, and digital operations.',
   },
   'cpns-gov': {
-    id: 'Fokus Instansi Pemerintah / CPNS: S.AP Universitas Andalas (IPK 3.78/4.00 Cum Laude), Penatausaha BMN di Mahkamah Konstitusi RI (MagangHub), Sekretaris KKN 45+ dokumen resmi, serta kecepatan ketik 117 WPM (akurasi 98%).',
-    en: 'Government / Civil Service Focus: B.A. Public Administration (GPA 3.78/4.00 Cum Laude), BMN State Asset Administrator at the Constitutional Court (MKRI), 45+ official KKN governance docs, and 117 WPM typing at 98% accuracy.',
+    id: 'Fokus Instansi Pemerintah / CPNS: S.AP Universitas Andalas (IPK 3.78/4.00 Cum Laude), Penatausaha BMN Mahkamah Konstitusi Republik Indonesia (AppSheet & Sistem Manajemen Aset, Desember 2026 – Sekarang), Sekretaris KKN 45+ surat resmi, serta kecepatan ketik 117 WPM (akurasi 98%).',
+    en: 'Government / Civil Service Focus: B.A. Public Administration (GPA 3.78/4.00 Cum Laude), BMN State Asset Administrator at the Constitutional Court of RI (AppSheet & Asset System, Dec 2026 – Present), 45+ KKN official letters, and 117 WPM typing (98% accuracy).',
   },
   bumn: {
-    id: 'Fokus BUMN & Korporat: Staf Tata Usaha PT Agro Muko (SIPEF Group) dengan 200+ dokumen/bulan, percepatan rekap Excel hingga 30%, Microsoft 365 Fundamentals, dan kepemimpinan POM FISIP (60+ panitia, 300+ peserta).',
-    en: 'SOE & Corporate Focus: Administration Staff at PT Agro Muko (SIPEF Group) handling 200+ monthly documents, 30% faster Excel consolidation, Microsoft 365 Fundamentals certified, and POM FISIP leadership (60+ committee, 300+ participants).',
+    id: 'Fokus BUMN & Korporat: Staf Tata Usaha PT Agro Muko (lebih dari 200 dokumen/bulan, percepatan rekap Excel sekitar 30%), sertifikasi Microsoft 365 Fundamentals, serta Ketua Pelaksana POM FISIP (>60 panitia, >300 mahasiswa).',
+    en: 'SOE & Corporate Focus: Administration Staff at PT Agro Muko (over 200 monthly documents, ~30% faster Excel consolidation), Microsoft 365 Fundamentals certified, and POM FISIP Chief Organizer (60+ committee, 300+ students).',
   },
   remote: {
-    id: 'Fokus Remote Digital Operations: Pengelolaan operasional Ronswid Shop & Giovedi Store, orkestrasi alur kerja AI (Google Gemini, Hacktiv8, Dicoding, ASEAN Digital Academy), Google Workspace, serta pengembangan web statis.',
-    en: 'Remote Operations Focus: End-to-end digital store operations (Ronswid Shop & Giovedi Store), AI productivity workflows (Google Gemini, Hacktiv8, Dicoding, ASEAN Digital Academy), Google Workspace, and web development.',
+    id: 'Fokus Remote Digital Operations: Pengelolaan Ronswid Shop & Giovedi Store, alur kerja Google Workspace & AppSheet, sertifikasi Google Gemini/Hacktiv8/Dicoding/ASEAN Digital Academy, serta pengembangan web statis.',
+    en: 'Remote Operations Focus: Operations of Ronswid Shop & Giovedi Store, Google Workspace & AppSheet workflows, Google Gemini/Hacktiv8/Dicoding/ASEAN Digital Academy credentials, and static web development.',
   },
 };
 
@@ -300,19 +300,13 @@ function getCommandItems() {
       },
     },
     {
-      label: 'Pencapaian: Juara 2 Mengetik Cepat (117 WPM)',
-      category: 'Prestasi',
+      label: isEn
+        ? 'Achievements: 2nd Place Speed Typing (117 WPM)'
+        : 'Pencapaian: Juara 2 Mengetik Cepat (117 WPM)',
+      category: isEn ? 'Award' : 'Prestasi',
       action: () => {
         switchPortfolioTab('achievements');
         document.getElementById('portofolio')?.scrollIntoView({ behavior: 'smooth' });
-      },
-    },
-    {
-      label: 'Jalankan Simulasi Algoritma Otomasi',
-      category: 'Demo',
-      action: () => {
-        openDashboardModal();
-        runAlgorithmTrace();
       },
     },
   ];
@@ -528,4 +522,45 @@ export function initSmoothScroll() {
       }
     });
   });
+
+  // Back-to-top visibility + active section navigation indicator
+  const backToTopBtn = document.getElementById('back-to-top-btn');
+  const navLinks = Array.from(document.querySelectorAll('header nav a[href^="#"]'));
+  const trackedIds = ['tentang', 'pengalaman', 'keahlian', 'pendidikan', 'portofolio'];
+
+  const updateScrollState = () => {
+    if (backToTopBtn) {
+      if (window.scrollY > 420) {
+        backToTopBtn.classList.remove('hidden');
+      } else {
+        backToTopBtn.classList.add('hidden');
+      }
+    }
+
+    if (navLinks.length > 0 && 'IntersectionObserver' in window === false) return;
+  };
+
+  window.addEventListener('scroll', updateScrollState, { passive: true });
+  updateScrollState();
+
+  if ('IntersectionObserver' in window && navLinks.length > 0) {
+    const observer = new IntersectionObserver(
+      entries => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          const id = entry.target.getAttribute('id');
+          navLinks.forEach(link => {
+            const active = link.getAttribute('href') === `#${id}`;
+            link.classList.toggle('text-emerald-400', active);
+          });
+        });
+      },
+      { rootMargin: '-35% 0px -55% 0px' }
+    );
+
+    trackedIds.forEach(id => {
+      const el = document.getElementById(id);
+      if (el) observer.observe(el);
+    });
+  }
 }

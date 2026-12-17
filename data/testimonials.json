@@ -1,6 +1,9 @@
 {
-  "version": "2.8.0",
+  "version": "3.1.0",
   "enabled": false,
-  "policy": "Only verified testimonials and written recommendation letters with explicit author consent are published.",
+  "statement": {
+    "id": "Referensi profesional dari pengalaman magang dan organisasi dapat diberikan sesuai kebutuhan proses rekrutmen, dengan persetujuan pihak terkait.",
+    "en": "Professional references from internship and organizational experiences can be provided upon request during the recruitment process, subject to the consent of the relevant parties."
+  },
   "items": []
 }

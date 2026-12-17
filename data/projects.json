@@ -32,58 +32,58 @@
       "locales": {
         "id": {
           "name": "Ronswid Shop",
-          "badge": "E-Commerce & Dropshipping Operations",
+          "badge": "Operasional E-Commerce",
           "title": "Ronswid Shop: Sistem Ritel Daring Tanpa Stok Fisik",
-          "description": "Sistem operasional toko ritel daring terpadu yang mengintegrasikan kurasi katalog produk pilihan, otomatisasi alur pesanan, serta strategi optimasi konversi pelanggan.",
-          "highlightTitle": "100% Bebas Risiko Stok Mati",
-          "highlightSub": "Sinkronisasi katalog & pelacakan resi otomatis",
-          "problem": "Memulai bisnis ritel daring membutuhkan modal inventaris besar dan risiko penumpukan barang tidak terjual, sementara pencatatan pesanan manual rawan menyebabkan keterlambatan input resi pengiriman.",
-          "objective": "Membangun operasional toko ritel daring tanpa modal stok fisik dengan alur pencatatan pesanan dan pemantauan resi yang tertib serta minim kesalahan.",
+          "overview": "Unit usaha ritel daring yang dijalankan untuk mengelola kurasi katalog, pencatatan pesanan, dan koordinasi pengiriman tanpa kepemilikan stok gudang fisik.",
+          "description": "Sistem operasional toko ritel daring yang mengintegrasikan kurasi katalog produk pilihan, pencatatan alur pesanan, dan pelacakan pengiriman pelanggan.",
+          "highlightTitle": "Operasional tanpa stok fisik",
+          "highlightSub": "Sinkronisasi katalog & pelacakan resi terstruktur",
+          "problem": "Pengelolaan ritel daring konvensional memerlukan modal stok awal yang besar, sementara pencatatan pesanan manual berisiko menimbulkan keterlambatan pembaruan resi.",
+          "objective": "Membangun alur kerja toko daring tanpa stok fisik dengan sistem pencatatan pesanan serta pemantauan resi yang tertib.",
           "responsibilities": [
-            "Kurasi katalog produk dan koordinasi keandalan pemasok terverifikasi.",
-            "Penyusunan alur kerja pemrosesan pesanan dari pembayaran hingga pembaruan resi.",
-            "Pengelolaan spreadsheet pelacakan transaksi serta layanan pelanggan."
+            "Kurasi katalog produk dan koordinasi keandalan pemasok.",
+            "Penyusunan alur pemrosesan pesanan dari pembayaran hingga pembaruan resi.",
+            "Pengelolaan spreadsheet pencatatan transaksi dan layanan pelanggan."
           ],
-          "process": "Merancang alur kerja dropshipping terintegrasi dengan pemasok terverifikasi, menyusun katalog produk berkonversi tinggi, dan membangun spreadsheet pelacakan pesanan otomatis dari pembayaran hingga pengiriman.",
-          "outcome": "Berhasil menjalankan operasional toko dengan 0% risiko inventaris mati, memangkas waktu pemrosesan pesanan menjadi di bawah 15 menit per transaksi, dan menjaga tingkat kepuasan pembeli tetap optimal.",
-          "lessonsLearned": "Standardisasi format input pesanan dan verifikasi stok pemasok sebelum promosi sangat menentukan ketepatan waktu pengiriman serta kepercayaan pelanggan.",
+          "process": "Menyusun katalog produk pada marketplace, membangun format pencatatan pesanan di Google Sheets, dan melakukan pengecekan ketersediaan pemasok sebelum konfirmasi pesanan.",
+          "workflow": "Pesanan masuk di marketplace → Verifikasi ketersediaan pemasok → Input catatan order & resi pada Google Sheets → Pemantauan pengiriman hingga selesai.",
+          "outcome": "Menjalankan operasional ritel daring tanpa modal penyimpanan stok fisik dengan pencatatan transaksi yang terstruktur dari order masuk hingga resi diterima pembeli.",
+          "lessonsLearned": "Standardisasi format input pesanan dan konfirmasi stok pemasok sejak awal membantu menjaga ketepatan waktu pengiriman serta kepercayaan pelanggan.",
+          "evidenceNote": "Etalase toko aktif di Tokopedia beserta dokumentasi internal format pencatatan order Google Sheets.",
           "metrics": [
-            "0% Risiko Stok Mati",
-            "< 15 Menit Proses Order",
-            "100% Pelacakan Terdigitalisasi"
+            "Operasional Tanpa Stok Fisik",
+            "Pencatatan Order Terstruktur",
+            "Integrasi Multi-Marketplace"
           ],
-          "tools": [
-            "Marketplace Management",
-            "Google Sheets Automation",
-            "Canva Visual Assets",
-            "Customer CRM"
-          ],
+          "tools": ["Tokopedia & TikTok Shop", "Google Sheets", "Canva", "Layanan Pelanggan"],
           "tags": ["Tokopedia", "TikTok Shop", "Google Sheets"]
         },
         "en": {
           "name": "Ronswid Shop",
-          "badge": "E-Commerce & Dropshipping Operations",
-          "title": "Ronswid Shop: Zero-Inventory Online Retail System",
-          "description": "An integrated online retail operating system combining curated product catalogs, automated order fulfillment workflows, and customer conversion optimization.",
-          "highlightTitle": "100% Zero-Inventory Risk",
-          "highlightSub": "Automated catalog sync & shipment tracking",
-          "problem": "Launching an online retail store typically requires heavy inventory capital and risks unsold stock, while manual order entry often delays shipment tracking updates.",
-          "objective": "Establish a zero-inventory online retail operation with structured order tracking and accurate fulfillment updates.",
+          "badge": "E-Commerce Operations",
+          "title": "Ronswid Shop: Non-Inventory Online Retail Workflow",
+          "overview": "An online retail venture built to coordinate curated product catalogs, structured order logs, and fulfillment tracking without physical warehouse inventory.",
+          "description": "An online retail operating workflow combining curated product listings, structured order tracking, and customer shipment coordination.",
+          "highlightTitle": "Non-inventory retail operation",
+          "highlightSub": "Structured catalog sync & shipment tracking",
+          "problem": "Traditional online retail demands significant upfront inventory capital, while unstructured manual order logging risks delayed tracking updates.",
+          "objective": "Establish a non-inventory online retail workflow with orderly transaction records and reliable tracking updates.",
           "responsibilities": [
-            "Curated product catalogs and coordinated with verified suppliers.",
-            "Designed end-to-end order processing workflows from checkout to shipment updates.",
-            "Maintained automated order-tracking spreadsheets and customer support."
+            "Curated product catalogs and coordinated availability with suppliers.",
+            "Organized order fulfillment workflows from checkout to shipment updates.",
+            "Maintained Google Sheets order logs and customer communications."
           ],
-          "process": "Designed a dropshipping workflow integrated with verified suppliers, structured high-converting product catalogs, and built automated order-tracking spreadsheets from checkout to delivery.",
-          "outcome": "Operated the store with 0% dead-stock risk, cut order processing time to under 15 minutes per transaction, and maintained high customer satisfaction.",
-          "lessonsLearned": "Standardizing order intake templates and verifying supplier availability prior to promotions keeps delivery timelines reliable.",
-          "metrics": ["0% Dead-Stock Risk", "< 15 Min Order Processing", "100% Digital Tracking"],
-          "tools": [
-            "Marketplace Management",
-            "Google Sheets Automation",
-            "Canva Visual Assets",
-            "Customer CRM"
+          "process": "Structured marketplace product listings, standardized order intake templates in Google Sheets, and verified supplier readiness prior to order fulfillment.",
+          "workflow": "Marketplace order received → Supplier availability check → Order & tracking logged in Google Sheets → Delivery monitored through completion.",
+          "outcome": "Maintained daily online retail operations without physical inventory holding costs and kept end-to-end order records organized.",
+          "lessonsLearned": "Standardizing order intake templates and checking supplier availability early improves fulfillment reliability.",
+          "evidenceNote": "Active storefront on Tokopedia supported by structured internal Google Sheets order tracking logs.",
+          "metrics": [
+            "Non-Inventory Operations",
+            "Structured Order Tracking",
+            "Multi-Marketplace Workflow"
           ],
+          "tools": ["Tokopedia & TikTok Shop", "Google Sheets", "Canva", "Customer Service"],
           "tags": ["Tokopedia", "TikTok Shop", "Google Sheets"]
         }
       }
@@ -114,62 +114,58 @@
       "locales": {
         "id": {
           "name": "Giovedi Store",
-          "badge": "Digital Services & Visual Branding",
-          "title": "Giovedi Store: Layanan Mikrotransaksi & Desain Identitas",
-          "description": "Penyedia layanan produk digital mencakup top up game online, langganan aplikasi premium, layanan sosial media, serta jasa desain identitas visual bagi komunitas esports dan kreator konten.",
-          "highlightTitle": "Layanan Instan & Klien Esports",
-          "highlightSub": "ZALTAR, YWF ESPORT, PBSG & repeat order tinggi",
-          "problem": "Komunitas gim dan kreator digital membutuhkan layanan transaksi produk digital yang instan sekaligus desain logo/identitas visual yang profesional dengan harga terjangkau dan pengerjaan cepat.",
-          "objective": "Menyediakan layanan mikrotransaksi digital berkecepatan tinggi sekaligus jasa desain identitas visual yang konsisten bagi komunitas esports dan kreator.",
+          "badge": "Layanan Digital & Identitas Visual",
+          "title": "Giovedi Store: Layanan Produk Digital & Desain Identitas",
+          "overview": "Usaha layanan produk digital dan desain grafis kustom untuk kebutuhan komunitas gim, esports, dan kreator konten.",
+          "description": "Penyedia layanan produk digital dan jasa desain identitas visual seperti logo tim, banner promosi, dan aset media sosial untuk komunitas digital.",
+          "highlightTitle": "Layanan Produk Digital & Desain Grafis",
+          "highlightSub": "Klien komunitas termasuk ZALTAR, YWF ESPORT, & PBSG",
+          "problem": "Komunitas gim dan kreator membutuhkan pemenuhan produk digital yang praktis sekaligus aset logo/identitas visual yang rapi dengan pengerjaan efisien.",
+          "objective": "Menyediakan layanan produk digital dan desain identitas visual yang konsisten melalui alur kerja template terstruktur.",
           "responsibilities": [
-            "Pengelolaan pemenuhan produk digital serta katalog layanan pada website dan media sosial.",
-            "Perancangan aset logo tim esports, banner, dan identitas visual menggunakan Adobe Photoshop dan CorelDraw.",
-            "Penanganan komunikasi klien, revisi desain, dan retensi pelanggan komunitas."
+            "Mengelola pemenuhan layanan produk digital serta katalog di website dan media sosial.",
+            "Merancang logo tim, banner, dan aset visual menggunakan Adobe Photoshop dan CorelDraw.",
+            "Menangani komunikasi klien, revisi desain, dan tindak lanjut pesanan pelanggan."
           ],
-          "process": "Menggabungkan sistem pemenuhan produk digital (top-up & voucher) dengan layanan desain grafis kustom menggunakan Adobe Photoshop dan CorelDraw berbasis template modular untuk mempercepat revisi.",
-          "outcome": "Menyelesaikan lebih dari 150+ transaksi produk digital dan proyek identitas visual (clan logo, banner, dan aset sosial media) dengan tingkat repeat order tinggi dari pelanggan komunitas.",
-          "lessonsLearned": "Pendekatan template modular pada CorelDraw dan Photoshop mempercepat waktu pengerjaan tanpa mengorbankan keunikan identitas visual setiap klien.",
+          "process": "Menggunakan template desain modular pada Adobe Photoshop dan CorelDraw serta katalog WhatsApp Business untuk mempercepat konsultasi dan revisi.",
+          "workflow": "Permintaan klien & brief → Penawaran katalog & konfirmasi pembayaran → Pengerjaan/pemenuhan layanan atau draf desain → Revisi & pengiriman file final.",
+          "outcome": "Menangani proyek desain identitas visual dan pemenuhan produk digital bagi komunitas serta tim esports (seperti ZALTAR, YWF ESPORT, dan PBSG).",
+          "lessonsLearned": "Struktur template modular pada CorelDraw dan Photoshop mempercepat waktu pengerjaan tanpa mengorbankan ciri khas visual tiap klien.",
+          "evidenceNote": "Website layanan aktif di giovedistore.com beserta kanal resmi Instagram (@giovedistore_) dan TikTok (@giovedi.store).",
           "metrics": [
-            "150+ Transaksi & Aset",
-            "Pengiriman Instan < 5 Menit",
-            "High Repeat Client Rate"
+            "Layanan Produk Digital & Desain",
+            "Template Modular Photoshop/CorelDraw",
+            "Klien Komunitas & Esports"
           ],
-          "tools": [
-            "Adobe Photoshop",
-            "CorelDraw",
-            "WhatsApp Business Catalog",
-            "Digital Payment Gateway"
-          ],
+          "tools": ["Adobe Photoshop", "CorelDraw", "WhatsApp Business", "Website Katalog"],
           "tags": ["Photoshop", "CorelDraw", "Web"]
         },
         "en": {
           "name": "Giovedi Store",
-          "badge": "Digital Services & Visual Branding",
-          "title": "Giovedi Store: Micro-Transactions & Visual Identity Design",
-          "description": "Digital services brand covering online game top-ups, premium app subscriptions, social media services, and custom visual identity design for esports communities and content creators.",
-          "highlightTitle": "Instant Service & Esports Clients",
-          "highlightSub": "ZALTAR, YWF ESPORT, PBSG & strong repeat orders",
-          "problem": "Gaming communities and digital creators need instant digital product fulfillment alongside affordable, fast-turnaround logo and visual identity design.",
-          "objective": "Deliver sub-5-minute digital fulfillment paired with modular, repeatable visual branding workflows.",
+          "badge": "Digital Services & Visual Identity",
+          "title": "Giovedi Store: Digital Fulfillment & Visual Identity Design",
+          "overview": "A digital services and custom graphic design venture serving gaming communities, esports teams, and content creators.",
+          "description": "Digital product fulfillment and visual identity design brand crafting team logos, promotional banners, and social assets for digital communities.",
+          "highlightTitle": "Digital Services & Graphic Branding",
+          "highlightSub": "Community clients including ZALTAR, YWF ESPORT, & PBSG",
+          "problem": "Gaming communities and digital creators require reliable digital service fulfillment alongside clean custom visual identity assets.",
+          "objective": "Provide consistent digital services and modular graphic design workflows with responsive client communication.",
           "responsibilities": [
-            "Operated digital fulfillment pipelines and service catalogs across web and social channels.",
-            "Designed custom esports logos, banners, and social assets in Adobe Photoshop and CorelDraw.",
-            "Managed client onboarding, design revisions, and repeat-customer relationships."
+            "Managed digital service fulfillment and listings across web and social channels.",
+            "Created custom team logos, banners, and social graphics in Adobe Photoshop and CorelDraw.",
+            "Handled client briefs, revisions, and ongoing customer communication."
           ],
-          "process": "Combined digital fulfillment (top-ups & vouchers) with custom graphic design using Adobe Photoshop and CorelDraw modular templates to accelerate revisions.",
-          "outcome": "Completed 150+ digital transactions and visual identity projects (clan logos, banners, social assets) with a strong repeat-order rate.",
-          "lessonsLearned": "Modular design templates in CorelDraw and Photoshop substantially cut revision turnaround while keeping each team identity distinct.",
+          "process": "Built modular design templates in Adobe Photoshop and CorelDraw paired with WhatsApp Business catalogs to streamline briefs and revisions.",
+          "workflow": "Client brief received → Service confirmation & payment → Design drafting or service fulfillment → Revision review & final asset handoff.",
+          "outcome": "Delivered visual identity assets and digital product services for gaming communities and esports teams including ZALTAR, YWF ESPORT, and PBSG.",
+          "lessonsLearned": "Modular design frameworks in CorelDraw and Photoshop shorten turnaround times while preserving unique client branding.",
+          "evidenceNote": "Live service portal at giovedistore.com alongside official Instagram (@giovedistore_) and TikTok (@giovedi.store).",
           "metrics": [
-            "150+ Transactions & Assets",
-            "Instant Delivery < 5 Min",
-            "High Repeat Client Rate"
+            "Digital Fulfillment & Design",
+            "Modular Photoshop/CorelDraw Workflow",
+            "Esports & Creator Clients"
           ],
-          "tools": [
-            "Adobe Photoshop",
-            "CorelDraw",
-            "WhatsApp Business Catalog",
-            "Digital Payment Gateway"
-          ],
+          "tools": ["Adobe Photoshop", "CorelDraw", "WhatsApp Business", "Service Catalog Web"],
           "tags": ["Photoshop", "CorelDraw", "Web"]
         }
       }
@@ -575,6 +571,84 @@
           "lessonsLearned": "",
           "metrics": [],
           "tools": ["HTML5", "Tailwind CSS", "Vanilla JavaScript", "Vercel"]
+        }
+      }
+    },
+    {
+      "id": "financial-expense-tracker",
+      "status": "planned",
+      "featured": false,
+      "simulatedDatasetOnly": true,
+      "categories": ["excel", "data-analysis", "administration"],
+      "previewImg": null,
+      "links": { "liveDemo": null, "github": null, "documentation": null },
+      "sampleFiles": [],
+      "locales": {
+        "id": {
+          "name": "Financial Expense Tracker",
+          "badge": "Rencana Proyek • Dataset Simulasi",
+          "title": "Financial Expense Tracker",
+          "description": "Template pencatatan pengeluaran operasional dan kategori anggaran bulanan menggunakan dataset simulasi.",
+          "tools": ["Microsoft Excel", "Data Validation"]
+        },
+        "en": {
+          "name": "Financial Expense Tracker",
+          "badge": "Planned Project • Simulated Dataset",
+          "title": "Financial Expense Tracker",
+          "description": "Monthly operational expense ledger and category budget tracking model using simulated data.",
+          "tools": ["Microsoft Excel", "Data Validation"]
+        }
+      }
+    },
+    {
+      "id": "power-bi-dashboard",
+      "status": "planned",
+      "featured": false,
+      "simulatedDatasetOnly": true,
+      "categories": ["data-analysis"],
+      "previewImg": null,
+      "links": { "liveDemo": null, "github": null, "documentation": null },
+      "sampleFiles": [],
+      "locales": {
+        "id": {
+          "name": "Power BI Dashboard",
+          "badge": "Rencana Proyek • Dataset Simulasi",
+          "title": "Power BI Operational Dashboard",
+          "description": "Visualisasi metrik kinerja operasional dan inventaris interaktif berbasis dataset simulasi.",
+          "tools": ["Power BI", "Data Modeling"]
+        },
+        "en": {
+          "name": "Power BI Dashboard",
+          "badge": "Planned Project • Simulated Dataset",
+          "title": "Power BI Operational Dashboard",
+          "description": "Interactive operational and inventory performance visualization built on simulated datasets.",
+          "tools": ["Power BI", "Data Modeling"]
+        }
+      }
+    },
+    {
+      "id": "automated-reporting-system",
+      "status": "planned",
+      "featured": false,
+      "simulatedDatasetOnly": true,
+      "categories": ["automation", "administration"],
+      "previewImg": null,
+      "links": { "liveDemo": null, "github": null, "documentation": null },
+      "sampleFiles": [],
+      "locales": {
+        "id": {
+          "name": "Automated Reporting System",
+          "badge": "Rencana Proyek • Dataset Simulasi",
+          "title": "Automated Reporting System",
+          "description": "Alur kompilasi laporan berkala dari spreadsheet menuju ringkasan dokumen standar secara otomatis.",
+          "tools": ["Google Workspace", "Microsoft Excel", "Automation"]
+        },
+        "en": {
+          "name": "Automated Reporting System",
+          "badge": "Planned Project • Simulated Dataset",
+          "title": "Automated Reporting System",
+          "description": "Periodic report compilation workflow from spreadsheets into standardized document summaries.",
+          "tools": ["Google Workspace", "Microsoft Excel", "Automation"]
         }
       }
     }

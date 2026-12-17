@@ -2,41 +2,81 @@
   {
     "id": "google-gemini-student",
     "category": "competency",
+    "categoryLabel": { "id": "Sertifikasi Profesional", "en": "Professional Certification" },
     "issuer": "Google for Education",
+    "issueDate": null,
+    "credentialId": "351c3556-fa15-4c5a-adfc-04d9d3bafe79",
     "title": "Gemini Certified Student - University",
-    "description": "Validasi penguasaan penerapan AI generatif dalam produktivitas akademik dan riset.",
-    "credentialUrl": "https://edu.google.accredible.com/351c3556-fa15-4c5a-adfc-04d9d3bafe79"
+    "description": {
+      "id": "Validasi penerapan AI generatif dalam produktivitas akademik, ringkasan informasi, dan riset.",
+      "en": "Validates practical application of generative AI in academic productivity, research, and information synthesis."
+    },
+    "relatedCompetencies": ["AI Workflow Automation", "Data Management"],
+    "credentialUrl": "https://edu.google.accredible.com/351c3556-fa15-4c5a-adfc-04d9d3bafe79",
+    "verificationHost": "edu.google.accredible.com"
   },
   {
     "id": "ms365-fundamentals",
     "category": "competency",
+    "categoryLabel": { "id": "Sertifikasi Profesional", "en": "Professional Certification" },
     "issuer": "Coursera",
+    "issueDate": null,
+    "credentialId": "0HQ10NFAJ27L",
     "title": "Microsoft 365 Certified: Fundamentals",
-    "description": "Kompetensi dasar pengelolaan dokumen korporat, kolaborasi cloud, dan ekosistem Microsoft 365.",
-    "credentialUrl": "https://www.coursera.org/account/accomplishments/specialization/0HQ10NFAJ27L"
+    "description": {
+      "id": "Kompetensi dasar pengelolaan dokumen korporat, kolaborasi cloud, dan ekosistem Microsoft 365.",
+      "en": "Foundational competency in corporate document management, cloud collaboration, and the Microsoft 365 ecosystem."
+    },
+    "relatedCompetencies": ["Microsoft 365", "Document Management"],
+    "credentialUrl": "https://www.coursera.org/account/accomplishments/specialization/0HQ10NFAJ27L",
+    "verificationHost": "coursera.org"
   },
   {
     "id": "hacktiv8-google-ai",
     "category": "training",
+    "categoryLabel": { "id": "Sertifikat Pelatihan", "en": "Training Certificate" },
     "issuer": "Hacktiv8 Indonesia",
+    "issueDate": null,
+    "credentialId": "e1900ae5-a1ac-48b5-ba7e-92443c8950a4",
     "title": "AI for Work & Career Readiness with Google AI Products",
-    "description": "Integrasi produk Google AI untuk efisiensi pekerjaan administrasi dan persiapan karir profesional.",
-    "credentialUrl": "https://students.hacktiv8.com/certificates/e1900ae5-a1ac-48b5-ba7e-92443c8950a4"
+    "description": {
+      "id": "Pemanfaatan Google AI untuk mendukung efisiensi pekerjaan administrasi dan kesiapan karier.",
+      "en": "Applying Google AI tools to improve administrative efficiency and workplace career readiness."
+    },
+    "relatedCompetencies": ["AI Workflow Automation", "Google Workspace"],
+    "credentialUrl": "https://students.hacktiv8.com/certificates/e1900ae5-a1ac-48b5-ba7e-92443c8950a4",
+    "verificationHost": "students.hacktiv8.com"
   },
   {
     "id": "dicoding-ai-basics",
     "category": "training",
+    "categoryLabel": { "id": "Sertifikat Pelatihan", "en": "Training Certificate" },
     "issuer": "Dicoding Academy",
+    "issueDate": null,
+    "credentialId": "MEPJMK32JP3V",
     "title": "Learn AI Basics (Belajar Dasar AI)",
-    "description": "Pemahaman fundamental kecerdasan buatan, pemrosesan data, dan implementasi praktis.",
-    "credentialUrl": "https://www.dicoding.com/certificates/MEPJMK32JP3V"
+    "description": {
+      "id": "Pemahaman dasar konsep kecerdasan buatan, pemrosesan data, dan penerapannya dalam alur kerja.",
+      "en": "Core understanding of artificial intelligence concepts, data processing, and practical workflow applications."
+    },
+    "relatedCompetencies": ["AI Workflow Automation", "Data Management"],
+    "credentialUrl": "https://www.dicoding.com/certificates/MEPJMK32JP3V",
+    "verificationHost": "dicoding.com"
   },
   {
     "id": "asean-ai-readiness",
     "category": "training",
+    "categoryLabel": { "id": "Sertifikat Pelatihan", "en": "Training Certificate" },
     "issuer": "ASEAN Foundation & LinkedIn (ASEAN Digital Academy)",
+    "issueDate": null,
+    "credentialId": "ADA-13",
     "title": "AI Career Readiness Training",
-    "description": "Pelatihan kesiapan karir digital regional tingkat ASEAN bersama LinkedIn.",
-    "credentialUrl": "https://ada.aseanfoundation.org/account/certificate/13/eyJpdiI6Ik44QzFXb1RQbXlhRk1nYko0SFlraEE9PSIsInZhbHVlIjoiVmp2UGEyWlBNWURBRkpPV0NIV0JYUT09IiwibWFjIjoiMGRiMjgyOTYxZThjZTEyNTBmNzk3ZTU3Y2M0M2U2NmExMjA4MzI3OWYzNzkzYWFmOTY3YWE2OGRkMGE4ZDRlZiIsInRhZyI6IiJ9"
+    "description": {
+      "id": "Pelatihan kesiapan karier digital tingkat regional ASEAN bersama LinkedIn.",
+      "en": "Regional ASEAN digital career readiness training delivered with LinkedIn."
+    },
+    "relatedCompetencies": ["Digital Operations", "AI Workflow Automation"],
+    "credentialUrl": "https://ada.aseanfoundation.org/account/certificate/13/eyJpdiI6Ik44QzFXb1RQbXlhRk1nYko0SFlraEE9PSIsInZhbHVlIjoiVmp2UGEyWlBNWURBRkpPV0NIV0JYUT09IiwibWFjIjoiMGRiMjgyOTYxZThjZTEyNTBmNzk3ZTU3Y2M0M2U2NmExMjA4MzI3OWYzNzkzYWFmOTY3YWE2OGRkMGE4ZDRlZiIsInRhZyI6IiJ9",
+    "verificationHost": "ada.aseanfoundation.org"
   }
 ]

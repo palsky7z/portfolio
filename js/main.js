@@ -1,20 +1,16 @@
 /**
- * Main Application Entry Point — Portofolio Ofal (V3.0.0)
+ * Main Application Entry Point — Portofolio Ofal (V3.1.0)
  */
 import { ANALYTICS_EVENTS, getAnalyticsSummary, initAnalytics, trackEvent } from './analytics.js';
 import { exportPortfolioPrintView, getV3ArchitectureStatus } from './v3-architecture.js';
 import { renderLucideIcons } from './lucide-icons.js';
 import { initParticles } from './particles.js';
-import {
-  initCounterObserver,
-  initRippleEffect,
-  initTypewriter,
-  runAlgorithmTrace,
-} from './animations.js';
+import { initRippleEffect, initTypewriter } from './animations.js';
 import { getCurrentLang, initTranslation, setLanguage } from './translation.js';
 import { initPortfolio, openCaseStudy, switchPortfolioTab } from './portfolio.js';
 import { initSkills } from './skills.js';
 import {
+  getPreferences,
   initPreferences,
   setCareerView,
   setExperienceMode,
@@ -33,7 +29,6 @@ import {
   openResumeModal,
   setCvFocus,
   toggleCommandPalette,
-  updateCalculator,
 } from './navigation.js';
 
 function bindUIActions() {
@@ -109,8 +104,11 @@ function bindUIActions() {
       case 'copy-portfolio-url':
         copyPortfolioUrl();
         break;
-      case 'run-trace':
-        runAlgorithmTrace();
+      case 'back-to-top':
+        window.scrollTo({
+          top: 0,
+          behavior: getPreferences().resolvedReducedMotion ? 'auto' : 'smooth',
+        });
         break;
       case 'print-resume':
         trackEvent(ANALYTICS_EVENTS.CV_DOWNLOAD, { method: 'print_pdf' });
@@ -120,10 +118,32 @@ function bindUIActions() {
         break;
     }
   });
+}
 
-  const calcInput = document.getElementById('calc-volume');
-  if (calcInput) {
-    calcInput.addEventListener('input', updateCalculator);
+async function initDynamicHighlights() {
+  try {
+    const [expRes, projRes] = await Promise.all([
+      fetch('./data/experience.json'),
+      fetch('./data/projects.json'),
+    ]);
+    if (expRes.ok) {
+      const expList = await expRes.json();
+      const internships = Array.isArray(expList)
+        ? expList.filter(item => item.category === 'professional').length
+        : 2;
+      const el = document.getElementById('metric-internships-count');
+      if (el && internships > 0) el.textContent = String(internships);
+    }
+    if (projRes.ok) {
+      const projPayload = await projRes.json();
+      const completedCount = Array.isArray(projPayload?.projects)
+        ? projPayload.projects.filter(item => item.status === 'completed').length
+        : 2;
+      const el = document.getElementById('metric-businesses-count');
+      if (el && completedCount > 0) el.textContent = String(completedCount);
+    }
+  } catch (e) {
+    // Keep accurate HTML fallback values on offline/blocked fetch
   }
 }
 
@@ -147,14 +167,11 @@ async function initApp() {
   initModalBindings();
   initCommandPalette();
   initSmoothScroll();
-  initCounterObserver();
   initTypewriter();
   initRippleEffect();
   bindUIActions();
 
-  await initTranslation();
-  await initSkills();
-  await initPortfolio();
+  await Promise.all([initTranslation(), initSkills(), initPortfolio(), initDynamicHighlights()]);
 }
 
 // Expose global helpers for backward compatibility
@@ -173,8 +190,6 @@ Object.assign(window, {
   closeModal,
   copyEmail,
   copyPortfolioUrl,
-  runAlgorithmTrace,
-  updateCalculator,
   getAnalyticsSummary,
   getV3ArchitectureStatus,
 });

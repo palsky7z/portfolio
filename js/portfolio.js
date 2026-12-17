@@ -35,14 +35,29 @@ function renderCategoryFilters(lang) {
   const container = document.getElementById('project-category-filters');
   if (!container || !projectsPayload?.categories) return;
 
-  container.innerHTML = projectsPayload.categories
+  const completed = getCompletedProjects();
+  const visibleCategories = projectsPayload.categories
+    .map(cat => {
+      const count =
+        cat.id === 'all'
+          ? completed.length
+          : completed.filter(p => (p.categories || []).includes(cat.id)).length;
+      return { ...cat, count };
+    })
+    .filter(cat => cat.id === 'all' || cat.count > 0);
+
+  if (!visibleCategories.some(cat => cat.id === activeCategory)) {
+    activeCategory = 'all';
+  }
+
+  container.innerHTML = visibleCategories
     .map(cat => {
       const label = cat.label?.[lang] || cat.label?.id || cat.id;
       const isActive = activeCategory === cat.id;
       const cls = isActive
         ? 'px-3 py-1.5 rounded-xl text-xs font-semibold transition-all bg-emerald-500 text-slate-950 shadow'
         : 'px-3 py-1.5 rounded-xl text-xs font-semibold transition-all bg-slate-900 border border-slate-800 text-slate-300 hover:border-emerald-500/40 hover:text-white';
-      return `<button type="button" data-project-category="${cat.id}" class="${cls}">${label}</button>`;
+      return `<button type="button" data-project-category="${cat.id}" aria-pressed="${isActive}" class="${cls}">${label} (${cat.count})</button>`;
     })
     .join('');
 
@@ -371,24 +386,28 @@ export async function openCaseStudy(key) {
   const labels =
     lang === 'en'
       ? {
-          problem: '1. Problem Statement',
-          objective: '2. Objective',
+          overview: '1. Project Overview',
+          problem: '2. Business Challenge',
           responsibilities: '3. Personal Responsibilities',
           process: '4. Implementation Process',
-          outcome: '5. Measurable Outcomes',
-          lessons: '6. Lessons Learned',
+          workflow: '5. Operational Workflow',
+          outcome: '6. Measurable Results',
+          lessons: '7. Lessons Learned',
+          evidence: '8. Supporting Evidence',
           tools: 'Tools & Technologies',
           live: project.links?.liveLabel?.en || 'Live Demo',
           github: 'GitHub Repository',
           docs: 'Supporting Docs',
         }
       : {
-          problem: '1. Tantangan (Problem Statement)',
-          objective: '2. Tujuan (Objective)',
+          overview: '1. Ringkasan Proyek (Project Overview)',
+          problem: '2. Tantangan Bisnis (Business Challenge)',
           responsibilities: '3. Peran & Tanggung Jawab',
           process: '4. Proses Implementasi',
-          outcome: '5. Hasil Terukur (Outcomes)',
-          lessons: '6. Pembelajaran Utama (Lessons Learned)',
+          workflow: '5. Alur Operasional (Workflow)',
+          outcome: '6. Hasil Terukur',
+          lessons: '7. Pembelajaran Utama',
+          evidence: '8. Bukti Pendukung',
           tools: 'Perangkat & Teknologi',
           live: project.links?.liveLabel?.id || 'Live Demo',
           github: 'Repositori GitHub',
@@ -463,14 +482,18 @@ export async function openCaseStudy(key) {
       </div>
 
       <div class="space-y-3.5 text-xs sm:text-sm">
+        ${
+          data.overview
+            ? `<div class="p-4 rounded-2xl bg-slate-950/70 border border-slate-800/90">
+                <h4 class="font-bold text-emerald-400 text-xs uppercase tracking-wider mb-1">${labels.overview}</h4>
+                <p class="text-slate-300 leading-relaxed">${data.overview}</p>
+              </div>`
+            : ''
+        }
+
         <div class="p-4 rounded-2xl bg-slate-950/70 border border-slate-800/90">
           <h4 class="font-bold text-rose-400 text-xs uppercase tracking-wider mb-1">${labels.problem}</h4>
           <p class="text-slate-300 leading-relaxed">${data.problem}</p>
-        </div>
-
-        <div class="p-4 rounded-2xl bg-slate-950/70 border border-slate-800/90">
-          <h4 class="font-bold text-cyan-400 text-xs uppercase tracking-wider mb-1">${labels.objective}</h4>
-          <p class="text-slate-300 leading-relaxed">${data.objective}</p>
         </div>
 
         <div class="p-4 rounded-2xl bg-slate-950/70 border border-slate-800/90">
@@ -483,6 +506,15 @@ export async function openCaseStudy(key) {
           <p class="text-slate-300 leading-relaxed">${data.process}</p>
         </div>
 
+        ${
+          data.workflow
+            ? `<div class="p-4 rounded-2xl bg-slate-950/70 border border-slate-800/90">
+                <h4 class="font-bold text-cyan-400 text-xs uppercase tracking-wider mb-1">${labels.workflow}</h4>
+                <p class="text-slate-300 leading-relaxed font-mono text-xs">${data.workflow}</p>
+              </div>`
+            : ''
+        }
+
         <div class="p-4 rounded-2xl bg-slate-950/70 border border-emerald-500/30">
           <h4 class="font-bold text-emerald-400 text-xs uppercase tracking-wider mb-1">${labels.outcome}</h4>
           <p class="text-slate-200 leading-relaxed">${data.outcome}</p>
@@ -492,6 +524,15 @@ export async function openCaseStudy(key) {
           <h4 class="font-bold text-indigo-300 text-xs uppercase tracking-wider mb-1">${labels.lessons}</h4>
           <p class="text-slate-300 leading-relaxed">${data.lessonsLearned}</p>
         </div>
+
+        ${
+          data.evidenceNote
+            ? `<div class="p-4 rounded-2xl bg-slate-950/70 border border-slate-800/90">
+                <h4 class="font-bold text-slate-300 text-xs uppercase tracking-wider mb-1">${labels.evidence}</h4>
+                <p class="text-slate-400 leading-relaxed">${data.evidenceNote}</p>
+              </div>`
+            : ''
+        }
       </div>
 
       <div>
@@ -538,57 +579,9 @@ export async function initPortfolio() {
     });
   }
 
-  const roadmapToggleBtn = document.getElementById('toggle-planned-roadmap-btn');
-  const plannedGrid = document.getElementById('planned-projects-grid');
-  if (roadmapToggleBtn && plannedGrid) {
-    roadmapToggleBtn.addEventListener('click', () => {
-      const isHidden = plannedGrid.classList.toggle('hidden');
-      roadmapToggleBtn.setAttribute('aria-expanded', String(!isHidden));
-      if (!isHidden && plannedGrid.childElementCount === 0) {
-        renderPlannedProjectsRoadmap();
-      }
-    });
-  }
-
   document.addEventListener('ofal:languagechange', () => {
     renderProjectGallery();
-    if (plannedGrid && !plannedGrid.classList.contains('hidden')) {
-      renderPlannedProjectsRoadmap();
-    }
   });
 
   renderProjectGallery();
-}
-
-function renderPlannedProjectsRoadmap() {
-  const grid = document.getElementById('planned-projects-grid');
-  if (!grid || !projectsPayload?.projects) return;
-
-  const lang = getCurrentLang() === 'en' ? 'en' : 'id';
-  const planned = projectsPayload.projects.filter(p => p.status === 'planned');
-  const statusBadge = lang === 'en' ? 'Planned • Simulated Dataset' : 'Rencana • Dataset Simulasi';
-
-  grid.innerHTML = planned
-    .map(item => {
-      const loc = item.locales?.[lang] || item.locales?.id || {};
-      const tools = (loc.tools || [])
-        .map(
-          t =>
-            `<span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[10px] text-slate-300">${t}</span>`
-        )
-        .join('');
-      return `
-        <div class="p-3.5 rounded-xl bg-slate-950/80 border border-slate-800/90 space-y-2">
-          <div class="flex items-start justify-between gap-2">
-            <h4 class="text-xs sm:text-sm font-bold text-white leading-snug">${loc.name || item.id}</h4>
-            <span class="px-2 py-0.5 rounded-full bg-amber-500/10 border border-amber-400/25 text-amber-300 text-[10px] font-semibold shrink-0">
-              ${statusBadge}
-            </span>
-          </div>
-          <p class="text-[11px] sm:text-xs text-slate-400 leading-relaxed">${loc.description || ''}</p>
-          <div class="flex flex-wrap gap-1">${tools}</div>
-        </div>
-      `;
-    })
-    .join('');
 }

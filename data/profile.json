@@ -4,6 +4,12 @@
   "monogram": "NG",
   "domain": "ofaldigital.tech",
   "url": "https://ofaldigital.tech/",
+  "location": "Jakarta, Indonesia",
+  "status": {
+    "id": "Terbuka untuk Peluang Karier • Pemagangan Nasional (MKRI)",
+    "en": "Open to Career Opportunities • Current Internship (MKRI)"
+  },
+  "lastUpdated": "2026-12-17",
   "positioning": "Public Administration & Digital Operations",
   "targetRoles": [
     "Government Institutions & CPNS",
@@ -32,9 +38,9 @@
   "phoneDisplay": "+62 813-7444-1960",
   "cvDocument": "asset/documents/CV_Naufal_Giovedi_Ronswid.pdf",
   "photo": {
+    "sm": "asset/profile/foto_ofal-sm.webp",
     "primary": "asset/profile/foto_ofal.webp",
-    "avif": "asset/profile/foto_ofal.avif",
-    "fallback": "asset/profile/foto_ofal.png",
+    "fallback": "asset/profile/foto_ofal-sm.webp",
     "ogPreview": "asset/profile/og-preview.png"
   },
   "social": {
@@ -47,6 +53,8 @@
     "gpa": "3.78",
     "gpaScale": "4.00",
     "typingSpeedWpm": 117,
-    "typingAccuracyPercent": 98
+    "typingAccuracyPercent": 98,
+    "internshipCount": 2,
+    "businessCount": 2
   }
 }

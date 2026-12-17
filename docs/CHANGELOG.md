@@ -1,5 +1,20 @@
 # Changelog
 
+## [3.1.0] - 2026-12-17 (Final Polishing, Professional Branding & Quality Control)
+
+### Added
+
+- Memperbarui profil Hero dengan penanda lokasi (`Jakarta, Indonesia`), status magang berjalan (`MKRI`), 4 kartu highlight seimbang (IPK `3.78/4.00`, `117 WPM` statis tanpa animasi nol, jumlah pengalaman magang & usaha digital yang disinkronkan secara dinamis dari `data/experience.json` dan `data/projects.json`), serta label CTA akurat **Lihat & Unduh CV**.
+- Memperbarui pengalaman berjalan **Mahkamah Konstitusi Republik Indonesia** (`Desember 2026 – Sekarang`, `Jakarta Pusat, Indonesia`) dengan 4 aktivitas terverifikasi (pelabelan inventaris buku perpustakaan, verifikasi AppSheet, pembaruan sistem manajemen aset, dan dokumentasi inventaris) serta tag `AppSheet` & `Sistem Manajemen Aset`.
+- Menambahkan indikator bagian aktif saat scroll pada navigasi sticky, tombol **Kembali ke Atas** (`#back-to-top-btn`), dan tanggal **Terakhir diperbarui: 17 Desember 2026** di footer.
+- Menyusun panduan lengkap manajemen konten untuk non-developer di `docs/CONTENT_MANAGEMENT.md`.
+
+### Changed
+
+- Melakukan audit copywriting menyeluruh di `index.html`, `data/*.json`, `locales/id.json`, dan `locales/en.json`: menghapus pengulangan antar-seksi (`#pendidikan` vs tab Pencapaian), menyempurnakan narasi _Tentang Saya_ menjadi 2 paragraf ringkas, mengubah heading sesuai standar kredibilitas (`Keahlian & Teknologi`, `Cara Saya Bekerja`, `Referensi Profesional`, `Portofolio & Prestasi`, `Mari Terhubung`), serta mengganti kalimat berlebih (_"200+"_, _"300+"_, _"100% Bebas Risiko Stok Mati"_).
+- Menyempurnakan studi kasus 10-bagian pada Ronswid Shop & Giovedi Store, filter kategori galeri dinamis (menyembunyikan kategori kosong), dan menyembunyikan bagian publik _"Peta Rencana Proyek Mendatang (10 Konsep)"_ sambil tetap menjaga data `status: "planned"` secara internal.
+- Menghilangkan indikator palsu _"Sistem 100% Beroperasi"_ di footer serta menyembunyikan panel telemetri dummy (`FPS`/`Ping`/`ONLINE 99.9%`/`Simulasi Eksekusi`) dari Pusat Kendali (`#dashboard-modal`) agar fokus pada kontrol perekrut & aksesibilitas.
+
 ## [3.0.2] - 2026-12-17 (Mobile Image Decode & Render Performance Fix)
 
 ### Performance
