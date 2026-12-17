@@ -4,7 +4,7 @@
 
 ### Added
 
-- Membuat aset logo vektor terpisah untuk **IAPA** (`asset/logos/logo-iapa.svg`).
+- Menambahkan logo resmi **IAPA** yang dioptimasi (`asset/logos/logo-iapa-sm.webp` & `asset/logos/logo-iapa.png`).
 
 ### Changed
 
