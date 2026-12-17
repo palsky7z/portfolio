@@ -1,0 +1,7 @@
+# Exclude unpublished planned project data and internal build tooling from Vercel deployment artifacts
+data/planned-projects.json
+scripts/
+src/
+.prettierrc.json
+.prettierignore
+node_modules/

@@ -1,14 +1,68 @@
 {
   "categories": [
-    { "id": "all", "label": { "id": "Semua", "en": "All" } },
-    { "id": "administration", "label": { "id": "Administrasi", "en": "Administration" } },
-    { "id": "data-analysis", "label": { "id": "Analisis Data", "en": "Data Analysis" } },
-    { "id": "excel", "label": { "id": "Microsoft Excel", "en": "Microsoft Excel" } },
-    { "id": "asset-management", "label": { "id": "Manajemen Aset", "en": "Asset Management" } },
-    { "id": "automation", "label": { "id": "Otomasi", "en": "Automation" } },
-    { "id": "ecommerce", "label": { "id": "E-Commerce", "en": "E-Commerce" } },
-    { "id": "web-dev", "label": { "id": "Pengembangan Web", "en": "Web Development" } },
-    { "id": "graphic-design", "label": { "id": "Desain Grafis", "en": "Graphic Design" } }
+    {
+      "id": "all",
+      "label": {
+        "id": "Semua",
+        "en": "All"
+      }
+    },
+    {
+      "id": "administration",
+      "label": {
+        "id": "Administrasi",
+        "en": "Administration"
+      }
+    },
+    {
+      "id": "data-analysis",
+      "label": {
+        "id": "Analisis Data",
+        "en": "Data Analysis"
+      }
+    },
+    {
+      "id": "excel",
+      "label": {
+        "id": "Microsoft Excel",
+        "en": "Microsoft Excel"
+      }
+    },
+    {
+      "id": "asset-management",
+      "label": {
+        "id": "Manajemen Aset",
+        "en": "Asset Management"
+      }
+    },
+    {
+      "id": "automation",
+      "label": {
+        "id": "Otomasi",
+        "en": "Automation"
+      }
+    },
+    {
+      "id": "ecommerce",
+      "label": {
+        "id": "E-Commerce",
+        "en": "E-Commerce"
+      }
+    },
+    {
+      "id": "web-dev",
+      "label": {
+        "id": "Pengembangan Web",
+        "en": "Web Development"
+      }
+    },
+    {
+      "id": "graphic-design",
+      "label": {
+        "id": "Desain Grafis",
+        "en": "Graphic Design"
+      }
+    }
   ],
   "projects": [
     {
@@ -17,14 +71,20 @@
       "featured": true,
       "icon": "shopping-bag",
       "categories": ["ecommerce", "excel", "automation", "administration"],
-      "primaryCategory": { "id": "E-Commerce", "en": "E-Commerce" },
+      "primaryCategory": {
+        "id": "E-Commerce",
+        "en": "E-Commerce"
+      },
       "previewAvif": "asset/projects/preview-ronswid.avif",
       "previewWebpSm": "asset/projects/preview-ronswid-sm.webp",
       "previewWebp": "asset/projects/preview-ronswid.webp",
       "previewImg": "asset/projects/preview-ronswid.png",
       "links": {
         "liveDemo": "https://www.tokopedia.com/ronswid-shop",
-        "liveLabel": { "id": "Tokopedia", "en": "Tokopedia" },
+        "liveLabel": {
+          "id": "Tokopedia",
+          "en": "Tokopedia"
+        },
         "github": null,
         "documentation": null
       },
@@ -104,7 +164,10 @@
       "previewImg": "asset/projects/preview-giovedi.png",
       "links": {
         "liveDemo": "https://giovedistore.com/",
-        "liveLabel": { "id": "Website", "en": "Website" },
+        "liveLabel": {
+          "id": "Website",
+          "en": "Website"
+        },
         "instagram": "https://www.instagram.com/giovedistore_",
         "tiktok": "https://www.tiktok.com/@giovedi.store",
         "github": null,
@@ -167,488 +230,6 @@
           ],
           "tools": ["Adobe Photoshop", "CorelDraw", "WhatsApp Business", "Service Catalog Web"],
           "tags": ["Photoshop", "CorelDraw", "Web"]
-        }
-      }
-    },
-    {
-      "id": "asset-inventory-dashboard",
-      "status": "planned",
-      "featured": false,
-      "simulatedDatasetOnly": true,
-      "categories": ["asset-management", "administration", "data-analysis"],
-      "previewImg": null,
-      "links": { "liveDemo": null, "github": null, "documentation": null },
-      "sampleFiles": [],
-      "locales": {
-        "id": {
-          "name": "Asset Inventory Management Dashboard",
-          "badge": "Rencana Proyek • Dataset Simulasi",
-          "title": "Asset Inventory Management Dashboard",
-          "description": "Konsep dashboard inventaris aset dan barang bergerak/tidak bergerak menggunakan dataset simulasi.",
-          "problem": "",
-          "objective": "",
-          "responsibilities": [],
-          "process": "",
-          "outcome": "",
-          "lessonsLearned": "",
-          "metrics": [],
-          "tools": ["Microsoft Excel", "Data Visualization"]
-        },
-        "en": {
-          "name": "Asset Inventory Management Dashboard",
-          "badge": "Planned Project • Simulated Dataset",
-          "title": "Asset Inventory Management Dashboard",
-          "description": "Concept dashboard for tracking asset inventory and condition logs using simulated datasets.",
-          "problem": "",
-          "objective": "",
-          "responsibilities": [],
-          "process": "",
-          "outcome": "",
-          "lessonsLearned": "",
-          "metrics": [],
-          "tools": ["Microsoft Excel", "Data Visualization"]
-        }
-      }
-    },
-    {
-      "id": "incoming-outgoing-letter-mgmt",
-      "status": "planned",
-      "featured": false,
-      "simulatedDatasetOnly": true,
-      "categories": ["administration", "automation"],
-      "previewImg": null,
-      "links": { "liveDemo": null, "github": null, "documentation": null },
-      "sampleFiles": [],
-      "locales": {
-        "id": {
-          "name": "Incoming and Outgoing Letter Management",
-          "badge": "Rencana Proyek • Dataset Simulasi",
-          "title": "Incoming and Outgoing Letter Management",
-          "description": "Rancangan sistem pencatatan agenda surat masuk dan surat keluar berbasis dataset simulasi.",
-          "problem": "",
-          "objective": "",
-          "responsibilities": [],
-          "process": "",
-          "outcome": "",
-          "lessonsLearned": "",
-          "metrics": [],
-          "tools": ["Google Workspace", "Google Sheets"]
-        },
-        "en": {
-          "name": "Incoming and Outgoing Letter Management",
-          "badge": "Planned Project • Simulated Dataset",
-          "title": "Incoming and Outgoing Letter Management",
-          "description": "Planned registry and tracking system for incoming and outgoing correspondence using simulated datasets.",
-          "problem": "",
-          "objective": "",
-          "responsibilities": [],
-          "process": "",
-          "outcome": "",
-          "lessonsLearned": "",
-          "metrics": [],
-          "tools": ["Google Workspace", "Google Sheets"]
-        }
-      }
-    },
-    {
-      "id": "excel-sales-dashboard",
-      "status": "planned",
-      "featured": false,
-      "simulatedDatasetOnly": true,
-      "categories": ["excel", "data-analysis", "ecommerce"],
-      "previewImg": null,
-      "links": { "liveDemo": null, "github": null, "documentation": null },
-      "sampleFiles": [],
-      "locales": {
-        "id": {
-          "name": "Excel Sales Dashboard",
-          "badge": "Rencana Proyek • Dataset Simulasi",
-          "title": "Excel Sales Dashboard",
-          "description": "Template dashboard penjualan interaktif di Microsoft Excel menggunakan data simulasi.",
-          "problem": "",
-          "objective": "",
-          "responsibilities": [],
-          "process": "",
-          "outcome": "",
-          "lessonsLearned": "",
-          "metrics": [],
-          "tools": ["Microsoft Excel", "PivotTable"]
-        },
-        "en": {
-          "name": "Excel Sales Dashboard",
-          "badge": "Planned Project • Simulated Dataset",
-          "title": "Excel Sales Dashboard",
-          "description": "Interactive Microsoft Excel sales analytics template built on simulated datasets.",
-          "problem": "",
-          "objective": "",
-          "responsibilities": [],
-          "process": "",
-          "outcome": "",
-          "lessonsLearned": "",
-          "metrics": [],
-          "tools": ["Microsoft Excel", "PivotTable"]
-        }
-      }
-    },
-    {
-      "id": "inventory-monitoring-system",
-      "status": "planned",
-      "featured": false,
-      "simulatedDatasetOnly": true,
-      "categories": ["asset-management", "excel"],
-      "previewImg": null,
-      "links": { "liveDemo": null, "github": null, "documentation": null },
-      "sampleFiles": [],
-      "locales": {
-        "id": {
-          "name": "Inventory Monitoring System",
-          "badge": "Rencana Proyek • Dataset Simulasi",
-          "title": "Inventory Monitoring System",
-          "description": "Konsep pemantauan stok masuk/keluar dan ambang batas pengadaan dengan data simulasi.",
-          "problem": "",
-          "objective": "",
-          "responsibilities": [],
-          "process": "",
-          "outcome": "",
-          "lessonsLearned": "",
-          "metrics": [],
-          "tools": ["Microsoft Excel", "Google Sheets"]
-        },
-        "en": {
-          "name": "Inventory Monitoring System",
-          "badge": "Planned Project • Simulated Dataset",
-          "title": "Inventory Monitoring System",
-          "description": "Planned stock movement and reorder threshold tracker using simulated datasets.",
-          "problem": "",
-          "objective": "",
-          "responsibilities": [],
-          "process": "",
-          "outcome": "",
-          "lessonsLearned": "",
-          "metrics": [],
-          "tools": ["Microsoft Excel", "Google Sheets"]
-        }
-      }
-    },
-    {
-      "id": "employee-attendance-dashboard",
-      "status": "planned",
-      "featured": false,
-      "simulatedDatasetOnly": true,
-      "categories": ["administration", "excel", "data-analysis"],
-      "previewImg": null,
-      "links": { "liveDemo": null, "github": null, "documentation": null },
-      "sampleFiles": [],
-      "locales": {
-        "id": {
-          "name": "Employee Attendance Dashboard",
-          "badge": "Rencana Proyek • Dataset Simulasi",
-          "title": "Employee Attendance Dashboard",
-          "description": "Rancangan rekapitulasi absensi dan ketepatan waktu karyawan berbasis data simulasi.",
-          "problem": "",
-          "objective": "",
-          "responsibilities": [],
-          "process": "",
-          "outcome": "",
-          "lessonsLearned": "",
-          "metrics": [],
-          "tools": ["Microsoft Excel"]
-        },
-        "en": {
-          "name": "Employee Attendance Dashboard",
-          "badge": "Planned Project • Simulated Dataset",
-          "title": "Employee Attendance Dashboard",
-          "description": "Planned employee attendance and punctuality recap dashboard using simulated datasets.",
-          "problem": "",
-          "objective": "",
-          "responsibilities": [],
-          "process": "",
-          "outcome": "",
-          "lessonsLearned": "",
-          "metrics": [],
-          "tools": ["Microsoft Excel"]
-        }
-      }
-    },
-    {
-      "id": "automated-document-generation",
-      "status": "planned",
-      "featured": false,
-      "simulatedDatasetOnly": true,
-      "categories": ["automation", "administration"],
-      "previewImg": null,
-      "links": { "liveDemo": null, "github": null, "documentation": null },
-      "sampleFiles": [],
-      "locales": {
-        "id": {
-          "name": "Automated Document Generation",
-          "badge": "Rencana Proyek • Dataset Simulasi",
-          "title": "Automated Document Generation",
-          "description": "Konsep pembuatan surat dan laporan otomatis dari spreadsheet ke template dokumen menggunakan data simulasi.",
-          "problem": "",
-          "objective": "",
-          "responsibilities": [],
-          "process": "",
-          "outcome": "",
-          "lessonsLearned": "",
-          "metrics": [],
-          "tools": ["Google Workspace", "Node.js"]
-        },
-        "en": {
-          "name": "Automated Document Generation",
-          "badge": "Planned Project • Simulated Dataset",
-          "title": "Automated Document Generation",
-          "description": "Planned template-based document generation workflow from spreadsheet records using simulated data.",
-          "problem": "",
-          "objective": "",
-          "responsibilities": [],
-          "process": "",
-          "outcome": "",
-          "lessonsLearned": "",
-          "metrics": [],
-          "tools": ["Google Workspace", "Node.js"]
-        }
-      }
-    },
-    {
-      "id": "digital-archive-management",
-      "status": "planned",
-      "featured": false,
-      "simulatedDatasetOnly": true,
-      "categories": ["administration", "asset-management"],
-      "previewImg": null,
-      "links": { "liveDemo": null, "github": null, "documentation": null },
-      "sampleFiles": [],
-      "locales": {
-        "id": {
-          "name": "Digital Archive Management",
-          "badge": "Rencana Proyek • Dataset Simulasi",
-          "title": "Digital Archive Management",
-          "description": "Rancangan indeks pengarsipan digital, penamaan berkas terstandar, dan pencarian arsip menggunakan data simulasi.",
-          "problem": "",
-          "objective": "",
-          "responsibilities": [],
-          "process": "",
-          "outcome": "",
-          "lessonsLearned": "",
-          "metrics": [],
-          "tools": ["Google Drive", "Metadata Indexing"]
-        },
-        "en": {
-          "name": "Digital Archive Management",
-          "badge": "Planned Project • Simulated Dataset",
-          "title": "Digital Archive Management",
-          "description": "Planned digital archive index with standardized naming conventions using simulated datasets.",
-          "problem": "",
-          "objective": "",
-          "responsibilities": [],
-          "process": "",
-          "outcome": "",
-          "lessonsLearned": "",
-          "metrics": [],
-          "tools": ["Google Drive", "Metadata Indexing"]
-        }
-      }
-    },
-    {
-      "id": "ai-administrative-assistant",
-      "status": "planned",
-      "featured": false,
-      "simulatedDatasetOnly": true,
-      "categories": ["automation", "administration"],
-      "previewImg": null,
-      "links": { "liveDemo": null, "github": null, "documentation": null },
-      "sampleFiles": [],
-      "locales": {
-        "id": {
-          "name": "AI Administrative Assistant",
-          "badge": "Rencana Proyek • Dataset Simulasi",
-          "title": "AI Administrative Assistant",
-          "description": "Konsep asisten alur kerja AI untuk perangkuman notulensi dan draf korespondensi administratif dengan data simulasi.",
-          "problem": "",
-          "objective": "",
-          "responsibilities": [],
-          "process": "",
-          "outcome": "",
-          "lessonsLearned": "",
-          "metrics": [],
-          "tools": ["Google Gemini", "ChatGPT", "Node.js"]
-        },
-        "en": {
-          "name": "AI Administrative Assistant",
-          "badge": "Planned Project • Simulated Dataset",
-          "title": "AI Administrative Assistant",
-          "description": "Concept AI workflow assistant for meeting note summaries and administrative correspondence drafts using simulated data.",
-          "problem": "",
-          "objective": "",
-          "responsibilities": [],
-          "process": "",
-          "outcome": "",
-          "lessonsLearned": "",
-          "metrics": [],
-          "tools": ["Google Gemini", "ChatGPT", "Node.js"]
-        }
-      }
-    },
-    {
-      "id": "public-policy-data-analysis",
-      "status": "planned",
-      "featured": false,
-      "simulatedDatasetOnly": true,
-      "categories": ["data-analysis", "administration"],
-      "previewImg": null,
-      "links": { "liveDemo": null, "github": null, "documentation": null },
-      "sampleFiles": [],
-      "locales": {
-        "id": {
-          "name": "Public Policy Data Analysis",
-          "badge": "Rencana Proyek • Dataset Simulasi",
-          "title": "Public Policy Data Analysis",
-          "description": "Studi analisis indikator pelayanan publik berbasis dataset simulasi dan terbuka.",
-          "problem": "",
-          "objective": "",
-          "responsibilities": [],
-          "process": "",
-          "outcome": "",
-          "lessonsLearned": "",
-          "metrics": [],
-          "tools": ["Microsoft Excel", "Zotero"]
-        },
-        "en": {
-          "name": "Public Policy Data Analysis",
-          "badge": "Planned Project • Simulated Dataset",
-          "title": "Public Policy Data Analysis",
-          "description": "Public service indicator study structured on simulated and open datasets.",
-          "problem": "",
-          "objective": "",
-          "responsibilities": [],
-          "process": "",
-          "outcome": "",
-          "lessonsLearned": "",
-          "metrics": [],
-          "tools": ["Microsoft Excel", "Zotero"]
-        }
-      }
-    },
-    {
-      "id": "personal-portfolio-website",
-      "status": "planned",
-      "featured": false,
-      "simulatedDatasetOnly": false,
-      "categories": ["web-dev", "automation"],
-      "previewImg": null,
-      "links": {
-        "liveDemo": "https://ofaldigital.tech/",
-        "github": "https://github.com/palsky7z/portfolio",
-        "documentation": "docs/ARCHITECTURE.md"
-      },
-      "sampleFiles": [],
-      "locales": {
-        "id": {
-          "name": "Personal Portfolio Website",
-          "badge": "Dokumentasi Studi Kasus • Rencana Publikasi",
-          "title": "Personal Portfolio Website (ofaldigital.tech)",
-          "description": "Dokumentasi arsitektur modular, optimasi Lighthouse, dan alur CI/CD portofolio statis pada Vercel.",
-          "problem": "",
-          "objective": "",
-          "responsibilities": [],
-          "process": "",
-          "outcome": "",
-          "lessonsLearned": "",
-          "metrics": [],
-          "tools": ["HTML5", "Tailwind CSS", "Vanilla JavaScript", "Vercel"]
-        },
-        "en": {
-          "name": "Personal Portfolio Website",
-          "badge": "Case Study Draft • Planned Publication",
-          "title": "Personal Portfolio Website (ofaldigital.tech)",
-          "description": "Architecture documentation, Lighthouse optimization, and static CI/CD workflow on Vercel.",
-          "problem": "",
-          "objective": "",
-          "responsibilities": [],
-          "process": "",
-          "outcome": "",
-          "lessonsLearned": "",
-          "metrics": [],
-          "tools": ["HTML5", "Tailwind CSS", "Vanilla JavaScript", "Vercel"]
-        }
-      }
-    },
-    {
-      "id": "financial-expense-tracker",
-      "status": "planned",
-      "featured": false,
-      "simulatedDatasetOnly": true,
-      "categories": ["excel", "data-analysis", "administration"],
-      "previewImg": null,
-      "links": { "liveDemo": null, "github": null, "documentation": null },
-      "sampleFiles": [],
-      "locales": {
-        "id": {
-          "name": "Financial Expense Tracker",
-          "badge": "Rencana Proyek • Dataset Simulasi",
-          "title": "Financial Expense Tracker",
-          "description": "Template pencatatan pengeluaran operasional dan kategori anggaran bulanan menggunakan dataset simulasi.",
-          "tools": ["Microsoft Excel", "Data Validation"]
-        },
-        "en": {
-          "name": "Financial Expense Tracker",
-          "badge": "Planned Project • Simulated Dataset",
-          "title": "Financial Expense Tracker",
-          "description": "Monthly operational expense ledger and category budget tracking model using simulated data.",
-          "tools": ["Microsoft Excel", "Data Validation"]
-        }
-      }
-    },
-    {
-      "id": "power-bi-dashboard",
-      "status": "planned",
-      "featured": false,
-      "simulatedDatasetOnly": true,
-      "categories": ["data-analysis"],
-      "previewImg": null,
-      "links": { "liveDemo": null, "github": null, "documentation": null },
-      "sampleFiles": [],
-      "locales": {
-        "id": {
-          "name": "Power BI Dashboard",
-          "badge": "Rencana Proyek • Dataset Simulasi",
-          "title": "Power BI Operational Dashboard",
-          "description": "Visualisasi metrik kinerja operasional dan inventaris interaktif berbasis dataset simulasi.",
-          "tools": ["Power BI", "Data Modeling"]
-        },
-        "en": {
-          "name": "Power BI Dashboard",
-          "badge": "Planned Project • Simulated Dataset",
-          "title": "Power BI Operational Dashboard",
-          "description": "Interactive operational and inventory performance visualization built on simulated datasets.",
-          "tools": ["Power BI", "Data Modeling"]
-        }
-      }
-    },
-    {
-      "id": "automated-reporting-system",
-      "status": "planned",
-      "featured": false,
-      "simulatedDatasetOnly": true,
-      "categories": ["automation", "administration"],
-      "previewImg": null,
-      "links": { "liveDemo": null, "github": null, "documentation": null },
-      "sampleFiles": [],
-      "locales": {
-        "id": {
-          "name": "Automated Reporting System",
-          "badge": "Rencana Proyek • Dataset Simulasi",
-          "title": "Automated Reporting System",
-          "description": "Alur kompilasi laporan berkala dari spreadsheet menuju ringkasan dokumen standar secara otomatis.",
-          "tools": ["Google Workspace", "Microsoft Excel", "Automation"]
-        },
-        "en": {
-          "name": "Automated Reporting System",
-          "badge": "Planned Project • Simulated Dataset",
-          "title": "Automated Reporting System",
-          "description": "Periodic report compilation workflow from spreadsheets into standardized document summaries.",
-          "tools": ["Google Workspace", "Microsoft Excel", "Automation"]
         }
       }
     }

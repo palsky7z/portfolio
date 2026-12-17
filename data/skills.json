@@ -13,11 +13,15 @@
       "en": "Governance & Inventory"
     },
     "evidence": {
-      "id": "Menjalankan pelabelan inventaris buku, verifikasi data melalui AppSheet, serta pembaruan data aset BMN di Mahkamah Konstitusi RI.",
-      "en": "Performing book inventory labeling, record verification via AppSheet, and asset system updates for BMN governance at the Constitutional Court of RI."
+      "id": "Melaksanakan pelabelan inventaris buku perpustakaan, verifikasi dan pencocokan data melalui AppSheet, penyesuaian data ke dalam master aset BMN, penandaan buku terpindai, serta dokumentasi administratif inventaris.",
+      "en": "Conducting library inventory labeling, AppSheet verification, reconciling records into the BMN asset master, marking scanned books, and maintaining administrative inventory documentation."
     },
     "related": [
-      { "label": "Mahkamah Konstitusi RI", "type": "section", "target": "#pengalaman" },
+      {
+        "label": "Mahkamah Konstitusi Republik Indonesia",
+        "type": "section",
+        "target": "#pengalaman"
+      },
       { "label": "Konferensi IAPA", "type": "section", "target": "#pengalaman" }
     ]
   },
@@ -57,8 +61,8 @@
       "en": "Word, Excel, PowerPoint"
     },
     "evidence": {
-      "id": "Tersertifikasi Microsoft 365 Fundamentals; menyusun formula rekapitulasi harian di Excel untuk mempercepat pengecekan data operasional.",
-      "en": "Certified in Microsoft 365 Fundamentals; built structured daily Excel recap formulas to speed up operational data verification."
+      "id": "Tersertifikasi Microsoft 365 Fundamentals; menyusun formula rekapitulasi laporan harian terstruktur di Excel untuk mempermudah pengecekan data operasional.",
+      "en": "Certified in Microsoft 365 Fundamentals; structured daily Excel reporting formulas to organize and streamline operational data verification."
     },
     "related": [
       { "label": "PT Agro Muko", "type": "section", "target": "#pengalaman" },

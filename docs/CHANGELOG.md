@@ -5,7 +5,10 @@
 ### Added
 
 - Memperbarui profil Hero dengan penanda lokasi (`Jakarta, Indonesia`), status magang berjalan (`MKRI`), 4 kartu highlight seimbang (IPK `3.78/4.00`, `117 WPM` statis tanpa animasi nol, jumlah pengalaman magang & usaha digital yang disinkronkan secara dinamis dari `data/experience.json` dan `data/projects.json`), serta label CTA akurat **Lihat & Unduh CV**.
-- Memperbarui pengalaman berjalan **Mahkamah Konstitusi Republik Indonesia** (`Desember 2026 – Sekarang`, `Jakarta Pusat, Indonesia`) dengan 4 aktivitas terverifikasi (pelabelan inventaris buku perpustakaan, verifikasi AppSheet, pembaruan sistem manajemen aset, dan dokumentasi inventaris) serta tag `AppSheet` & `Sistem Manajemen Aset`.
+- Memperbarui pengalaman berjalan **Mahkamah Konstitusi Republik Indonesia** (`Desember 2026 – Sekarang`, `Jakarta Pusat, Indonesia`) dengan 6 aktivitas terverifikasi (pelabelan inventaris buku perpustakaan, verifikasi AppSheet, penyesuaian data ke master aset BMN, penandaan buku terpindai, pembaruan data pada master aset BMN, dan dokumentasi administratif inventaris) serta tag `AppSheet` & `Master Aset BMN` tanpa klaim laporan mutasi.
+- Mengosongkan tanggal magang PT Agro Muko hingga terkonfirmasi pemilik dan mengganti klaim estimasi `30%` dengan deskripsi kualitatif penyusunan formula Excel terstruktur.
+- Menerapkan generator _Single Source of Truth_ (`scripts/build-content.mjs`) yang menyinkronkan bagian statis `index.html`, `locales/id.json`, `locales/en.json`, dan `data/cv-focus.json` langsung dari `/data/*.json` saat build, serta skrip validasi otomatis (`scripts/validate.mjs` lewat `npm run validate`).
+- Memisahkan draf proyek rencana ke `data/planned-projects.json` dan mengecualikannya dari artefak deployment produksi melalui `.vercelignore`.
 - Menambahkan indikator bagian aktif saat scroll pada navigasi sticky, tombol **Kembali ke Atas** (`#back-to-top-btn`), dan tanggal **Terakhir diperbarui: 17 Desember 2026** di footer.
 - Menyusun panduan lengkap manajemen konten untuk non-developer di `docs/CONTENT_MANAGEMENT.md`.
 

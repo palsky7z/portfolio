@@ -29,13 +29,13 @@
       "milestones": [
         {
           "id": "agro-muko-ops",
-          "label": "PT Agro Muko — Pengarsipan 200+ dokumen/bulan & optimasi Excel (-30% waktu pengecekan)",
+          "label": "PT Agro Muko — Pengarsipan dokumen operasional & penyusunan formula rekap Excel harian",
           "completedDate": null,
           "artifactRef": "#pengalaman"
         },
         {
           "id": "mkri-bmn",
-          "label": "Mahkamah Konstitusi RI (MagangHub) — Penatausahaan & verifikasi Barang Milik Negara (BMN)",
+          "label": "Mahkamah Konstitusi Republik Indonesia (MagangHub) — Pelabelan inventaris buku, verifikasi AppSheet, dan pembaruan master aset BMN",
           "completedDate": null,
           "artifactRef": "#pengalaman"
         }

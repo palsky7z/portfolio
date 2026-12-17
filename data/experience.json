@@ -5,6 +5,7 @@
     "isCurrent": true,
     "startDate": "2026-12",
     "endDate": null,
+    "icon": "landmark",
     "employmentType": {
       "id": "MagangHub Kemnaker RI",
       "en": "MagangHub Kemnaker RI Internship"
@@ -19,6 +20,9 @@
     },
     "logo": "asset/logos/logo-mkri-sm.webp",
     "logoAlt": "Logo Mahkamah Konstitusi Republik Indonesia",
+    "logoContainerClass": "w-11 h-11 p-1.5",
+    "logoWidth": 140,
+    "logoHeight": 140,
     "role": {
       "id": "Penatausaha Barang Milik Negara (BMN)",
       "en": "State Asset Administrator (BMN)"
@@ -27,19 +31,23 @@
       "id": "Jakarta Pusat, Indonesia",
       "en": "Central Jakarta, Indonesia"
     },
-    "tools": ["AppSheet", "Sistem Manajemen Aset"],
+    "tools": ["AppSheet", "Master Aset BMN"],
     "responsibilities": {
       "id": [
-        "Melaksanakan pelabelan inventaris buku di Perpustakaan Mahkamah Konstitusi Republik Indonesia.",
-        "Melakukan verifikasi dan pencocokan data inventaris buku menggunakan aplikasi AppSheet.",
-        "Melakukan pembaruan data inventaris pada sistem manajemen aset setelah proses pemindaian.",
-        "Mendukung ketertiban pencatatan dan dokumentasi administratif inventaris."
+        "Pelabelan inventaris buku perpustakaan.",
+        "Verifikasi dan pencocokan data melalui AppSheet.",
+        "Penyesuaian data inventaris buku yang belum terinput ke dalam master aset BMN.",
+        "Penandaan buku yang telah dipindai.",
+        "Pembaruan data inventaris pada master aset BMN.",
+        "Dokumentasi administratif inventaris."
       ],
       "en": [
-        "Executing book inventory labeling at the Library of the Constitutional Court of the Republic of Indonesia.",
-        "Verifying and reconciling book inventory records using the AppSheet application.",
-        "Updating inventory records in the asset management system following barcode/data scanning.",
-        "Supporting orderly administrative record-keeping and inventory documentation."
+        "Labeling library book inventory.",
+        "Verifying and reconciling inventory data via AppSheet.",
+        "Reconciling unrecorded book inventory entries into the BMN asset master.",
+        "Marking books that have been scanned.",
+        "Updating inventory records in the BMN asset master.",
+        "Maintaining administrative inventory documentation."
       ]
     },
     "achievements": {
@@ -53,13 +61,14 @@
     "isCurrent": false,
     "startDate": null,
     "endDate": null,
+    "icon": "building-2",
     "employmentType": {
-      "id": "Magang Korporat",
+      "id": "Magang Industri",
       "en": "Corporate Internship"
     },
     "period": {
-      "id": "Program Magang Industri",
-      "en": "Industry Internship Program"
+      "id": "",
+      "en": ""
     },
     "organization": {
       "id": "PT Agro Muko (SIPEF Group)",
@@ -67,6 +76,9 @@
     },
     "logo": "asset/logos/logo-agromuko-sm.webp",
     "logoAlt": "Logo PT Agro Muko",
+    "logoContainerClass": "w-11 h-11 p-1.5",
+    "logoWidth": 128,
+    "logoHeight": 128,
     "role": {
       "id": "Staf Tata Usaha / Administrasi Perkantoran",
       "en": "Administration & Office Operations Staff"
@@ -78,18 +90,18 @@
     "tools": ["Microsoft Excel", "Pengarsipan Digital"],
     "responsibilities": {
       "id": [
-        "Mengelola pengarsipan fisik dan digital untuk lebih dari 200 dokumen operasional bulanan, termasuk absensi karyawan, laporan panen, dan logistik kebun."
+        "Mengelola pengarsipan fisik dan digital untuk lebih dari 200 dokumen operasional bulanan (absensi karyawan, laporan panen, dan logistik kebun)."
       ],
       "en": [
-        "Managed physical and digital archiving for more than 200 monthly operational documents, including employee attendance, harvest logs, and estate logistics."
+        "Managed physical and digital archiving for more than 200 monthly operational documents (employee attendance, harvest reports, and estate logistics)."
       ]
     },
     "achievements": {
       "id": [
-        "Mempercepat rekapitulasi laporan harian menggunakan formula terstruktur di Microsoft Excel hingga memangkas waktu pengecekan data sekitar 30%."
+        "Menyusun formula rekapitulasi laporan harian terstruktur di Microsoft Excel untuk mempermudah dan mempercepat proses pengecekan data operasional."
       ],
       "en": [
-        "Streamlined daily report consolidation using structured Microsoft Excel formulas, reducing data verification time by around 30%."
+        "Structured daily Microsoft Excel reporting formulas to organize and streamline operational data verification."
       ]
     }
   },
@@ -99,6 +111,7 @@
     "isCurrent": false,
     "startDate": "2025",
     "endDate": "2025",
+    "icon": "file-signature",
     "employmentType": {
       "id": "Pengabdian Masyarakat",
       "en": "Community Service"
@@ -113,6 +126,9 @@
     },
     "logo": "asset/logos/logo-unand-sm.webp",
     "logoAlt": "Logo Universitas Andalas",
+    "logoContainerClass": "w-11 h-11 p-1.5",
+    "logoWidth": 131,
+    "logoHeight": 160,
     "role": {
       "id": "Sekretaris KKN Nagari Batu Banyak",
       "en": "Secretary of KKN Nagari Batu Banyak"
@@ -132,7 +148,7 @@
     },
     "achievements": {
       "id": [
-        "Menata pelacakan jadwal dan dokumentasi berbasis Google Workspace sehingga seluruh program kerja terselesaikan tepat waktu."
+        "Menata pelacakan jadwal serta dokumentasi berbasis Google Workspace sehingga program kerja terselesaikan tepat waktu."
       ],
       "en": [
         "Organized Google Workspace schedule and documentation tracking to support timely completion of all work programs."
@@ -145,6 +161,7 @@
     "isCurrent": false,
     "startDate": "2024",
     "endDate": "2024",
+    "icon": "trophy",
     "employmentType": {
       "id": "Kepemimpinan Acara",
       "en": "Leadership Experience"
@@ -159,6 +176,9 @@
     },
     "logo": "asset/logos/logo-unand-sm.webp",
     "logoAlt": "Logo Universitas Andalas",
+    "logoContainerClass": "w-11 h-11 p-1.5",
+    "logoWidth": 131,
+    "logoHeight": 160,
     "role": {
       "id": "Ketua Pelaksana Pekan Olahraga Mahasiswa (POM)",
       "en": "Chief Organizer of Student Sports Week (POM)"
@@ -191,6 +211,7 @@
     "isCurrent": false,
     "startDate": "2023",
     "endDate": "2023",
+    "icon": "landmark",
     "employmentType": {
       "id": "Konferensi Nasional",
       "en": "National Conference"
@@ -205,6 +226,9 @@
     },
     "logo": "asset/logos/logo-iapa-sm.webp",
     "logoAlt": "Logo IAPA",
+    "logoContainerClass": "w-14 h-11 p-1",
+    "logoWidth": 140,
+    "logoHeight": 57,
     "role": {
       "id": "Asisten Logistik Konferensi Nasional (IAPA)",
       "en": "National Conference Logistics Assistant (IAPA)"
@@ -217,11 +241,11 @@
     "responsibilities": {
       "id": [
         "Mengelola inventaris perlengkapan dan kesiapan teknis konferensi akademik Indonesian Association for Public Administration (IAPA) bagi akademisi dan praktisi.",
-        "Mendukung koordinasi kesiapan ruang, distribusi perlengkapan sesi, dan kelancaran operasional selama konferensi berlangsung."
+        "Mendukung koordinasi kesiapan ruang, distribusi perlengkapan sesi, dan kelancaran operasional teknis selama konferensi berlangsung."
       ],
       "en": [
         "Managed equipment inventory and technical readiness for the Indonesian Association for Public Administration (IAPA) academic conference for scholars and practitioners.",
-        "Supported room readiness coordination, session supply distribution, and smooth conference operations."
+        "Supported room readiness coordination, session supply distribution, and smooth technical operations throughout the conference."
       ]
     },
     "achievements": {
@@ -235,6 +259,7 @@
     "isCurrent": false,
     "startDate": "2023",
     "endDate": "2023",
+    "icon": "globe",
     "employmentType": {
       "id": "Pengalaman Organisasi",
       "en": "Organizational Experience"
@@ -249,6 +274,9 @@
     },
     "logo": "asset/logos/logo-aiesec-sm.webp",
     "logoAlt": "Logo AIESEC",
+    "logoContainerClass": "w-11 h-11 p-1.5",
+    "logoWidth": 160,
+    "logoHeight": 160,
     "role": {
       "id": "Proyek Lokal Youthfest — AIESEC in Unand",
       "en": "Youthfest Local Project — AIESEC in Unand"
@@ -261,7 +289,7 @@
     "responsibilities": {
       "id": [
         "Berkontribusi dalam pelaksanaan proyek lokal Youthfest AIESEC in Unand yang berfokus pada implementasi SDGs No. 8 (Decent Work and Economic Growth) melalui edukasi UMKM lokal.",
-        "Mendukung operasional lapangan serta penyampaian materi penguatan usaha bagi pelaku UMKM lokal."
+        "Mendukung operasional lapangan serta penyampaian edukasi penguatan kapasitas usaha bagi pelaku UMKM lokal."
       ],
       "en": [
         "Contributed to the Youthfest local project by AIESEC in Unand focusing on UN SDGs No. 8 (Decent Work and Economic Growth) through local MSME outreach.",

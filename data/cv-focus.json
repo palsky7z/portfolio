@@ -1,0 +1,18 @@
+{
+  "general": {
+    "id": "Ringkasan terpadu Administrasi Publik, penatausahaan BMN di Mahkamah Konstitusi Republik Indonesia (AppSheet & Master Aset BMN), tata usaha korporat PT Agro Muko (SIPEF Group), serta operasional usaha digital Ronswid Shop & Giovedi Store.",
+    "en": "Unified profile across Public Administration, State Asset (BMN) administration at the Constitutional Court of the Republic of Indonesia (AppSheet & BMN Asset Master), corporate office administration at PT Agro Muko (SIPEF Group), and digital operations (Ronswid Shop & Giovedi Store)."
+  },
+  "cpns-gov": {
+    "id": "Fokus Instansi Pemerintah / CPNS: S.AP Universitas Andalas (IPK 3.78/4.00 Cum Laude), Penatausaha Barang Milik Negara (BMN) Mahkamah Konstitusi Republik Indonesia (pelabelan inventaris buku perpustakaan, verifikasi AppSheet, pembaruan master aset BMN, Desember 2026 – Sekarang), Sekretaris KKN Unand, serta kecepatan ketik 117 WPM (akurasi 98%).",
+    "en": "Government / Civil Service Focus: B.A. Public Administration (GPA 3.78/4.00 Cum Laude), State Asset Administrator (BMN) at Constitutional Court of the Republic of Indonesia (library inventory labeling, AppSheet verification, BMN asset master updates, December 2026 – Present), KKN Secretary, and 117 WPM typing (98% accuracy)."
+  },
+  "bumn": {
+    "id": "Fokus BUMN & Korporat: Staf Tata Usaha PT Agro Muko (SIPEF Group) (pengarsipan dokumen operasional & rekapitulasi laporan harian Microsoft Excel terstruktur), sertifikasi Microsoft 365 Fundamentals, serta Ketua Pelaksana Pekan Olahraga Mahasiswa (POM).",
+    "en": "SOE & Corporate Focus: Administration Staff at PT Agro Muko (SIPEF Group) (operational archiving & structured daily Microsoft Excel report consolidation), Microsoft 365 Fundamentals certified, and Chief Organizer of Student Sports Week (POM)."
+  },
+  "remote": {
+    "id": "Fokus Remote Digital Operations: Pengelolaan Ronswid Shop & Giovedi Store, alur kerja Google Workspace & AppSheet, sertifikasi Google Gemini/Hacktiv8/Dicoding/ASEAN Digital Academy, serta pengelolaan situs web statis.",
+    "en": "Remote Operations Focus: Operations of Ronswid Shop & Giovedi Store, Google Workspace & AppSheet workflows, Google Gemini/Hacktiv8/Dicoding/ASEAN Digital Academy credentials, and static web administration."
+  }
+}

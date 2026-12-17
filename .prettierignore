@@ -1,0 +1,6 @@
+node_modules/
+.git/
+css/tailwind.css
+css/app.min.css
+js/lucide-icons.js
+docs/CHANGELOG.md

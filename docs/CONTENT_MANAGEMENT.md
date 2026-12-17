@@ -4,27 +4,27 @@ Panduan ini ditulis agar Anda (termasuk pengguna non-developer melalui **Google 
 
 > [!IMPORTANT]
 >
-> - Seluruh isi teks dan data terpusat berada di folder `data/`, `locales/`, dan `index.html`.
-> - Setelah mengubah file, selalu lakukan **build** (`npm.cmd run build`) sebelum `git commit` dan `git push`.
+> - Sumber kebenaran data utama (_Single Source of Truth_) berada di folder `data/`.
+> - Setelah mengubah file di `data/`, jalankan **`npm.cmd run build`** agar bagian pengalaman, keahlian awal, catatan kerja, ringkasan CV (`data/cv-focus.json`), dan kunci terjemahan terkait di `index.html` serta `locales/*.json` tersinkronisasi otomatis.
+> - Jalankan **`npm.cmd run validate`** sebelum `git commit` untuk memastikan format, HTML, struktur JSON, paritas terjemahan, tautan internal, aset lokal, dan hasil build bersih.
 
 ---
 
 ## 1. Memperbarui Informasi Pribadi (`data/profile.json`, `index.html`, `locales/*.json`)
 
-- Buka [profile.json](file:///D:/Website/Portofolio/data/profile.json) untuk mengganti nama, lokasi (`Jakarta, Indonesia`), status, email, nomor WhatsApp, dan tautan LinkedIn/GitHub.
-- Agar teks langsung tampil saat Google atau browser membuka halaman, sesuaikan juga bagian `Hero` (`#hero`) dan `Tentang Saya` (`#tentang`) di [index.html](file:///D:/Website/Portofolio/index.html) serta terjemahan `id` / `en` di [id.json](file:///D:/Website/Portofolio/locales/id.json) dan [en.json](file:///D:/Website/Portofolio/locales/en.json).
+- Buka [profile.json](file:///D:/Website/Portofolio/data/profile.json) untuk mengganti nama, lokasi (`Jakarta, Indonesia`), status, `lastUpdated`, email, nomor WhatsApp, dan tautan LinkedIn/GitHub.
+- Untuk teks pengenalan di Hero (`#hero`) dan `Tentang Saya` (`#tentang`), sesuaikan di [index.html](file:///D:/Website/Portofolio/index.html) serta kunci `hero_*` / `about_*` di [id.json](file:///D:/Website/Portofolio/locales/id.json) dan [en.json](file:///D:/Website/Portofolio/locales/en.json), lalu jalankan `npm.cmd run build` agar `footer_updated`, lokasi Hero, dan highlight metrik ikut tersinkronisasi dari `data/`.
 
 ## 2. Menambah Pengalaman Kerja atau Organisasi
 
-1. Tambahkan entri baru ke [experience.json](file:///D:/Website/Portofolio/data/experience.json) dengan `category` (`professional`, `community`, `leadership`, atau `organizational`), nama instansi, jabatan, periode, lokasi, alat kerja (`tools`), dan poin tanggung jawab.
-2. Tambahkan kartu timeline baru di dalam bagian `#pengalaman` pada [index.html](file:///D:/Website/Portofolio/index.html) dengan menyalin pola kartu yang ada (`md:odd:justify-end md:even:justify-start`).
-3. Tambahkan kunci terjemahan (`exp6_*`) di [id.json](file:///D:/Website/Portofolio/locales/id.json) dan [en.json](file:///D:/Website/Portofolio/locales/en.json).
-4. Jika pengalaman baru berstatus `"professional"`, jumlah **Pengalaman Magang** di Hero akan terhitung otomatis dari `data/experience.json`.
+1. Cukup edit [experience.json](file:///D:/Website/Portofolio/data/experience.json) (`category`: `professional`, `community`, `leadership`, atau `organizational`), isi nama instansi, jabatan, tanggal/periode (kosongkan `period` bila tanggal belum terkonfirmasi agar tidak menampilkan data perkiraan), lokasi, alat kerja (`tools`), dan poin `responsibilities`/`achievements`.
+2. Jalankan **`npm.cmd run build`**. Skrip `scripts/build-content.mjs` akan otomatis me-render ulang kartu linimasa `#pengalaman` di `index.html`, menyinkronkan kunci `exp*` ke [id.json](file:///D:/Website/Portofolio/locales/id.json) dan [en.json](file:///D:/Website/Portofolio/locales/en.json), memperbarui bagian CV Preview, serta memperbarui ringkasan `data/cv-focus.json`.
+3. Jumlah **Pengalaman Magang** di Hero akan terhitung otomatis dari jumlah entri `"professional"` di `data/experience.json`.
 
 ## 3. Memperbarui Progres Pemagangan (MKRI)
 
-- Buka bagian `Item 0` (`Mahkamah Konstitusi Republik Indonesia`) pada [index.html](file:///D:/Website/Portofolio/index.html), lalu perbarui `exp0_badge` (periode), `exp0_status`, serta poin `exp0_b1` s.d. `exp0_b4` di [index.html](file:///D:/Website/Portofolio/index.html), [experience.json](file:///D:/Website/Portofolio/data/experience.json), [id.json](file:///D:/Website/Portofolio/locales/id.json), dan [en.json](file:///D:/Website/Portofolio/locales/en.json).
-- Jangan pernah mengunggah dokumen internal instansi atau data rahasia lembaga.
+- Cukup perbarui entri `mkri-bmn` di [experience.json](file:///D:/Website/Portofolio/data/experience.json) (periode, lokasi, `tools`, serta poin terkonfirmasi), lalu jalankan **`npm.cmd run build`**.
+- **Aturan Kredibilitas & Kerahasiaan**: Gunakan hanya aktivitas yang benar-benar dilaksanakan dan jangan pernah menyimpan atau mengunggah dokumen internal instansi maupun data rahasia lembaga ke repositori.
 
 ## 4. Menambahkan Sertifikat Baru
 
@@ -35,11 +35,15 @@ Panduan ini ditulis agar Anda (termasuk pengguna non-developer melalui **Google 
 ## 5. Menambahkan Proyek Baru ke Portofolio
 
 1. Simpan gambar pratinjau proyek dalam format **WebP** ringan di `asset/projects/` (disarankan lebar `480px` dan `800px`).
-2. Tambahkan atau aktifkan proyek di [projects.json](file:///D:/Website/Portofolio/data/projects.json):
-   - Ubah `"status": "completed"` **hanya jika proyek benar-benar sudah selesai** dan siap diuji publik.
-   - Biarkan proyek konsep atau simulasi tetap berstatus `"status": "planned"` agar tidak tampil di galeri publik.
+2. Draf konsep proyek disimpan terpisah di [planned-projects.json](file:///D:/Website/Portofolio/data/planned-projects.json) (file ini dikecualikan dari deployment produksi melalui `.vercelignore` dan tidak pernah dimuat browser di `projects.json`).
+3. Untuk memublikasikan proyek yang **benar-benar sudah selesai**:
+   - Pindahkan entri dari [planned-projects.json](file:///D:/Website/Portofolio/data/planned-projects.json) ke array `"projects"` di [projects.json](file:///D:/Website/Portofolio/data/projects.json) dengan `"status": "completed"`.
    - Isi 10 komponen studi kasus (`overview`, `problem`, `responsibilities`, `tools`, `process`, `workflow`, `outcome`, `lessonsLearned`, `evidenceNote`, `links`) dalam bahasa Indonesia (`id`) dan Inggris (`en`).
-3. Kategori filter pada galeri proyek akan muncul otomatis selama ada proyek `completed` yang memakai kategori tersebut.
+   - Jalankan `npm.cmd run build && npm.cmd run validate`.
+4. Kategori filter pada galeri proyek akan muncul otomatis selama ada proyek `completed` yang memakai kategori tersebut.
+
+> [!WARNING]
+> **Catatan Keamanan Repositori Publik GitHub**: Meskipun `data/planned-projects.json` tidak ikut di-deploy ke Vercel dan tidak pernah diambil oleh browser pengunjung, setiap file yang di-commit ke **repositori GitHub publik** tetap dapat dibaca secara publik melalui sumber kode dan riwayat Git. Jangan pernah menyimpan data internal instansi, dokumen rahasia, atau kredensial di file mana pun yang terlacak Git.
 
 ## 6. Memperbarui Data Pendidikan
 
@@ -83,9 +87,10 @@ Setiap kali menambah kelas Tailwind CSS baru di HTML/JS atau ikon Lucide baru di
 ```powershell
 cd D:\Website\Portofolio
 npm.cmd run build
+npm.cmd run validate
 ```
 
-Perintah ini akan menghasilkan `css/app.min.css` dan `js/lucide-icons.js` versi terkompresi siap deploy ke Vercel.
+Perintah `build` akan menyinkronkan HTML & kamus dari `/data/*.json` serta menghasilkan `css/app.min.css` dan `js/lucide-icons.js` siap deploy ke Vercel; perintah `validate` menjalankan seluruh pemeriksaan format, HTML, JSON, terjemahan, aset lokal, tautan internal, dan verifikasi klaim.
 
 ## 13. Mengembalikan Versi Sebelumnya (Rollback)
 

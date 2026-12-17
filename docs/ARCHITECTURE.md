@@ -6,11 +6,15 @@ Dokumen ini menjelaskan struktur modular lengkap hingga tahap **V3.1.0** (_Final
 
 ```text
 /
-├── index.html                 # Entry point semantik HTML5 (konten utama tersedia di HTML untuk SEO)
+├── index.html                 # Entry point HTML5 dengan blok konten build-time dari /data/*.json untuk SEO
 ├── vercel.json                # Konfigurasi hosting Vercel & rewrite URL aset legacy
-├── package.json               # Metadata proyek (v3.0.0) & script build/validasi/formatting
+├── .vercelignore              # Mengecualikan draf internal (planned-projects.json), scripts/, src/, dan node_modules dari produksi
+├── package.json               # Metadata proyek (v3.1.0) & script build/validasi/formatting
 ├── robots.txt                 # Direktif crawler mesin pencari
 ├── sitemap.xml                # Peta situs resmi
+├── scripts/
+│   ├── build-content.mjs      # Generator Single Source of Truth (HTML, locales, cv-focus.json) dari /data/*.json
+│   └── validate.mjs           # Skrip QA terpadu (Prettier, HTMLHint, JSON, i18n, aset, anchor, guard klaim)
 ├── src/
 │   ├── tailwind.css           # Entry sumber Tailwind CSS
 │   ├── bundle.css             # Bundle CSS terstruktur
@@ -36,10 +40,12 @@ Dokumen ini menjelaskan struktur modular lengkap hingga tahap **V3.1.0** (_Final
 │   └── translation.js         # Mesin alih bahasa ID/EN berbasis /locales/*.json
 ├── data/
 │   ├── profile.json                  # Data profil utama, kontak, tautan sosial, dan metrik highlight
-│   ├── experience.json               # Riwayat pengalaman profesional dan organisasi (ID/EN)
+│   ├── experience.json               # Riwayat pengalaman profesional dan organisasi (Single Source of Truth ID/EN)
 │   ├── education.json                # Data pendidikan formal Universitas Andalas
 │   ├── skills.json                   # Matriks kompetensi inti, pendukung, tambahan & ekosistem alat
-│   ├── projects.json                 # Data proyek selesai, studi kasus 11-bidang, & 10 proyek rencana
+│   ├── projects.json                 # HANYA proyek selesai & studi kasus 10-bidang yang dimuat browser
+│   ├── planned-projects.json         # Arsip internal 13 proyek rencana (dikecualikan dari produksi via .vercelignore)
+│   ├── cv-focus.json                 # Ringkasan fokus CV per jalur karier hasil generate build-time
 │   ├── certificates.json             # Daftar sertifikat kompetensi dan pelatihan
 │   ├── certificate-verification.json # Registri host & kode kredensial resmi sertifikat (V2.8.0)
 │   ├── learning-journey.json         # Progres pembelajaran terverifikasi 2022-2026 (V2.8.0)

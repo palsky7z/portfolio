@@ -74,35 +74,32 @@ export function updateCalculator() {
   hoursSavedEl.textContent = hoursSaved;
 }
 
-const CV_FOCUS_SUMMARIES = {
+let cvFocusSummaries = {
   general: {
-    id: 'Ringkasan terpadu Administrasi Publik, tata kelola BMN di Mahkamah Konstitusi RI, administrasi korporat PT Agro Muko, dan operasional digital.',
-    en: 'Unified profile across Public Administration, State Asset (BMN) administration at MKRI, corporate administration at PT Agro Muko, and digital operations.',
-  },
-  'cpns-gov': {
-    id: 'Fokus Instansi Pemerintah / CPNS: S.AP Universitas Andalas (IPK 3.78/4.00 Cum Laude), Penatausaha BMN Mahkamah Konstitusi Republik Indonesia (AppSheet & Sistem Manajemen Aset, Desember 2026 – Sekarang), Sekretaris KKN 45+ surat resmi, serta kecepatan ketik 117 WPM (akurasi 98%).',
-    en: 'Government / Civil Service Focus: B.A. Public Administration (GPA 3.78/4.00 Cum Laude), BMN State Asset Administrator at the Constitutional Court of RI (AppSheet & Asset System, Dec 2026 – Present), 45+ KKN official letters, and 117 WPM typing (98% accuracy).',
-  },
-  bumn: {
-    id: 'Fokus BUMN & Korporat: Staf Tata Usaha PT Agro Muko (lebih dari 200 dokumen/bulan, percepatan rekap Excel sekitar 30%), sertifikasi Microsoft 365 Fundamentals, serta Ketua Pelaksana POM FISIP (>60 panitia, >300 mahasiswa).',
-    en: 'SOE & Corporate Focus: Administration Staff at PT Agro Muko (over 200 monthly documents, ~30% faster Excel consolidation), Microsoft 365 Fundamentals certified, and POM FISIP Chief Organizer (60+ committee, 300+ students).',
-  },
-  remote: {
-    id: 'Fokus Remote Digital Operations: Pengelolaan Ronswid Shop & Giovedi Store, alur kerja Google Workspace & AppSheet, sertifikasi Google Gemini/Hacktiv8/Dicoding/ASEAN Digital Academy, serta pengembangan web statis.',
-    en: 'Remote Operations Focus: Operations of Ronswid Shop & Giovedi Store, Google Workspace & AppSheet workflows, Google Gemini/Hacktiv8/Dicoding/ASEAN Digital Academy credentials, and static web development.',
+    id: 'Memuat ringkasan profil profesional...',
+    en: 'Loading professional profile summary...',
   },
 };
-
+let cvFocusLoadPromise = null;
 let activeCvFocus = 'general';
 
+async function loadCvFocusSummaries() {
+  if (cvFocusLoadPromise) return cvFocusLoadPromise;
+  cvFocusLoadPromise = fetch('./data/cv-focus.json')
+    .then(res => (res.ok ? res.json() : null))
+    .then(data => {
+      if (data && typeof data === 'object') {
+        cvFocusSummaries = data;
+      }
+      return cvFocusSummaries;
+    })
+    .catch(() => cvFocusSummaries);
+  return cvFocusLoadPromise;
+}
+
 export function setCvFocus(focusKey = 'general') {
-  if (!CV_FOCUS_SUMMARIES[focusKey]) return;
   activeCvFocus = focusKey;
   const lang = getCurrentLang() === 'en' ? 'en' : 'id';
-  const summaryEl = document.getElementById('resume-focus-summary');
-  if (summaryEl) {
-    summaryEl.textContent = CV_FOCUS_SUMMARIES[focusKey][lang];
-  }
 
   document.querySelectorAll('.cv-focus-btn').forEach(btn => {
     const isActive = btn.getAttribute('data-target') === focusKey;
@@ -111,9 +108,28 @@ export function setCvFocus(focusKey = 'general') {
       ? 'cv-focus-btn px-2.5 py-1 rounded-lg text-[11px] font-bold bg-emerald-500 text-slate-950 transition-all'
       : 'cv-focus-btn px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-900 border border-slate-800 text-slate-300 hover:border-emerald-500/40 transition-all';
   });
+
+  const applySummary = data => {
+    const summaryEl = document.getElementById('resume-focus-summary');
+    const resolvedKey = data[activeCvFocus] ? activeCvFocus : 'general';
+    if (summaryEl && data[resolvedKey]) {
+      summaryEl.textContent = data[resolvedKey][lang] || data[resolvedKey].id || '';
+    }
+  };
+
+  if (cvFocusSummaries[focusKey]) {
+    applySummary(cvFocusSummaries);
+  } else {
+    loadCvFocusSummaries().then(applySummary);
+  }
 }
 
+document.addEventListener('ofal:languagechange', () => {
+  setCvFocus(activeCvFocus);
+});
+
 export function openResumeModal() {
+  loadCvFocusSummaries().then(() => setCvFocus(activeCvFocus));
   setCvFocus(activeCvFocus);
   openModal('resume-modal');
 }
