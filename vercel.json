@@ -1,5 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "echo Using prebuilt static portfolio",
   "outputDirectory": ".",
   "cleanUrls": true,
   "headers": [
